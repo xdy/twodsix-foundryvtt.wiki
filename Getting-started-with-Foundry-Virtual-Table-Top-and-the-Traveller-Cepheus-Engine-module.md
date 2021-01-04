@@ -1,6 +1,6 @@
 Assumptions: You are the referee/gamemaster, and you have already set up the basics of your foundry virtual table top (hereafter known as VTT). If the foundry VTT is not set up, please see the following links--https://foundryvtt.com/article/installation/ and https://foundryvtt.com/article/tutorial/. There is a pay to play version of foundry vtt known as forge (https://forge-vtt.com/). This tutorial will be written from the perspective of someone using forge vtt.
 
-After the administrative side of things is complete (creating your account, server) the first step will be to launch your world. ![World](https://www.dropbox.com/s/ymhnyinp7f6uyc7/1trav.JPG?dl=0)
+After the administrative side of things is complete (creating your account, server) the first step will be to launch your world. ![](https://www.dropbox.com/s/ymhnyinp7f6uyc7/1trav.JPG?dl=0)
 
 Next you need to download/install the game system. Click on the Game Systems tab and search for "twodsix." Click install. Note, the system does not update automatically, so it will require you to manually click check for update and then update. 
 
