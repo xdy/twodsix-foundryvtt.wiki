@@ -4,7 +4,7 @@ Assumptions: You are the referee/gamemaster, and you have already set up the bas
 
 After the administrative side of things is complete (creating your account, server) the first step will be to launch your world. 
 
-Next you need to download/install the game system. Click on the Game Systems tab and search for "twodsix." Click install. Note, the system does not update automatically, so it will require you to manually click check for update and then update. ![](https://previews.dropbox.com/p/thumb/ABCHzkBU3hy7CW-6rAd1vC3LcdDYfunCFVY7gPAdZXtiCSNVU-bcI6gJEry-smhaz5Dct_-URdAJDL3TnvotSobl2ePJBYjGsLJcfqQk2zB6FTIV7tGwdKVL-4_NANr3Mnd2k1FRS2y_f3yMBSBCpIoTnJM3b3-ZTJF3sdpYUP3doRHd2PixtuJzZznU5685E_pN0X6ToSOdMfGb1fNxLB40QNTCSfpwrJKylvc5MGYlsGh62bAFAAV4Jz34Mgz_s9aasavkD1kmID0mtVS46oYaj22VsDw3ohinGFwkR3tP9JKdkUtVr9FlwyIg2N3gLwEeQdgY3FrX6XRZWpBOp7l7bSyoM1CeoDijnzd31c4mrA/p.jpeg?fv_content=true&size_mode=5)
+Next you need to download/install the game system. Click on the Game Systems tab and search for "twodsix." Click install. Note, the system does not update automatically, so it will require you to manually click check for update and then update. 
 
 Now that the core game system is installed, click on create your world (image). Here you will have to give a name to the world, a name to the data path and select a system. In this case, the system is twodsix. Click create world (image). Now the world can be launched, so click launch world. 
 
