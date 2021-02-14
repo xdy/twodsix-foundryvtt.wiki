@@ -1,7 +1,7 @@
 # User Macro Description and Discussion
 The folder [user_macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros) contains a series of script macros that can be run inside of foundry.  These macros extend or add utilities to help the GM or player.  Each subfolder of the [user_macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros) directory holds associated macros and rollable tables associated with different functionality.  
 
-## Organization
+## Organization of the Folder
 Currently these are the folders:
 
 * [Healing Macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Healing%20Macros) - this macro automate the healing of actors by other actors.
