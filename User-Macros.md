@@ -2,7 +2,7 @@
 The folder [user_macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros) contains a series of script macros that can be run inside of foundry.  These macros extend or add utilities to help the GM or player.  Each subfolder of the [user_macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros) directory holds associated macros and rollable tables associated with different functionality.  
 
 ## Organization of the Folder
-Currently these are the folders:
+Currently these are the subfolders:
 
 * [Healing Macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Healing%20Macros) - this macro automate the healing of actors by other actors.
 * [NPC Parsers](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/NPC%20Parsers) - these macros automate the character or NPC generation process by importing output from several inline generators and creating a filled-in actor in twodsix
@@ -47,9 +47,7 @@ These series of macros take the output of various, online character generators a
 * [2e Parser for Traveller Tools](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/2e%20Character%20Parser%20for%20traveller%20tools%20v4.js) - This macro imports a character from [https://travellertools.azurewebsites.net/](https://travellertools.azurewebsites.net/).  It defaults to the included 2e skills compendium. If it doesn't match a skill to an existing compendium entry it creates a new one for the actor.  To use it: a) run the macro,
 b) copy the portion of the page with the white background (please don't include the menu items at top in black, c) paste into the dialog window (including the bottom disclaimer), d) click the 'generate character' button.
 * [Cepheus Engine 1001 Characters](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CE%201001%20Characters.js) - This macro imports from the site [http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html](http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html). It only imports one character at a time and _you need to specify that skills are separated by a comma_. Do not change the "dash" separator between the skill and level. After downloading the character from the website, copy and paste the entire text into the macro window. You can process using either the Cepheus Engine or Cepheus Light compendiums.  The selection will change the list of included skills and items for the actor.  The translation of skills from CE to CL may not cover all cases. 
-* [Cepheus Light Character Generator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CL%20Character%20Generator%20v2.js) - This macro imports from the site [https://cepheuslightgen.herokuapp.com/](https://cepheuslightgen.herokuapp.com/).  Run the macro and copying paste all the text between the horizontal lines into the macro text window.  This macro default to the CL compendium.  Note that the website is still under development and may break the importer at some point.
-
-
+* [Cepheus Light Character Generator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CL%20Character%20Generator%20v2.js) - This macro imports from the site [https://cepheuslightgen.herokuapp.com/](https://cepheuslightgen.herokuapp.com/).  To use the macro, generate a character on the website and run the macro. Copy - paste all the text between the horizontal lines into the macro text window. Use the generate button to make the character. This particular macro defaults to the CL compendium for skills and items.  Note that the website is still under development and may break the importer at some point.
 
 
 _to be continued_
