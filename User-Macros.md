@@ -13,7 +13,7 @@ Currently these are the folders:
 
 ## How to import
 ### Import a Macro
-1. open the macro (a file with the extension .js) in GitHub and select the "raw" option in the upper right of the code window.
+1. open the macro (a file with the extension .js) in GitHub and select the "raw" option in the upper right of the code window
 1. copy all the text (control-a or cmd-a depending on your operating system)
 1. click on a blank item in the macro toolbar in FoundryVTT
 1. A "New Macro" window should open - paste the copied text in the "Command" window
@@ -21,3 +21,23 @@ Currently these are the folders:
 1. Type in a helpful name where it Says "New Macro"
 1. (optional) Add an icon by clicking on the dice graphic in the upper left corner
 1. Select "Save Macro" button
+
+### Import a Rollable Table
+1. Open the rollable table file (it will have a format something like "fvtt-RollTable-TableName.json"
+1. select the "raw" option in the upper right of the code window
+1. download the file (file save as) from your browser's menu - this depends on your browser.  Remember the download name and location
+1. After the file is downloaded, go to the FoundryVTT screen, select the Rollable Table Icon and click the "Create Table Button"
+1. Under name type "temp" and select the folder you want.
+1. Close the new popup window
+1. Right click the "temp" table icon on the tables list
+1. Select "Import Data"
+1. Click the browse button and selected the .json file you just downloaded.
+1. Click the "Import" button
+The table will automatically be renamed.  _Note: most of the macros that use a rollable table for data input require an exact table name.  You shouldn't rename the table unless you know how to fix in the macro._
+
+##Specific Macro Descriptions
+This section provides a brief description of what the macros do
+
+###Healing Macros
+* [heal_GM_or_player.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Healing%20Macros/heal_GM_or_player.js) - this macro let's a character make a medicine check / skill roll to heal a player (first aid).  The player must have a medkit /medical kit.  A successful roll removes player damage.  The characteristic order of healing is, 'endurance', 'strength', 'dexterity'.  The "multiplier" constant in the macro is used to adjust to different rules sets (some rules multiply the effect to calculate the healed damage).  The default multiple is 1.0 (at line 1).  This can be changed to suit your rules set.  To run the macro as a GM - you must first target a token (the player being healed) on the current scene. Do this by right clicking the token and select the target button (the bullseye). Next, select the healer by clicking on that players token. Run the macro.  To run as the healing player, you just need to target the actor to be healed. _The macro will not work as a player unless you have "owner" permissions on the target._
+*
