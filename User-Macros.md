@@ -35,10 +35,10 @@ Currently these are the folders:
 1. Click the "Import" button
 The table will automatically be renamed.  _Note: most of the macros that use a rollable table for data input require an exact table name.  You shouldn't rename the table unless you know how to fix in the macro._
 
-##Specific Macro Descriptions
+## Specific Macro Descriptions
 This section provides a brief description of what the macros do
 
-###Healing Macros
+### Healing Macros
 * [heal_GM_or_player.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Healing%20Macros/heal_GM_or_player.js) - this macro lets a character make a medicine check / skill roll to heal a player (first aid).  The player must have a medkit /medical kit.  A successful roll removes player damage.  The characteristic order of healing is, 'endurance', 'strength', 'dexterity'.  The "multiplier" constant in the macro is used to adjust to different rules sets (some rules multiply the effect to calculate the healed damage).  The default multiple is 1.0 (at line 1).  This can be changed to suit your rules set.  To run the macro as a GM - you must first target a token (the player being healed) on the current scene. Do this by right clicking the token and select the target button (the bullseye). Next, select the healer by clicking on that players token. Run the macro.  To run as the healing player, you just need to target the actor to be healed. _The macro will not work as a player unless you have "owner" permissions on the target._
 *
-[to be continued]
+_to be continued_
