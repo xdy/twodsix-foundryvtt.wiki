@@ -55,12 +55,30 @@ b) copy the portion of the page with the white background (please don't include 
 * UPP: universal planet profile for the location of the transaction (e.g. C898666-5)
 * Trader offset: the DM due to the player characters skill in trading (e.g. broker, EDU, or SOC modifier). If none, enter zero.
 
-You need to install the rollable tables (from the [Trade Goods Rollable Tables](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Trade%20Goods%20Generator/Trade-Goods-Tables) subfolder) that define the goods available and the pricing rolls.  There are eight, total rollable tables (four for each rules set CE or CL).  The tables need to be imported - create a blank table and use the import function).  Note that the tables for the goods listing have a very specific format that follows the tables layout in the rules.  Each item is tab delimited.
+You need to install the rollable tables (from the [Trade Goods Rollable Tables](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Trade%20Goods%20Generator/Trade-Goods-Tables) subfolder) that define the goods available and the pricing rolls.  There are eight, total rollable tables (four for each rules set CE or CL).  The tables need to be imported (see section above "Import a Rollable Table").  Note that the tables for the goods listing have a very specific format that follows the tables layout in the rules.  Each item is tab delimited.
 
 Rolling for available goods can either be random (the default) or per the planet trade codes.  This behavior can be changed at line 5, by setting the RANDOM constant from “true” to “false”.  The DEBUG constant is for tracing errors by outputting intermediate calc to the console.  Leave this as false unless you want to make changes / get into the details of the calculations.
 
 Some things that this macro doesn’t handle -
-- Illegal goods are still part of the random roll of goods offered
-- The sell and buy prices aren’t tied to one another, so there can be some odd pricing effects leading to arbitrage windfalls for the players.  This is how the rules work (as best I understand).
+* Illegal goods are still part of the random roll of goods offered
+* The sell and buy prices aren’t tied to one another, so there can be some odd pricing effects leading to arbitrage windfalls for the players.  This is how the rules work (as best I understand).
+* The macro only uses planet trade codes for the Cepheus Light rules.  The Cepheus Engine have some minor differences for the "Ba" that could be added to the macro to make it more complete.
+
+### UWP Translator
+The [UWP Translator.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/UWP%20Translator/UWP%20Translator.js) macro takes a UWP code and generates a description based on that code.  This macro uses Rollable Tables found in the subfolder [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json) - so install those per the instructions above. There are twelve tables in total.  To run the macro, enter the 8 character UWP code (e.g. C898666-5) into the text field and press the OK button.  A popup window opens with the translation.
+
+Limitations:
+* The macro is currently fixed to using the Cepheus Light UWP descriptions.  To change to Cepheus Engine, edit the lines starting at row 47 from 
+> let UWPtables = [
+>     "Starport Type", "World Size - CL", "Atmosphere", "Hydrographics",
+>     "Population", "Government", "Law Level - CL", "Tech Level - CL"
+>   ];
+
+to
+> let UWPtables = [
+>     "Starport Type", "World Size - CE", "Atmosphere", "Hydrographics",
+>     "Population", "Government", "Law Level - CE", "Tech Level - CE"
+>   ];
+
 
 _to be continued_
