@@ -80,5 +80,12 @@ to
 >     "Population", "Government", "Law Level - CE", "Tech Level - CE"
 >   ];
 
+### Update Initiative
+This ([Update initiative.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Update%20Initiative/update%20initiative.js)) simple macro adjust initiative rolls to be somewhat more compatible with Cepheus Light rules.  The macro adds an actor's "Tactics" skill level to its initiative roll.  To use it, start combat normally and have the players roll for initiative.  After all actors have rolled (including GM controlled actors), run the macro and it will adjust the initiative roll upwards if the actor has the "Tactics" skill - otherwise there is no change.  
 
+Limitations:
+* The macro works only if the skill name is "Tactics".  
+* This macro does not adjust for the Leadership skill per the CL rules because that adjustment is made every round.
+
+ 
 _to be continued_
