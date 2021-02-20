@@ -50,12 +50,12 @@ b) copy the portion of the page with the white background (please don't include 
 * [Cepheus Light Character Generator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CL%20Character%20Generator%20v2.js) - This macro imports from the site [https://cepheuslightgen.herokuapp.com/](https://cepheuslightgen.herokuapp.com/).  To use the macro, generate a character on the website and run the macro. Copy - paste all the text between the horizontal lines into the macro text window. Use the generate button to make the character. This particular macro defaults to the CL compendium for skills and items.  Note that the website is still under development and may break the importer at some point.
 
 ### Trade Goods Generator
-[Generate%20Trade%20Table%20v6.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v6.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
+[Generate Trade Table v6.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v6.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
 
 * UPP: universal planet profile for the location of the transaction (e.g. C898666-5)
 * Trader offset: the DM due to the player characters skill in trading (e.g. broker, EDU, or SOC modifier). If none, enter zero.
 
-You need to install the rollable tables that define the goods available and the pricing rolls.  There are eight rollable tables (four for each rules set CE or CL).  The tables need to be imported - create a blank table and use the import function).  Note that the tables for the goods listing have a very specific format that follows the tables layout in the rules.  Each item is tab delimited.
+You need to install the rollable tables (from the [Trade Goods Rollable Tables](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Trade%20Goods%20Generator/Trade-Goods-Tables) subfolder) that define the goods available and the pricing rolls.  There are eight, total rollable tables (four for each rules set CE or CL).  The tables need to be imported - create a blank table and use the import function).  Note that the tables for the goods listing have a very specific format that follows the tables layout in the rules.  Each item is tab delimited.
 
 Rolling for available goods can either be random (the default) or per the planet trade codes.  This behavior can be changed at line 5, by setting the RANDOM constant from “true” to “false”.  The DEBUG constant is for tracing errors by outputting intermediate calc to the console.  Leave this as false unless you want to make changes / get into the details of the calculations.
 
