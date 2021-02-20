@@ -49,5 +49,18 @@ b) copy the portion of the page with the white background (please don't include 
 * [Cepheus Engine 1001 Characters](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CE%201001%20Characters.js) - This macro imports from the site [http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html](http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html). It only imports one character at a time and _you need to specify that skills are separated by a comma_. Do not change the "dash" separator between the skill and level. After downloading the character from the website, copy and paste the entire text into the macro window. You can process using either the Cepheus Engine or Cepheus Light compendiums.  The selection will change the list of included skills and items for the actor.  The translation of skills from CE to CL may not cover all cases. 
 * [Cepheus Light Character Generator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CL%20Character%20Generator%20v2.js) - This macro imports from the site [https://cepheuslightgen.herokuapp.com/](https://cepheuslightgen.herokuapp.com/).  To use the macro, generate a character on the website and run the macro. Copy - paste all the text between the horizontal lines into the macro text window. Use the generate button to make the character. This particular macro defaults to the CL compendium for skills and items.  Note that the website is still under development and may break the importer at some point.
 
+### Trade Goods Generator
+[Generate%20Trade%20Table%20v6.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v6.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
+
+* UPP: universal planet profile for the location of the transaction (e.g. C898666-5)
+* Trader offset: the DM due to the player characters skill in trading (e.g. broker, EDU, or SOC modifier). If none, enter zero.
+
+You need to install the rollable tables that define the goods available and the pricing rolls.  There are eight rollable tables (four for each rules set CE or CL).  The tables need to be imported - create a blank table and use the import function).  Note that the tables for the goods listing have a very specific format that follows the tables layout in the rules.  Each item is tab delimited.
+
+Rolling for available goods can either be random (the default) or per the planet trade codes.  This behavior can be changed at line 5, by setting the RANDOM constant from “true” to “false”.  The DEBUG constant is for tracing errors by outputting intermediate calc to the console.  Leave this as false unless you want to make changes / get into the details of the calculations.
+
+Some things that this macro doesn’t handle -
+- Illegal goods are still part of the random roll of goods offered
+- The sell and buy prices aren’t tied to one another, so there can be some odd pricing effects leading to arbitrage windfalls for the players.  This is how the rules work (as best I understand).
 
 _to be continued_
