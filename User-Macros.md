@@ -87,5 +87,11 @@ Limitations:
 * The macro works only if the skill name is "Tactics".  
 * This macro does not adjust for the Leadership skill per the CL rules because that adjustment is made every round.
 
- 
+### Random Tables
+These rollable tables in the Foundry VTT format implement two sets of encounter tables from the Cepheus Engine rules.  They need to be imported into your Foundry VTT world per the instructions above.  These aren't macros but rather full roll tables that work as any other roll table in Foundry. 
+
+* The [Random Encounters Table](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/fvtt-RollTable-Random_Encounters.json) os the roll table appearing in Chapter 14 (Social Encounters) of the CE SRD rules.  
+* The subfolder [Starship Encounters](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Random%20Tables/Starship%20Encounters) implements the cascading roll tables for Starship Encounters from the CE SRD rules in Chapter 15 (Starship Encounters). All the tables in the sub folder must be installed for the tables to work correctly. The main table is [fvtt-RollTable-Starship_Encounters.json](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/Starship%20Encounters/fvtt-RollTable-Starship_Encounters.json)- roll from that table.  The rest of the tables cascade from it.
+
+
 _to be continued_
