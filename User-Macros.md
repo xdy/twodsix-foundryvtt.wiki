@@ -52,7 +52,7 @@ b) copy the portion of the page with the white background (please don't include 
 _Warning: the way these macros implement adding skills and items to an actor will likely be incompatible with the actor changes from FVTT v0.8 onward (won't work past ver 0.8).  Some recoding will be necessary for the way items/skills are added._
 
 ### Trade Goods Generator
-[Generate Trade Table.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v0_8.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
+[Generate Trade Table](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v0_8.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
 
 * UPP: universal planet profile for the location of the transaction (e.g. C898666-5)
 * Trader offset: the DM due to the player characters skill in trading (e.g. broker, EDU, or SOC modifier). If none, enter zero.
@@ -67,7 +67,7 @@ Some things that this macro doesn’t handle -
 * The macro only uses planet trade codes for the Cepheus Light rules.  The Cepheus Engine have some minor differences for the "Ba" that could be added to the macro to make it more complete.
 
 ### UWP Translator
-The [UWP Translator.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/UWP%20Translator/UPP%20Translator%20v0_8.js) macro takes a UWP code and generates a description based on that code.  This macro uses Rollable Tables found in the subfolder [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json) - so install those per the instructions above. There are twelve tables in total.  To run the macro, enter the 8 character UWP code (e.g. C898666-5) into the text field and press the OK button.  A popup window opens with the translation.
+The [UWP Translator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/UWP%20Translator/UPP%20Translator%20v0_8.js) macro takes a UWP code and generates a description based on that code.  This macro uses Rollable Tables found in the subfolder [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json) - so install those per the instructions above. There are twelve tables in total.  To run the macro, enter the 8 character UWP code (e.g. C898666-5) into the text field and press the OK button.  A popup window opens with the translation.
 
 Limitations:
 * The macro is currently fixed to using the Cepheus Light UWP descriptions.  To change to Cepheus Engine, edit the lines starting at row 47 from 
@@ -83,7 +83,7 @@ to
 >   ];
 
 ### Update Initiative
-This [Update initiative.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Update%20Initiative/UpdateInitiative%20v0_8.js) simple macro adjust initiative rolls to be somewhat more compatible with Cepheus Light rules.  The macro adds an actor's "Tactics" skill level to its initiative roll.  To use it, start combat normally and have the players roll for initiative.  After all actors have rolled (including GM controlled actors), run the macro and it will adjust the initiative roll upwards if the actor has the "Tactics" skill - otherwise there is no change.  
+This [Update initiative](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Update%20Initiative/UpdateInitiative%20v0_8.js) simple macro adjust initiative rolls to be somewhat more compatible with Cepheus Light rules.  The macro adds an actor's "Tactics" skill level to its initiative roll.  To use it, start combat normally and have the players roll for initiative.  After all actors have rolled (including GM controlled actors), run the macro and it will adjust the initiative roll upwards if the actor has the "Tactics" skill - otherwise there is no change.  
 
 Limitations:
 * The macro works only if the skill name is "Tactics".  
