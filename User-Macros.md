@@ -52,7 +52,7 @@ b) copy the portion of the page with the white background (please don't include 
 _Warning: the way these macros implement adding skills and items to an actor will likely be incompatible with the actor changes from FVTT v0.8 onward (won't work past ver 0.8).  Some recoding will be necessary for the way items/skills are added._
 
 ### Trade Goods Generator
-[Generate Trade Table v6.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v0_8.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
+[Generate Trade Table.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v0_8.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
 
 * UPP: universal planet profile for the location of the transaction (e.g. C898666-5)
 * Trader offset: the DM due to the player characters skill in trading (e.g. broker, EDU, or SOC modifier). If none, enter zero.
@@ -83,7 +83,7 @@ to
 >   ];
 
 ### Update Initiative
-This ([Update initiative.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Update%20Initiative/UpdateInitiative%20v0_8.js)) simple macro adjust initiative rolls to be somewhat more compatible with Cepheus Light rules.  The macro adds an actor's "Tactics" skill level to its initiative roll.  To use it, start combat normally and have the players roll for initiative.  After all actors have rolled (including GM controlled actors), run the macro and it will adjust the initiative roll upwards if the actor has the "Tactics" skill - otherwise there is no change.  
+This [Update initiative.js](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Update%20Initiative/UpdateInitiative%20v0_8.js) simple macro adjust initiative rolls to be somewhat more compatible with Cepheus Light rules.  The macro adds an actor's "Tactics" skill level to its initiative roll.  To use it, start combat normally and have the players roll for initiative.  After all actors have rolled (including GM controlled actors), run the macro and it will adjust the initiative roll upwards if the actor has the "Tactics" skill - otherwise there is no change.  
 
 Limitations:
 * The macro works only if the skill name is "Tactics".  
