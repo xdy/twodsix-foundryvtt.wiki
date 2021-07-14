@@ -62,7 +62,7 @@ Rolling for available goods can either be random (the default) or per the planet
 Some things that this macro doesn’t handle -
 * Illegal goods are still part of the random roll of goods offered
 * The sell and buy prices aren’t tied to one another, so there can be some odd pricing effects leading to arbitrage windfalls for the players.  This is how the rules work (as best I understand).
-* The macro only uses planet trade codes for the Cepheus Light rules.  The Cepheus Engine have some minor differences for the "Ba" that could be added to the macro to make it more complete.
+* The macro only uses planet trade codes for the Cepheus Light rules.  The Cepheus Engine have some minor differences for the trade code  "Ba" that could be added to the macro to make it more complete.
 
 ### UWP Translator
 The [UWP Translator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/UWP%20Translator/UPP%20Translator%20v0_8.js) macro takes a UWP code and generates a description based on that code.  This macro uses Rollable Tables found in the subfolder [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json) - so install those per the instructions above. There are twelve tables in total.  To run the macro, enter the 8 character UWP code (e.g. C898666-5) into the text field and press the OK button.  A popup window opens with the translation.
