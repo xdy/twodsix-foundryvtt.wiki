@@ -105,7 +105,7 @@ Each planet icon has specific data shown:
 * 3 o'clock: Bases icons.  These include gas giant (Jupiter), Naval (stars), scout (ship), and pirate (skull).
 * 6 o'clock: Planet/System name
 * 9 o'clock: Planet system allegiance code.  Color indicates zone (red or amber if applicable).
-* Planet Icon: Planets are round circles with Starport Code in the middle.  Asteroids use an asteroid icon instead but also show the starwort code.  The colors of planets correspond to certain trade codes: blue = water world, green = garden world, orange = fluid world, dark grey = barren world, gold/brown = desert, and light blue = ice capped.  The size of the circle is proportional to the planet size code.
+* Center Icon (and notes link): Planets are round circles with Starport Code in the middle.  Asteroids use an asteroid icon instead but also show the starport code.  The colors of planets correspond to certain trade codes: blue = water world, green = garden world, orange = fluid world, dark grey = barren world, gold/brown = desert, and light blue = ice capped.  The size of the circle is proportional to the planet size code.
 
 To use the macro: 
 1. Install the UWP tables, [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json).
