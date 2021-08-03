@@ -93,5 +93,28 @@ These rollable tables in the Foundry VTT format implement two sets of encounter 
 * The [Random Encounters Table](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/fvtt-RollTable-Random_Encounters.json) implements the roll table appearing in [Chapter 14 (Social Encounters)](https://www.orffenspace.com/cepheus-srd/social-encounters.html) of the CE SRD rules.  
 * The subfolder [Starship Encounters](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Random%20Tables/Starship%20Encounters) implements the cascading roll tables for Starship Encounters from the CE SRD rules in [Chapter 15 (Starship Encounters)](https://www.orffenspace.com/cepheus-srd/starship-encounters.html#space-encounter-descriptions). All the tables in the sub folder must be installed for the tables to work correctly. The main table is [fvtt-RollTable-Starship_Encounters.json](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/Starship%20Encounters/fvtt-RollTable-Starship_Encounters.json)- roll from that table.  The rest of the tables cascade from it.
 
+### Planet Icons
+This macro imports a subsection description using the SEC format and creates:
+* A new scene with the planets mapped using icons and displaying key system data
+* A set of journal entires in a folder, linked by notes, that correspond to each planet UWP description.
+
+It is specifically designed to work with the subsection output from  https://www.orffenspace.com/cepheus-srd/tools/subsector-generator.html
+
+Each planet icon has specific data shown:
+* 12 o'clock: either the UWP for the planet or the trade codes (option selected by user on input window)
+* 3 o'clock: Bases icons.  These include gas giant (Jupiter), Naval (stars), scout (ship), and pirate (skull).
+* 6 o'clock: Planet/System name
+* 9 o'clock: Planet system allegiance code.  Color indicates zone (red or amber if applicable).
+* Planet Icon: Planets are round circles with Starport Code in the middle.  Asteroids use an asteroid icon instead but also show the starwort code.  The colors of planets correspond to certain trade codes: blue = water world, green = garden world, orange = fluid world, dark grey = barren world, gold/brown = desert, and light blue = ice capped.  The size of the circle is proportional to the planet size code.
+
+To use the macro: 
+1. Install the UWP tables, [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json).
+1. Run the macro and paste the planet data into the text box.  It should be of the SEC format. Paste ONLY the text where the planet(s) is/are defined (not the format information), e.g. "Diavlo        0101 D7B1000-7   Ba, Fl           A  010 Na". The input can handle multiple lines.
+1. Select the UWP or Trade Codes button (this chooses what information is shown at the 12 o'clock position)
+1. Wait - eventually the new planets should show up in a new scene "Temp Scene", which you should rename.  The planet icons are note links to journal descriptions, which are placed in a new folder "Export Folder".
+
+If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled.
+
+_Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
 
 _to be continued_
