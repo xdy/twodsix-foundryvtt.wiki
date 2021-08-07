@@ -94,11 +94,11 @@ These rollable tables in the Foundry VTT format implement two sets of encounter 
 * The subfolder [Starship Encounters](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Random%20Tables/Starship%20Encounters) implements the cascading roll tables for Starship Encounters from the CE SRD rules in [Chapter 15 (Starship Encounters)](https://www.orffenspace.com/cepheus-srd/starship-encounters.html#space-encounter-descriptions). All the tables in the sub folder must be installed for the tables to work correctly. The main table is [fvtt-RollTable-Starship_Encounters.json](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/Starship%20Encounters/fvtt-RollTable-Starship_Encounters.json)- roll from that table.  The rest of the tables cascade from it.
 
 ### Planet Icons
-This macro imports a subsection description using the SEC format and creates:
+This macro imports a subsector description using the SEC format and creates:
 * A new scene with the planets mapped using icons and displaying key system data
 * A set of journal entires in a folder, linked by notes, that correspond to each planet UWP description.
 
-It is specifically designed to work with the subsection output from  https://www.orffenspace.com/cepheus-srd/tools/subsector-generator.html
+It is specifically designed to work with the subsector output from  https://www.orffenspace.com/cepheus-srd/tools/subsector-generator.html
 
 Each planet icon has specific data shown:
 * 12 o'clock: either the UWP for the planet or the trade codes (option selected by user on input window)
@@ -115,6 +115,6 @@ To use the macro:
 
 If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled.
 
-_Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
+_Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction.  Also, the icons don't display correctly when using a Firefox browser._
 
 _to be continued_
