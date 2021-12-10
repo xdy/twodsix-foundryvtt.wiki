@@ -10,6 +10,8 @@ Currently these are the subfolders:
 * [Trade Tables](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Trade%20Goods%20Generator) - this macro and associated tables generate a trade goods list with quantities available along with buy/sell prices using a planet's UWP (Universal World Profile)
 * [UWP Translator](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator) - this macro and corresponding tables generates a simple planet description based on the UWP code.
 * [Update Initiative](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Update%20Initiative) - this macro adds a character's tactics skill to its initiative roll (after rolling).  This makes the initiative partially compatible with Cepheus Light rules (it still does not account for leadership).
+* [Cepheus Deluxe Wounds](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Cepheus%20Deluxe%20Wounds) - this macro sets status icons on all tokens in a scene for wounded, dead and unconscious status.
+* [Planet Mapper](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Planet%20Mapper) - a set of macros to import standard subsection data and create a correspond scene along with journal entries in FVTT.
 
 ## How to import
 ### Import a Macro
