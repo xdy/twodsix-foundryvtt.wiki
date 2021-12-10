@@ -115,6 +115,8 @@ To use the macro:
 
 If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled.
 
+A version is also available to import Cepheus Deluxe Galaxy output.  To use, install the same tables per above. Then, copy and paste the table text on the right-hand side of a subsector for CDG - _omitting_ the header row. 
+
 _Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
 
 ### [Apply Wound Status icons for Cepheus Deluxe] ()
