@@ -119,7 +119,7 @@ A version is also available to import Cepheus Deluxe Galaxy output.  To use, ins
 
 _Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
 
-### [Apply Wound Status icons for Cepheus Deluxe] ()
+### [Apply Wound Status icons for Cepheus Deluxe](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Cepheus%20Deluxe%20Wounds/applyWounds4.js)
 This macro applies status indicators for the wounded states for Cepheus Deluxe using the FVTT system standard status indicators: "bleeding" (for wounded), "unconscious", and "dead".  Bleeding is tinted yellow or red for minor and serious wounds, respectively.  It applies to all actors on the canvas.  It only checks when used, so any change to a token's damage the code must be run again.  The code also makes an automatic roll for unconsciousness and applies that state if roll fails.  Since this macro is using the default status effects, any of the markers can be reset by right clicking on the token and selecting the status effects option.  For example, someone were to use a hero point and succeed to avoid unconsciousness, the GM could turn the unconscious icon off by hand.  
 
 _to be continued_
