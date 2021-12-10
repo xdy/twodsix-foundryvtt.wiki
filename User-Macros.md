@@ -94,7 +94,7 @@ These rollable tables in the Foundry VTT format implement two sets of encounter 
 * The subfolder [Starship Encounters](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Random%20Tables/Starship%20Encounters) implements the cascading roll tables for Starship Encounters from the CE SRD rules in [Chapter 15 (Starship Encounters)](https://www.orffenspace.com/cepheus-srd/starship-encounters.html#space-encounter-descriptions). All the tables in the sub folder must be installed for the tables to work correctly. The main table is [fvtt-RollTable-Starship_Encounters.json](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/Starship%20Encounters/fvtt-RollTable-Starship_Encounters.json)- roll from that table.  The rest of the tables cascade from it.
 
 ### Planet Icons
-This macro imports a subsector description using the SEC format and creates:
+This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Planet%20Mapper/PlanetIcons%20v5b.js) imports a subsector description using the SEC format and creates:
 * A new scene with the planets mapped using icons and displaying key system data
 * A set of journal entires in a folder, linked by notes, that correspond to each planet UWP description.
 
@@ -115,7 +115,7 @@ To use the macro:
 
 If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled.
 
-A version is also available to import Cepheus Deluxe Galaxy output (https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Planet%20Mapper/CepheusDeluxeGalaxyImporter.js).  To use, install the same tables per above. Then, copy and paste the table text on the right-hand side of a subsector for CDG - _omitting_ the header row. 
+A [version](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Planet%20Mapper/CepheusDeluxeGalaxyImporter.js) is also available to import Cepheus Deluxe Galaxy output.  To use, install the same tables per above. Then, copy and paste the table text on the right-hand side of a subsector for CDG - _omitting_ the header row. 
 
 _Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
 
