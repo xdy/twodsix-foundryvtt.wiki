@@ -1,3 +1,4 @@
+## Creating and using the Ship sheet
 In the ‘Actors directory’ of the FoundryVTT UI click on the Create Actor tab. This will open up a new window with options of Name: Type: and Folder: 
 
 Name and Folder are user options and can be as you wish. The Type option gives a drop down of either Character or Ship; you need to choose ship. This will create a new actor in your selected folder.
