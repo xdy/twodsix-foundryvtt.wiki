@@ -1,4 +1,3 @@
-## Creating and using the Ship sheet
 In the ‘Actors directory’ of the FoundryVTT UI click on the Create Actor tab. This will open up a new window with options of Name: Type: and Folder: 
 
 Name and Folder are user options and can be as you wish. The Type option gives a drop down of either Character or Ship; you need to choose ship. This will create a new actor in your selected folder.
@@ -40,7 +39,7 @@ Below these you will find a tab bar showing:
 
 **Power Management:** This shows maximum power available and current usage as defined by the components used the adjacent boxes, Systems, M-Drive, J-Drive, Sensors and Weapons show the power usage of each component as defined by the rule set you have opted for.
 
-## Tabs:
+## Tabs
 **Positions:** This allows the creation of ship’s stations predominantly, but not limited to, use during ship to ship combat
 
 **Crew:** Shows the crew roster
