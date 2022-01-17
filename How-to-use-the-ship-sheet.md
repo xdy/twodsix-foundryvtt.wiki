@@ -67,10 +67,13 @@ Clicking on the spanner icon will open a new window:
 **Travellers:** Ignore this for now, this will populate automatically as you drag and drop the Character
 
 **Actions:** click on the + and it will add a new action. 
-* Order is a numeric value again showing position
-* Name  (New Action by default) name the action eg Electronic Warfare, Command and Control, Fire Beam Laser
-* Macro/Skill Type in the skill name used. This will need to be as typed on the character sheet with the same capital, space etc  eg. Electronics(Sensors) if you add /CHR8+ afte the skill name Electronics (Sensors)/CHR8+ this will default the roll to the stated difficulty level. Ie Average (8+), Electronics (Sensors)/CHR10+ will make it a Difficult roll (10+)
-* Action Type drop down list Chat, Skill Roll, Fire Energy Weapon. Select either Skill roll or Fire Energy Weapon
+* **Order** is a numeric value again showing position
+* **Name**  (New Action by default) name the action e.g. Electronic Warfare, Command and Control, Fire Beam Laser
+* **Macro/Skill** This is what is given to the action type
+  * For "Chat" it is simply what should be outputted in the chat when executing the action
+  * For "Skill Roll" The skill name has to be provide. Optionally one can also override the default characteristic for that skill or override the difficulty. The skill name will need to be as typed on the character sheet with the same capital, space etc  e.g. `Electronics (Sensors)`. If you want to override the characteristic add `/CHR` after the skill name, for example `Electronics (Sensors)/INT`. To override the difficulty you add it by typing a space and a number followed by a plus, e.g. `Electronics (Sensors) 10+`. You can both override the characteristic and difficulty at the same time as well (`Electronics (Sensors)/DEX 6+`).
+  * For "Fire Energy Weapons" you put in a skill (as described above) and additionally a component to use. Currently this feature is quite limited and will make a skill roll and output as a chat message that you hit with the component that was given. In the future this action will be expanded with damage dealing features. To add a component use a COMPONENT_ID listed at the bottom of the ship position window and add it after the skill name like this: `Electronics (Sensors)/DEX 6+=5vRuvb62Au6zSX1t` (the characteristic and difficulty is optional here as well).
+* **Action Type** drop down list for the action types described above (Chat, Skill Roll, Fire Energy Weapon).
 
 *Components:* this will auto populate from the Component tab and will be used for future development
 
