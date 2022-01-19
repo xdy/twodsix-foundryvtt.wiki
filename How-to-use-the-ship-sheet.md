@@ -36,7 +36,7 @@ Below these you will find a tab bar showing:
 
 **Armour:** Shows the armour value of the hull as defined at ship build and any subsequent modification
 
-**Total Mass:** shows the mass of the ship due to components used during the build
+**Total Mass:** shows the mass of the hull size (displacement) defined during the build process.  It represents the maximum mass the ship can carry.
 
 **Power Management:** This shows maximum power available and current usage as defined by the components used the adjacent boxes, Systems, M-Drive, J-Drive, Sensors and Weapons show the power usage of each component as defined by the rule set you have opted for.
 
