@@ -115,7 +115,7 @@ To use the macro:
 1. Select the UWP or Trade Codes button (this chooses what information is shown at the 12 o'clock position)
 1. Wait - eventually the new planets should show up in a new scene "Temp Scene", which you should rename.  The planet icons are note links to journal descriptions, which are placed in a new folder "Export Folder".
 
-If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled.
+If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled. _Please make certain that notes display toggle is "true"._
 
 A [version](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Planet%20Mapper/CepheusDeluxeGalaxyImporter.js) is also available to import Cepheus Deluxe Galaxy output.  To use, install the same tables per above. Then, copy and paste the table text on the right-hand side of a subsector for CDG - _omitting_ the header row. 
 
