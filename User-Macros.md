@@ -83,11 +83,8 @@ to
 >   ];
 
 ### Update Initiative
-This [Update initiative](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Update%20Initiative/UpdateInitiative%20v0_8.js) simple macro adjust initiative rolls to be somewhat more compatible with Cepheus Light rules.  The macro adds an actor's "Tactics" skill level to its initiative roll.  To use it, start combat normally and have the players roll for initiative.  After all actors have rolled (including GM controlled actors), run the macro and it will adjust the initiative roll upwards if the actor has the "Tactics" skill - otherwise there is no change.  
-
-Limitations:
-* The macro works only if the skill name is "Tactics".  
-* This macro does not adjust for the Leadership skill per the CL rules because that adjustment is made every round.
+This macro is OBE as there is now a way to reference skills in the initiative formula directly.  For Cepheus Deluxe, this looks like:
+"2d6 + @skills.Tactics_ + @characteristics.intelligence.mod"
 
 ### Random Tables
 These rollable tables in the Foundry VTT format implement two sets of encounter tables from the Cepheus Engine rules.  They need to be imported into your Foundry VTT world per the instructions above.  These aren't macros but rather full roll tables that work as any other roll table in Foundry. 
