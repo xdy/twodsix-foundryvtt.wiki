@@ -5,21 +5,46 @@ Name and Folder are user options and can be as you wish. The Type option gives a
 
 Left clicking on the name of the new ship will open up the ship sheet
 
-Top left hand corner of the sheet show the ship’s image. This can be changed by clicking on the image or via various modules such as Art Galley or Tokenizer, just as you would for an actor’s Character sheet.
+Top left hand corner of the sheet show the ship’s image. This can be changed by clicking on the image or via various modules such as Art Galley, just as you would for an actor’s Character sheet.  The image is not usable with Tokenizer.
 
 To the right of the image is the name as selected when the sheet was created. This can be edited from the sheet.
 
 Also to the right of the image there are a number of icons 
-* Ship Hull
-* Fuel
-* Armour
-* Total Mass
-  * Power management Power Used and Max
-  * Systems
-  * M-Drive
-  * J-Drive
-  * Sensors
-  * Weapons
+* Ship Hull - current and max hull points
+* Fuel - current and maximum fuel available.  Currently, this field is a manually updated.
+* Armour - type of armor installed
+* Displacement - the maximum mass the ship can hold
+* Power management or Power and Weight Management section that contains further data on ship components
+
+
+
+
+**Ship Hull:** This shows the current and Maximum Hull points designated to the ship during the build process according to which rule set you have opted for.
+
+**Fuel:**  shows fuel capacity of the ship and current fuel available
+
+**Armour:** Shows the armour value/type of the hull as defined at ship build and any subsequent modification
+
+**Displacement** shows the mass of the hull size (displacement) defined during the build process.  It represents the maximum mass the ship can carry.
+
+
+### Power management
+  * Power Used and Max generated (based on all installed and operating power components)
+  * Systems - all systems power usage other than dives, sensors and weapons components
+  * M-Drive - sum of power draw for all drive components with "m-Drive" or "m drive" in name
+  * J-Drive - sum of power draw for all drive components with "j-Drive" or "j drive" in name
+  * Sensors - all sensor components power usage
+  * Weapons - all weapons components power usage
+_Note that power is only included for those components that have an on or damaged status.  Also, power draw / generated is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * power draw/generated_
+
+### Power and Weight Management
+  * Power Used and Max generated (based on all installed and operating power components)
+  * Systems - total weight for all systems that are not cargo, fuel, or vehicle components
+  * Cargo - the total weight for all cargo components
+  * Fuel - the total weight for all fuel components
+  * Vehicles - the total weight for all vehicle components
+  * Avail. (Available) - weight (mass) available to be carried by the ship.  It is equal to the displacement minus the total mass of components.
+_Note that weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity._
 
 Below these you will find a tab bar showing:
 * Crew
@@ -28,17 +53,6 @@ Below these you will find a tab bar showing:
 * Cargo
 * Finances
 * Notes
-
-
-**Ship Hull:** This shows the current and Maximum Hull points designated to the ship during the build process according to which rule set you have opted for.
-
-**Fuel:**  shows fuel capacity of the ship and current fuel available
-
-**Armour:** Shows the armour value of the hull as defined at ship build and any subsequent modification
-
-**Total Mass:** shows the mass of the hull size (displacement) defined during the build process.  It represents the maximum mass the ship can carry.
-
-**Power Management:** This shows maximum power available and current usage as defined by the components used the adjacent boxes, Systems, M-Drive, J-Drive, Sensors and Weapons show the power usage of each component as defined by the rule set you have opted for.
 
 ## Tabs
 **Positions:** This allows the creation of ship’s stations predominantly, but not limited to, use during ship to ship combat
