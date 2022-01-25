@@ -44,7 +44,7 @@ _Note that power is only included for those components that have an on or damage
   * Fuel - the total weight for all fuel components
   * Vehicles - the total weight for all vehicle components
   * Avail. (Available) - weight (mass) available to be carried by the ship.  It is equal to the displacement minus the total mass of components.
-_Note that weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity._
+_Note that weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. Unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Percentage?". _
 
 Below these you will find a tab bar showing:
 * Crew
