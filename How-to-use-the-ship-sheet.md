@@ -63,6 +63,8 @@ Below these you will find a tab bar showing:
 
 **Locker:** The ship locker and allow the cataloging of equipment stored in the Ship’s Locker 
 
+**Cargo** The manifest of cargo components and notes for tracking cargo
+
 **Finance:** A basic text field to allow the tracking of funds
 
 **Notes:** This is a simple text box to allow the GM or player to add reference notes about the given ship
