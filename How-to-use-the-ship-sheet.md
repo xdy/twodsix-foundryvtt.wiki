@@ -14,6 +14,7 @@ Also to the right of the image there are a number of icons
 * Fuel - current and maximum fuel available.  Currently, this field is a manually updated.
 * Armour - type of armor installed
 * Displacement - the maximum mass the ship can hold
+* TL - the technical level for the ship
 * Power management or Power and Weight Management section that contains further data on ship components
 
 
@@ -39,14 +40,14 @@ Also to the right of the image there are a number of icons
 _Note that power is only included for those components that have an on or damaged status.  Also, power draw / generated is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * power draw/generated_
 
 ### Power and Weight Management
-  * Power Used and Max generated (based on all installed and operating power components)
+  * Power Used and Max generated (based on all installed and operating components (consumed show as used and generated show as max)
   * Systems - total weight for all systems that are not cargo, fuel, or vehicle components
   * Cargo - the total weight for all cargo components
   * Fuel - the total weight for all fuel components
   * Vehicles - the total weight for all vehicle components
   * Avail. (Available) - weight (mass) available to be carried by the ship.  It is equal to the displacement minus the total mass of components.
 
-_Note that weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. Unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Percentage?"._
+_Note that weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. Unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Weight is Percentage?"._
 
 Below these you will find a tab bar showing:
 * Crew
