@@ -18,7 +18,7 @@ Currently these are the subfolders:
 1. Open the macro (a file with the extension .js) in GitHub and select the "raw" option in the upper right of the code window
 1. Copy all the text (control-a or cmd-a then control-c or cmd-c, depending on your operating system)
 1. Click on a blank item in the macro toolbar in FoundryVTT
-1. A "New Macro" window should open - paste the copied text in the "Command" window
+1. A "New Macro" window should open - paste the copied text in the "Command" window (cmd-v or control-v)
 1. Select "Script" as the "Type"
 1. Type in a helpful name where it says "New Macro"
 1. (optional) Add an icon by clicking on the dice graphic in the upper left corner
@@ -84,7 +84,7 @@ to
 
 ### Update Initiative
 This macro is OBE as there is now a way to reference skills in the initiative formula directly.  For Cepheus Deluxe, this looks like:
-"2d6 + @skills.Tactics_ + @characteristics.intelligence.mod"
+"2d6 + @skills.Tactics + @characteristics.intelligence.mod"
 
 ### Random Tables
 These rollable tables in the Foundry VTT format implement two sets of encounter tables from the Cepheus Engine rules.  They need to be imported into your Foundry VTT world per the instructions above.  These aren't macros but rather full roll tables that work as any other roll table in Foundry. 
