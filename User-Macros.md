@@ -16,11 +16,11 @@ Currently these are the subfolders:
 ## How to import
 ### Import a Macro
 1. Open the macro (a file with the extension .js) in GitHub and select the "raw" option in the upper right of the code window
-1. Copy all the text (control-a or cmd-a depending on your operating system)
+1. Copy all the text (control-a or cmd-a then control-c or cmd-c, depending on your operating system)
 1. Click on a blank item in the macro toolbar in FoundryVTT
 1. A "New Macro" window should open - paste the copied text in the "Command" window
 1. Select "Script" as the "Type"
-1. Type in a helpful name where it Says "New Macro"
+1. Type in a helpful name where it says "New Macro"
 1. (optional) Add an icon by clicking on the dice graphic in the upper left corner
 1. Select "Save Macro" button
 
