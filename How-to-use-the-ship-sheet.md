@@ -38,7 +38,6 @@ _Note that power is only included for those components that have an on or damage
   * Vehicles - the total weight for all vehicle components
   * Avail. (Available) - weight (mass) available to be carried by the ship.  It is equal to the displacement minus the total mass of components.
 
-_Note that weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. Unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Weight is Percentage?"._
 
 Below these you will find a tab bar showing:
 * Crew
@@ -92,6 +91,19 @@ This process will need to be done for each position. Each position can have sing
 Once positions are created the Character can be dragged to the new position. This will link all actions to the individual character and utilise their skills for the action. 
 
 A position can have more than one Character but a Character can only be at one given position at a time. To remove the Character from the position either drag him/her to another position or to remove totally drag to a neutral area of the ship sheet (do not drag over to the screen/canvas as this will place the token there)
+
+## Component Data
+The component data is used to auto calculate ship weight, power and cost information (if the option is enabled.  To make such calculations work correctly, one needs to understand some important concepts. Key to all these calculations is the hull displacement value (ship size).  Several calculations need this value to work correctly, so it is important to enter a value in the upper right corner of the sheet.
+
+### Component Weight
+Weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. However, unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Weight is Percentage?".
+
+For hull components, there is a special designation possible: "Is Baseline Hull?" (a checkbox).  If this box checked, the calculations assume that the component designates the displacement of the hull and the weight is not included as part of the carrying capacity (as it defines the maximum carrying capacity).  If autocalc is enabled and there is no valid displacement value entered, the sheet will fill in a displacement value based on a hull component that is the baseline hull.
+
+### Component Power
+A component may either consume power or generate it.  The default is that a component consumes power unless it is a power component (then it assumes it generates power).  The "Generates Power?" checkbox may be changed to override these defaults.  For the single-line components listing, power generating components are listed with a "+" before their power values.
+
+### Component Price
 
 
 Enjoy!
