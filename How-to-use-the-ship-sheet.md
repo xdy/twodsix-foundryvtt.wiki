@@ -9,25 +9,16 @@ Top left hand corner of the sheet show the ship’s image. This can be changed b
 
 To the right of the image is the name as selected when the sheet was created. This can be edited from the sheet.
 
-Also to the right of the image there are a number of icons 
-* Ship Hull - current and max hull points
-* Fuel - current and maximum fuel available.  Currently, this field is a manually updated.
-* Armour - type of armor installed
-* Displacement - the maximum mass the ship can hold
+Also to the right of the image there are a number of data fields 
+* Displacement - The hull size (displacement) defined during the build process.  It represents the maximum mass the ship can carry.
 * TL - the technical level for the ship
+* Jump - the jump drive rating for the ship (in parsecs / hexes)
+* Thrust - the thrust rating for the m-drive in G
+* Fuel - current and maximum fuel available.  Currently, this field is a manually updated.
+* Overdrive - a checkbox to indicate ship is in overdrive
+* Ship Hull - current and max hull points designated during the build process, according to which rule set you have opted for
+* Armor - type of armor installed (description) and the current and max armor points
 * Power management or Power and Weight Management section that contains further data on ship components
-
-
-
-
-**Ship Hull:** This shows the current and Maximum Hull points designated to the ship during the build process according to which rule set you have opted for.
-
-**Fuel:**  shows fuel capacity of the ship and current fuel available
-
-**Armour:** Shows the armour value/type of the hull as defined at ship build and any subsequent modification
-
-**Displacement** shows the mass of the hull size (displacement) defined during the build process.  It represents the maximum mass the ship can carry.
-
 
 ### Power management
   * Power Used and Max generated (based on all installed and operating power components)
@@ -68,7 +59,7 @@ Below these you will find a tab bar showing:
 
 **Cargo** The manifest of cargo components and notes for tracking cargo
 
-**Finance:** A basic text field to allow the tracking of funds
+**Finance:** A basic text field to allow the tracking of funds.  At the top are the ship hull's basic costs: purchase value, 40-year mortgage value, and monthly maintenance costs.  If auto calc is enabled, these values are calculated based on the component data.  Otherwise the fields are manual entry.
 
 **Notes:** This is a simple text box to allow the GM or player to add reference notes about the given ship
 
