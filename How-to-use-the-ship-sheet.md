@@ -96,7 +96,7 @@ A position can have more than one Character but a Character can only be at one g
 The component data is used to auto calculate ship weight, power and cost information (if the option is enabled.  To make such calculations work correctly, one needs to understand some important concepts. Key to all these calculations is the hull displacement value (ship size).  Several calculations need this value to work correctly, so it is important to enter a value in the upper right corner of the sheet.
 
 ### Component Weight
-Weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. However, unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Weight is Percentage?".
+Weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. However, unit Weight may also be expressed as a percentage of the displacement weight (e.g. armor).  To calculate using percentage, enter the percentage in integer form (e.g. 10 for 10%) and check the box "Weight is Percentage?".  For example, this calculation method is a typical method for components such as drives.  For systems such as Cepheus Deluxe the percentage value to enter can be a bit tricky as there is both a base percentage and a scaling factor due to TL.  For example, a TL 11, m-drive rated at 2G has a base value of 1.5% and an associated scaling factor of 1.1.  The % displacement weight value to enter on the component sheet is 1.65 (1.5*1.1).
 
 For hull components, there is a special designation possible: "Is Baseline Hull?" (a checkbox).  If this box checked, the calculations assume that the component designates the displacement of the hull and the weight is not included as part of the carrying capacity (as it defines the maximum carrying capacity).  If autocalc is enabled and there is no valid displacement value entered, the sheet will fill in a displacement value based on a hull component that is the baseline hull.
 
@@ -104,8 +104,10 @@ For hull components, there is a special designation possible: "Is Baseline Hull?
 A component may either consume power or generate it.  The default is that a component consumes power unless it is a power component (then it assumes it generates power).  The "Generates Power?" checkbox may be changed to override these defaults.  For the single-line components listing, power generating components are listed with a "+" before their power values.
 
 ### Component Price
-
+there are four different ways to calculate a component price:
+1. "MCr per unit": This method prices a component as the price value entered times the total quantity.
+2. "MCr per component ton": This method prices a component as the price value entered times the component's weight. Note that this weight may be dependent on the hull displacement, so it is important to enter a valid displacement value.
+3. "MCr per hull ton": This method prices a component as the price value entered times the hull's displacement weight.  again a valid displacement value is necessary. 
+4. "Percent of base hull value":  This method prices a component as percentage of the base hull value (the hull component designated as "Is Baseline Hull"). This is typical for components such as armor.
 
 Enjoy!
-	
-
