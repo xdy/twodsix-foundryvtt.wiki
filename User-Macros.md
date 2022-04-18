@@ -12,7 +12,8 @@ Currently these are the subfolders:
 * [Update Initiative](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Update%20Initiative) - this macro adds a character's tactics skill to its initiative roll (after rolling).  This makes the initiative partially compatible with Cepheus Light rules (it still does not account for leadership).
 * [Cepheus Deluxe Wounds](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Cepheus%20Deluxe%20Wounds) - this macro sets status icons on all tokens in a scene for wounded, dead and unconscious status.
 * [Planet Mapper](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Planet%20Mapper) - a set of macros to import standard subsection data and create a correspond scene along with journal entries in FVTT.
-
+* [Animal Reaction](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction) -  a macro to make animal reaction role for Cepheus Deluxe.
+* [Roll from Table with DM](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Roll%20from%20Table%20with%20DM) - provides an example macro to make RollTable roll with a user input DM
 ## How to import
 ### Import a Macro
 1. Open the macro (a file with the extension .js) in GitHub and select the "raw" option in the upper right of the code window
@@ -124,7 +125,9 @@ _Please be aware that the macro assumes that the input matches the expected form
 (_**This feature is now implemented in the system - files kept for backwards compatibility**_)
 
 ### Animal Reaction 
-This macro(https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction/animalReaction.js) implements an animal reaction roll per Cepheus Deluxe rules.
+This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction/animalReaction.js) implements an animal reaction roll per Cepheus Deluxe rules.
 
+###Roll Table with DM
+This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Roll%20from%20Table%20with%20DM) - provides an example macro to make RollTable roll with a user input dice modifier.  To adapt, change the table name on line 23.
 
 _to be continued_
