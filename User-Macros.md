@@ -127,7 +127,7 @@ _Please be aware that the macro assumes that the input matches the expected form
 ### Animal Reaction 
 This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction/animalReaction.js) implements an animal reaction roll per Cepheus Deluxe rules.
 
-###Roll Table with DM
+### Roll Table with DM
 This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Roll%20from%20Table%20with%20DM) - provides an example macro to make RollTable roll with a user input dice modifier.  To adapt, change the table name on line 23.
 
 _to be continued_
