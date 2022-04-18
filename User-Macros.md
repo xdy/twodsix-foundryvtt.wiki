@@ -118,11 +118,13 @@ A [version](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Pl
 
 _Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
 
-### [Apply Wound Status icons for Cepheus Deluxe](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Cepheus%20Deluxe%20Wounds/applyWounds4.js)
+### Apply Wound Status icons for Cepheus Deluxe
+[link](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Cepheus%20Deluxe%20Wounds/applyWounds4.js)
+
 (_**This feature is now implemented in the system - files kept for backwards compatibility**_)
 
-### Animal Reaction (https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/)
-This macro implements an animal reaction roll for Cepheus Deluxe
+### Animal Reaction 
+This macro(https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction/animalReaction.js) implements an animal reaction roll per Cepheus Deluxe rules.
 
 
 _to be continued_
