@@ -1,19 +1,6 @@
 # User Macro Description and Discussion
-The folder [user_macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros) contains a series of script macros that can be run inside of foundry.  These macros extend or add utilities to help the GM or player.  Each subfolder of the [user_macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros) directory holds macros and rollable tables associated with different functionality.  _Please note that the macros have been updated for FVTT version 0.8+.  The updated macros end with 'v0.8'.  The links reflect the new macros.  The older versions also reside in the repository._
+The user macros now are included as part of the installed compendiums for the system.  The files in these wiki folders will no longer be maintained.  The descriptions are still accurate and useful.
 
-## Organization of the Folder
-Currently these are the subfolders:
-
-* [Healing Macros](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Healing%20Macros) - these macros automate the healing of actors by other actors.
-* [NPC Parsers](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/NPC%20Parsers) - these macros automate the character or NPC generation process by importing output from several online generators and creating a filled-in actor in twodsix
-* [Rollable Tables](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Random%20Tables) - these files are rollable tables that can be imported into Foundry
-* [Trade Tables](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Trade%20Goods%20Generator) - this macro and associated tables generate a trade goods list with quantities available along with buy/sell prices using a planet's UWP (Universal World Profile)
-* [UWP Translator](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator) - this macro and corresponding tables generates a simple planet description based on the UWP code.
-* [Update Initiative](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Update%20Initiative) - this macro adds a character's tactics skill to its initiative roll (after rolling).  This makes the initiative partially compatible with Cepheus Light rules (it still does not account for leadership).
-* [Cepheus Deluxe Wounds](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Cepheus%20Deluxe%20Wounds) - this macro sets status icons on all tokens in a scene for wounded, dead and unconscious status.
-* [Planet Mapper](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Planet%20Mapper) - a set of macros to import standard subsection data and create a correspond scene along with journal entries in FVTT.
-* [Animal Reaction](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction) -  a macro to make animal reaction role for Cepheus Deluxe.
-* [Roll from Table with DM](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Roll%20from%20Table%20with%20DM) - provides an example macro to make RollTable roll with a user input DM
 ## How to import
 ### Import a Macro
 1. Open the macro (a file with the extension .js) in GitHub and select the "raw" option in the upper right of the code window
@@ -42,18 +29,18 @@ The table will automatically be renamed.  _Note: most of the macros that use a r
 This section provides a brief description of what the macros do and how to use them.
 
 ### Healing Macros
-* [heal_GM_or_player](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Healing%20Macros/HealGMorPlayer%20v0_8.js) - This macro lets a character make a medicine check / skill roll to heal a player (first aid).  The player must have a medkit /medical kit.  A successful roll removes player damage per the effect of the roll.  The characteristic order of healing is, 'endurance', 'strength', 'dexterity'.  The "multiplier" constant in the macro is used to adjust the healing amount different rules sets (some rules multiply the effect to calculate the healed damage).  The default multiplier is 1.0 (at line 1).  This value can be changed to suit your rules set.  To run the macro as a GM, you must first target a token (the player being healed) on the current scene. Do this by right clicking the token and select the target button (the bullseye). Next, select the healer by left clicking on that player's token. Run the macro.  To run as the healing player, you just need to target the actor to be healed. _The macro will not work as a player unless you have "owner" permissions on the target._
-* [Improved_first_aid](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Healing%20Macros/FirstAid%20v0_8.js) - When the player wants to roll their own Medicine check but does not have permissions to change another character's health, this macro takes the _last_ medicine check in the chat log and applies the healing effect.  It is run by the GM and the healed character must be targeted (as the similar macro above).
+* **Heal for GM or Player** - This macro lets a character make a medicine check / skill roll to heal a player (first aid).  The player must have a medkit /medical kit.  A successful roll removes player damage per the effect of the roll.  The characteristic order of healing is, 'endurance', 'strength', 'dexterity'.  The "multiplier" constant in the macro is used to adjust the healing amount different rules sets (some rules multiply the effect to calculate the healed damage).  The default multiplier is 1.0 (at line 1).  This value can be changed to suit your rules set.  To run the macro as a GM, you must first target a token (the player being healed) on the current scene. Do this by right clicking the token and select the target button (the bullseye). Next, select the healer by left clicking on that player's token. Run the macro.  To run as the healing player, you just need to target the actor to be healed. _The macro will not work as a player unless you have "owner" permissions on the target._
+* **First Aid** - When the player wants to roll their own Medicine check but does not have permissions to change another character's health, this macro takes the _last_ medicine check in the chat log and applies the healing effect.  It is run by the GM and the healed character must be targeted (as the similar macro above).
 
 ### NPC Parsers
 These series of macros take the output of various, online character generators and convert that information into a format that is compatible with a twodsix actor.  While the title says NPC, the generated actor could also be used for a player.  The macros do their best job at matching skills to the installed skills compendiums.  However, cascaded skills are not handled very robustly at this time.  Another limitation of the skill matching is that the names must be an exact match.  For example, a case where the skill is listed on the webpage as "Admin" would not match a compendium skill listed as "Administration".  The macros try to correct some of these issues based on known naming differences.  But again are not robust to handle all possible name variants.  These importers are only meant for _one_ character at a time.  Moreover, each has specific requirements for the text scope copied (described for each below).
-* [2e Parser for Traveller Tools](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/2e%20Character%20Parser%20for%20traveller%20tools%20v0_8.js) - This macro imports a character from [https://travellertools.azurewebsites.net/](https://travellertools.azurewebsites.net/).  It defaults to the included 2e skills compendium. If it doesn't match a skill to an existing compendium entry it creates a new one for the actor.  To use it: a) run the macro,
+* **2e Parser for Traveller Tools** - This macro imports a character from [https://travellertools.azurewebsites.net/](https://travellertools.azurewebsites.net/).  It defaults to the included 2e skills compendium. If it doesn't match a skill to an existing compendium entry it creates a new one for the actor.  To use it: a) run the macro,
 b) copy the portion of the page with the white background (please don't include the menu items at top in black, c) paste into the dialog window (including the bottom disclaimer), d) click the 'generate character' button.
-* [Cepheus Engine 1001 Characters](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/Parser%20for%20CE%201001%20Characters%20v0_8.js) - This macro imports from the site [http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html](http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html). It only imports one character at a time and _you need to specify that skills are separated by a comma_. Do not change the "dash" separator between the skill and level. After downloading the character from the website, copy and paste the entire text into the macro window. You can process using either the Cepheus Engine or Cepheus Light compendiums.  The selection will change the list of included skills and items for the actor.  The translation of skills from CE to CL may not cover all cases. 
-* [Cepheus Light Character Generator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/NPC%20Parsers/CL%20Character%20Importer%20v0_8.js) - This macro imports from the site [https://cepheuslightgen.herokuapp.com/](https://cepheuslightgen.herokuapp.com/).  To use the macro, generate a character on the website and run the macro. Copy - paste all the text between the horizontal lines into the macro text window. Use the generate button to make the character. This particular macro defaults to the CL compendium for skills and items.  Note that the website is still under development and may break the importer at some point.
+* **Parser for CE 1001 Characters]** - This macro imports from the site [http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html](http://members.ozemail.com.au/~jonoreita/SupplementOne/Cepheus_Engine_1001_characters.html). It only imports one character at a time and _you need to specify that skills are separated by a comma_. Do not change the "dash" separator between the skill and level. After downloading the character from the website, copy and paste the entire text into the macro window. You can process using either the Cepheus Engine or Cepheus Light compendiums.  The selection will change the list of included skills and items for the actor.  The translation of skills from CE to CL may not cover all cases. 
+* **CL Character Importer** - This macro imports from the site [https://cepheuslightgen.herokuapp.com/](https://cepheuslightgen.herokuapp.com/).  To use the macro, generate a character on the website and run the macro. Copy - paste all the text between the horizontal lines into the macro text window. Use the generate button to make the character. This particular macro defaults to the CL compendium for skills and items.  Note that the website is still under development and may break the importer at some point.
 
 ### Trade Goods Generator
-[Generate Trade Table](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Trade%20Goods%20Generator/Generate%20Trade%20Table%20v0_8.js) This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
+**Trade Macro** This macro generates a trade table of quantities and buy/sell prices for trade goods on a planet based on the the planets's UWP.   It uses two inputs:
 
 * UPP: universal planet profile for the location of the transaction (e.g. C898666-5)
 * Trader offset: the DM due to the player characters skill in trading (e.g. broker, EDU, or SOC modifier). If none, enter zero.
@@ -68,7 +55,7 @@ Some things that this macro doesn’t handle -
 * The macro only uses planet trade codes for the Cepheus Light rules.  The Cepheus Engine have some minor differences for the trade code  "Ba" that could be added to the macro to make it more complete.
 
 ### UWP Translator
-The [UWP Translator](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/UWP%20Translator/UPP%20Translator%20v0_8.js) macro takes a UWP code and generates a description based on that code.  This macro uses Rollable Tables found in the subfolder [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json) - so install those per the instructions above. There are eleven tables in total.  To run the macro, enter the 8 character UWP code (e.g. C898666-5) into the text field and press the OK button.  A popup window opens with the translation.
+The **UWP Translator** macro takes a UWP code and generates a description based on that code.  This macro uses Rollable Tables found in the subfolder [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json) - so install those per the instructions above. There are eleven tables in total.  To run the macro, enter the 8 character UWP code (e.g. C898666-5) into the text field and press the OK button.  A popup window opens with the translation.
 
 Limitations:
 * The macro is currently fixed to using the Cepheus Light UWP descriptions.  To change to Cepheus Engine, edit the lines starting at row 47 from 
@@ -83,18 +70,14 @@ to
 >     "Population", "Government", "Law Level - CE", "Tech Level - CE"
 >   ];
 
-### Update Initiative
-This macro is OBE as there is now a way to reference skills in the initiative formula directly.  For Cepheus Deluxe, this formula looks like:
-"2d6 + @skills.Tactics + @characteristics.intelligence.mod"
-
 ### Random Tables
-These rollable tables in the Foundry VTT format implement two sets of encounter tables from the Cepheus Engine rules.  They need to be imported into your Foundry VTT world per the instructions above.  These aren't macros but rather full roll tables that work as any other roll table in Foundry. 
+These rollable tables in the Foundry VTT format implement two sets of encounter tables from the Cepheus Engine rules.  They need to be imported into your Foundry VTT world per the instructions above. These tables are not part of the compendiums nor macros but rather full roll tables that work as any other roll table in Foundry. 
 
 * The [Random Encounters Table](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/fvtt-RollTable-Random_Encounters.json) implements the roll table appearing in [Chapter 14 (Social Encounters)](https://www.orffenspace.com/cepheus-srd/social-encounters.html) of the CE SRD rules.  
 * The subfolder [Starship Encounters](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/Random%20Tables/Starship%20Encounters) implements the cascading roll tables for Starship Encounters from the CE SRD rules in [Chapter 15 (Starship Encounters)](https://www.orffenspace.com/cepheus-srd/starship-encounters.html#space-encounter-descriptions). All the tables in the sub folder must be installed for the tables to work correctly. The main table is [fvtt-RollTable-Starship_Encounters.json](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Random%20Tables/Starship%20Encounters/fvtt-RollTable-Starship_Encounters.json)- roll from that table.  The rest of the tables cascade from it.
 
-### Planet Icons
-This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Planet%20Mapper/PlanetIcons%20v5b.js) imports a subsector description using the SEC format and creates:
+### Import Cepheus SRD Subsector
+This macro imports a subsector description using the SEC format and creates:
 * A new scene with the planets mapped using icons and displaying key system data
 * A set of journal entires in a folder, linked by notes, that correspond to each planet UWP description.
 
@@ -115,17 +98,16 @@ To use the macro:
 
 If you want to edit the notes/icons, you will need to have the "Pin Cushion" module installed and enabled. _Please make certain that notes display toggle is "true"._
 
-A [version](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Planet%20Mapper/CepheusDeluxeGalaxyImporter.js) is also available to import Cepheus Deluxe Galaxy output.  To use, install the same tables per above. Then, copy and paste the table text on the right-hand side of a subsector for CDG - _omitting_ the header row. 
+A version (Cepheus Deluxe Galaxy Importer) is also available to import Cepheus Deluxe Galaxy output.  To use, install the same tables per above. Then, copy and paste the table text on the right-hand side of a subsector for CDG - _omitting_ the header row. 
 
 _Please be aware that the macro assumes that the input matches the expected format and that there is no error messaging or correction._
 
 ### Apply Wound Status icons for Cepheus Deluxe
-[link](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Cepheus%20Deluxe%20Wounds/applyWounds4.js)
 
 (_**This feature is now implemented in the system - files kept for backwards compatibility**_)
 
-### Animal Reaction 
-This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Animal%20Reaction/animalReaction.js) implements an animal reaction roll per Cepheus Deluxe rules.
+### CD Animal Reaction 
+This macro implements an animal reaction roll per Cepheus Deluxe rules.
 
 ### Roll Table with DM
 This [macro](https://github.com/xdy/twodsix-foundryvtt/blob/master/user_macros/Roll%20from%20Table%20with%20DM) - provides an example macro to make RollTable roll with a user input dice modifier.  To adapt, change the table name on line 23.
