@@ -9,6 +9,11 @@ Effects apply to EVERY roll that actor makes. So don't use active effects where 
 
 Attributes changed by an AE will show the revised value in orange colored font. Hovering on the changed attribute shows a tooltip for the changes applied.  Note that base value (before the change) aren't know for token/unlinked actors.
 
+Here is an example.
+
+<img width="934" alt="Screenshot 2023-01-24 at 9 14 14 AM" src="https://user-images.githubusercontent.com/72580196/214332486-1ef8e00e-ef0f-43ce-89af-715de7185454.png">
+
+
 # Using Item active effects
 You have to enable in debug settings.  
 
