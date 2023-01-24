@@ -1,13 +1,22 @@
 # Overview
 Twodsix now includes the ability to add active effects either directly to Travellers or attached to items/traits.  These effect convey bonuses and penalties to an actors stats.  Most of the stats can be changed with an active effect - including skills.  For more on how active effects work in Foundry, see this page https://foundryvtt.com/article/active-effects/.  
 
-There is a new tab on the actor's sheet that shows which effects (both active and inactive) are attached.  Also, at the bottom of most items there are buttons to create, edit and delete active effects on items. Note that if you edit an active effect on an item attached to an actor, it will also modify the effect on the actor.
+There is a new tab on the actor's sheet that shows which effects (both active and inactive) are attached.  Also, at the bottom of most items there are buttons to create, edit and delete active effects on items. Note that if you edit an active effect on an item attached to an actor, it will also modify the effect on the actor. Note that for items that can be equipped/carried/stored, the effect is only active when the item is equipped.
 
 All editing of effects uses the standard FVTT dialog for Active Effects.
 
-Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
+Effects apply to EVERY roll that actor makes. So don't use active effects where the bonus is situational.  For example, if a melee weapon confers a +1 attack bonus, put that bonus in the weapon's skill modifier field and not as an effect.
+
+# Using Item active effects
+You have to enable in debug settings.  
+
+<img width="646" alt="Screenshot 2023-01-24 at 9 05 47 AM" src="https://user-images.githubusercontent.com/72580196/214330304-8447d099-4f29-4d65-b55a-e7adfb6f35b3.png">
+
+**_Note that if you turn off this setting, any effects on actors due to items will be deleted._**
 
 # Data Paths
 Most data (the "Attribute Key") that you will want to change begins with "system." To change the strength value for an actor, the attribute key would be "system.characteristics.strength.value".  To change a skill, use the "Simplified Skill Name" that appears on the skill sheet.  For example, "Gun Combat" would have a key of "system.skills.GunCombat".  Note that ".value" is not needed in this case as you are modifying a proxy for the skill, not the skill directly. Below is an image of some possible effect changes.
+
 <img width="614" alt="Screenshot 2023-01-24 at 8 59 32 AM" src="https://user-images.githubusercontent.com/72580196/214328854-105febe6-b722-46e1-93e6-0991db63b118.png">
 
+Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
