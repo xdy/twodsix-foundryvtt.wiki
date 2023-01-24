@@ -13,6 +13,9 @@ Here is an example.
 
 <img width="934" alt="Screenshot 2023-01-24 at 9 14 14 AM" src="https://user-images.githubusercontent.com/72580196/214332486-1ef8e00e-ef0f-43ce-89af-715de7185454.png">
 
+A helpful option is to display condition icons on the actor image.  This setting is under display settings and will show icons for all effects applied to the actor.
+
+<img width="645" alt="Screenshot 2023-01-24 at 9 21 59 AM" src="https://user-images.githubusercontent.com/72580196/214334707-7bba728a-0659-4734-a7b8-089d02685e65.png">
 
 # Using Item active effects
 You have to enable in debug settings.  
