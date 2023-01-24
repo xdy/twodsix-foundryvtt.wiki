@@ -7,6 +7,8 @@ All editing of effects uses the standard FVTT dialog for Active Effects.
 
 Effects apply to EVERY roll that actor makes. So don't use active effects where the bonus is situational.  For example, if a melee weapon confers a +1 attack bonus, put that bonus in the weapon's skill modifier field and not as an effect.
 
+Attributes changed by an AE will show the revised value in orange colored font.
+
 # Using Item active effects
 You have to enable in debug settings.  
 
