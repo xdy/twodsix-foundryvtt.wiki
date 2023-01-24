@@ -8,4 +8,6 @@ All editing of effects uses the standard FVTT dialog for Active Effects.
 Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
 
 # Data Paths
-Most data (the "Attribute Key") that you will want to change begins with "system." To change the strength value for an actor, the attribute key would be "system.characteristics.strength.value".  To change a skill
+Most data (the "Attribute Key") that you will want to change begins with "system." To change the strength value for an actor, the attribute key would be "system.characteristics.strength.value".  To change a skill, use the "Simplified Skill Name" that appears on the skill sheet.  For example, "Gun Combat" would have a key of "system.skills.GunCombat".  Note that ".value" is not needed in this case as you are modifying a proxy for the skill, not the skill directly. Below is an image of some possible effect changes.
+<img width="614" alt="Screenshot 2023-01-24 at 8 59 32 AM" src="https://user-images.githubusercontent.com/72580196/214328854-105febe6-b722-46e1-93e6-0991db63b118.png">
+
