@@ -25,7 +25,7 @@ You have to enable in debug settings.
 **_Note that if you turn off this setting, any effects on actors due to items will be deleted._**
 
 # Data Paths
-Most data (the "Attribute Key") that you will want to change begins with "system." To change the strength value for an actor, the attribute key would be "system.characteristics.strength.value".  To change a skill, use the "Simplified Skill Name" that appears on the skill sheet.  For example, "Gun Combat" would have a key of "system.skills.GunCombat".  Note that ".value" is not needed in this case as you are modifying a proxy for the skill, not the skill directly. Below is an image of some possible effect changes.
+Most data (the "Attribute Key") that you will want to change begins with "system." The Foundry link above has good instruction on how to find data paths - so start there.  Another quick help is to look at Token Resources Tab, and then look at the attribute list (you'll need to prefix with "system.").  To change the strength value for an actor, the attribute key would be "system.characteristics.strength.value".  To change a skill, use the "Simplified Skill Name" that appears on the skill sheet.  For example, "Gun Combat" would have a key of "system.skills.GunCombat".  Note that ".value" is not needed in this case as you are modifying a proxy for the skill, not the skill directly. Below is an image of some possible effect changes.
 
 <img width="614" alt="Screenshot 2023-01-24 at 8 59 32 AM" src="https://user-images.githubusercontent.com/72580196/214328854-105febe6-b722-46e1-93e6-0991db63b118.png">
 
