@@ -1,0 +1,4 @@
+These modifiers are applied as bonuses or penalties depending on a specific actor characteristic.  This type of modifier is used in Classic Traveller (and possibly other rulesets).  A new string field has been added to the weapons sheet.  An example modifier looks like `DEX 6/-2 10/+1`.   It translates as - if the actor has a dexterity of 6 or less, a -2 DM is applied to the weapon roll.  If the actor has a dexterity of 10 or more, a +1 DM is applied.  From 7 and 9, no DM is applied.  Note that the abbreviated characteristic name must match the actor's sheet.  So if you have custom names, you need to use those custom names.
+
+It is possible to use actor attributes in the formula.  So for a bulky weapon in MgT2, the formula becomes
+`STR 8/@characteristics.strength.mod - 1 9/0`
