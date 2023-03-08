@@ -11,8 +11,8 @@
 * Automatic wounded status indicators (along with roll modifiers) can be optional added through a setting.
 * There is an NPC sheet that can be used for any traveller.  Select under sheet settings.
 * If using the show untrained skill, any roll that depends on a skill will default to untrained if no specific skill is selected.
-* If the training notes contain aa fraction, the pie shown represents that fraction rather than the default 50 percent.
+* If the training notes contain a fraction (e.g., 1/5), the pie shown represents that fraction rather than the default 50 percent.
 * Can now hide items on actor sheet that are stored on the ship by toggling the eyeball icon.
 * Unconsciousness rolls (if made) now fixed at 8+ per all rules settings (not set to a specific difficulty).
 * Unconscious and Dead condition icons only get applied if the actor has an active token.
-* Note that skills can be set to not use any characteristic for modifiers which is useful in some cases beyond Cepheus Light (like classic Traveller).
+* Note that skills can be set to not use any characteristic as modifiers, which is useful in some cases beyond Cepheus Light (like classic Traveller).
