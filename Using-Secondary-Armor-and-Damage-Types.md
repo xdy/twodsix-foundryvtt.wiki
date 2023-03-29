@@ -21,7 +21,7 @@ Secondary protection value is only included when the damage type matches one of 
 
 
 ## Applied Damage
-When dropping / applying damage to an actor, the net damage applied will consider the secondary armor values.  If there is an exact match between the weapon's damage type and _one_ of the secondary protection types, the secondary armor value is added to the effective armor.  In the below example, the weapon causes fire damage and the armor worn by the target has secondary protection of fire and laser.  Thus, the secondary protection value (2 in the image) is added to the effective armor value further reducing the damage applied.
+When dropping / applying damage to an actor, the net damage applied will consider the secondary armor values.  If there is an exact match between the weapon's damage type and _one_ of the secondary protection types, the secondary armor value is added to the effective armor.  In the below example, the weapon causes fire damage and the armor worn by the target has secondary protection of fire and laser.  Thus, the secondary protection value (2 in the image) is added to the effective armor value further reducing the damage applied. In this case the total armor value is greater than the damage, so the actor takes no damage from the attack.
 
 <img width="401" alt="Screenshot 2023-03-29 at 9 16 05 AM" src="https://user-images.githubusercontent.com/72580196/228567311-46220f35-5523-454c-b859-8824074c7d72.png">
 
