@@ -6,20 +6,26 @@ First, make certain that the damage type field is visible on weapon sheets with 
 
 <img width="575" alt="Screenshot 2023-03-29 at 9 01 23 AM" src="https://user-images.githubusercontent.com/72580196/228562832-98327f03-ab22-4f9c-8319-e5493efaf129.png">
 
-Then, enter a damage type as a string in the damage type field for the weapon, e.g.
+Next, check that the list of damage types covers the rules you are using under Ruleset Settings
+The values for this setting should be _comma separated_.
+<img width="577" alt="Screenshot 2023-04-05 at 3 18 07 PM" src="https://user-images.githubusercontent.com/72580196/230200190-3999af78-1ebc-4d97-8727-228be44dee7f.png">
 
-<img width="495" alt="Screenshot 2023-03-29 at 9 03 08 AM" src="https://user-images.githubusercontent.com/72580196/228563320-2ca9d40d-b0ab-4d1e-a8af-62ee97c00113.png">
+The default list is: "Ballistic, Bludgeoning, Corrosive, EMP, Energy, Fire, Laser, Piercing, Poison, Plasma, Psionic, Rad, Slashing, Smoke, Stun". The types can be multiple words, such as "Death Ray".  If you make this field a blank and then reload the world, it will reset to the default list.
 
-The string can be multiple words, such as "death ray".  However, only one damage type may be used for weapons. Optionally, you can also add a damage type to the active consumable for the weapon.  If the consumable and weapon both have damage types, the consumable's damage type is used. Otherwise the weapon's damage type is used.  If both are left blank, the calculations ignore damage type.
+Then, select a damage type in the damage type field for the weapon, e.g.
+
+<img width="528" alt="Screenshot 2023-04-05 at 3 20 43 PM" src="https://user-images.githubusercontent.com/72580196/230201031-2976c903-d46a-4ac5-afa4-8ae01062136e.png">
+
+Only one damage type may be used for weapons. Optionally, you can select a damage type for the active consumable (the magazine).  If the consumable and weapon both have damage types, the consumable's damage type is used. Otherwise the weapon's damage type is used.  If both are left blank, the calculations ignore damage type.
 
 ## Armor
-Secondary protection value is only included when the damage type matches one of the protection types for the armor.  To set protection types for armor, enter _comma separated_ strings in the _Secondary Protection Types_ field for the armor.  Note that an armor may have more than one type of secondary protection.  For example below, the armor provides secondary protection for both fire and laser damage types.
+Secondary protection value is only included when the damage type matches one of the protection types for the armor.  To set protection types for armor, use the multi-select field for the armor.  Note that an armor may have more than one type of secondary protection (use cmd/cntl to select more than one option).  For example below, the armor provides secondary protection for both fire and laser damage types.
 
-<img width="512" alt="Screenshot 2023-03-29 at 9 09 19 AM" src="https://user-images.githubusercontent.com/72580196/228565224-c01be6c0-a732-4b0b-93b6-5e3240da237b.png">
+<img width="520" alt="Screenshot 2023-04-05 at 3 26 25 PM" src="https://user-images.githubusercontent.com/72580196/230202768-8aba6303-58a7-4cc6-8b00-b3c917b8a92d.png">
 
 
 ## Applied Damage
-When dropping / applying damage to an actor, the net damage applied will consider the secondary armor values.  If there is an _exact_ match between the weapon's damage type and _one_ of the secondary protection types, the secondary armor value is added to the effective armor.  In the below example, the weapon causes fire damage and the armor worn by the target has secondary protection of both fire and laser.  Thus, the secondary protection value (2 in the image) is added to the effective armor value further reducing the damage applied. In this case, the total armor value is greater than the damage, so the actor takes no damage from the attack.
+When dropping / applying damage to an actor, the net damage applied will consider the secondary armor values.  If there is a match between the weapon's damage type and _one_ of the secondary protection types, the secondary armor value is added to the effective armor.  In the below example, the weapon causes fire damage and the armor worn by the target has secondary protection of both fire and laser.  Thus, the secondary protection value (2 in the image) is added to the effective armor value further reducing the damage applied. In this case, the total armor value is greater than the damage, so the actor takes no damage from the attack.
 
 <img width="401" alt="Screenshot 2023-03-29 at 9 16 05 AM" src="https://user-images.githubusercontent.com/72580196/228567311-46220f35-5523-454c-b859-8824074c7d72.png">
 
