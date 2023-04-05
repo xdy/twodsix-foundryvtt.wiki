@@ -8,6 +8,7 @@ First, make certain that the damage type field is visible on weapon sheets with 
 
 Next, check that the list of damage types covers the rules you are using under Ruleset Settings
 The values for this setting should be _comma separated_.
+
 <img width="577" alt="Screenshot 2023-04-05 at 3 18 07 PM" src="https://user-images.githubusercontent.com/72580196/230200190-3999af78-1ebc-4d97-8727-228be44dee7f.png">
 
 The default list is: "Ballistic, Bludgeoning, Corrosive, EMP, Energy, Fire, Laser, Piercing, Poison, Plasma, Psionic, Rad, Slashing, Smoke, Stun". The types can be multiple words, such as "Death Ray".  If you make this field a blank and then reload the world, it will reset to the default list.
