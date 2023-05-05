@@ -25,7 +25,7 @@ This addition to the Foundry VTT Token Control menu allows the GM to request a r
 
 <img width="309" alt="Screenshot 2023-05-05 at 10 57 26 AM" src="https://user-images.githubusercontent.com/72580196/236507930-abcd6af5-781e-4258-b75c-15cb51963e7b.png">
 
-8. The player simply needs to press the dice button on the chat message to make the requested roll. This will make the roll for all their controlled actors that were selected. no need to press the button multiple times.  _The owned actors is determined at the time the GM request the roll.  So if players have changed actor/token ownership, the request should be resent._  Note that they don't see a pop-up allowing them to set any of the roll parameters.  Depending on the Roll mode, they may or may not see a chat message with the results of their roll.
+8. The player simply needs to press the dice button on the chat message to make the requested roll. This will make the roll for all their controlled actors that were selected. no need to press the button multiple times.  _Which players or GM owns an actors is determined at the time the GM requests the roll.  So if actor/token ownership has changed, the request should be resent._  Note that the players don't see a pop-up allowing them to set any of the roll parameters; and depending on the Roll mode, they may or may not see a chat message with the results of their roll.
 
 <img width="304" alt="Screenshot 2023-05-05 at 10 59 06 AM" src="https://user-images.githubusercontent.com/72580196/236508291-c196db42-b7ba-4d8b-8078-b30225784d3e.png">
 
