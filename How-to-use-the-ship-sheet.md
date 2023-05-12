@@ -108,6 +108,7 @@ there are four different ways to calculate a component price:
 1. "MCr per unit": This method prices a component as the price value entered times the total quantity.
 2. "MCr per component ton": This method prices a component as the price value entered times the component's weight. Note that this weight may be dependent on the hull displacement, so it is important to enter a valid displacement value.
 3. "MCr per hull ton": This method prices a component as the price value entered times the hull's displacement weight.  again a valid displacement value is necessary. 
-4. "Percent of base hull value":  This method prices a component as percentage of the base hull value (the hull component designated as "Is Baseline Hull"). This is typical for components such as armor.
+4. "Percent of base hull value":  This method prices a component as percentage of the base hull value (the hull component designated as "Is Baseline Hull"). This is typical for components such as armor. It is independent of quantity.
+5. "Percent of base hull value per unit": This method prices a component similar to the above method, but now quantity plays into the calculation.  For example, with a component quantity of 3 and percentage of 5, the net percentage calculated is 15.
 
 Enjoy!
