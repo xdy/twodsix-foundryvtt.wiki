@@ -14,7 +14,7 @@ Also to the right of the image there are a number of data fields
 * TL - the technical level for the ship
 * Jump - the jump drive rating for the ship (in parsecs / hexes)
 * Thrust - the thrust rating for the m-drive in G
-* Fuel - current and maximum fuel available.  Currently, this field is a manually updated.
+* Fuel - current and maximum fuel available.  Currently, this field is a manually updated.  The bar can be clicked to toggle the label between "Refined" and "Unrefined".
 * Overdrive - a checkbox to indicate ship is in overdrive
 * Ship Hull - current and max hull points designated during the build process, according to which rule set you have opted for
 * Armor - type of armor installed (description) and the current and max armor points
