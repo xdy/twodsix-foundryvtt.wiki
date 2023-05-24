@@ -91,7 +91,7 @@ Each planet icon has specific data shown:
 * Center Icon (and notes link): Planets are round circles with Starport Code in the middle.  Asteroids use an asteroid icon instead but also show the starport code.  The colors of planets correspond to certain trade codes: blue = water world, green = garden world, orange = fluid world, dark grey = barren world, gold/brown = desert, and light blue = ice capped.  The size of the circle is proportional to the planet size code.
 
 To use the macro: 
-1. Install the UWP tables, [UWP Tables json](https://github.com/xdy/twodsix-foundryvtt/tree/master/user_macros/UWP%20Translator/UWP%20Tables%20json).
+1. Install the UWP tables, (folder in the system compendium "twodsix macro rolltables").
 1. Run the macro and paste the planet data into the text box.  It should be of the SEC format. Paste ONLY the text where the planet(s) is/are defined (not the format information), e.g. "Diavlo        0101 D7B1000-7   Ba, Fl           A  010 Na". The input can handle multiple lines. _Note that if system names are multiple words, these won't display correctly. Use an underscore instead of spaces, e.g. "Long Name becomes "Long_Name"._
 1. Select the UWP or Trade Codes button (this chooses what information is shown at the 12 o'clock position)
 1. Wait - eventually the new planets should show up in a new scene "Temp Scene", which you should rename.  The planet icons are note links to journal descriptions, which are placed in a new folder "Export Folder".
