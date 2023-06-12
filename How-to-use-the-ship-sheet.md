@@ -86,8 +86,6 @@ Clicking on the spanner icon will open a new window:
 * **Component to use** drop down list of the non-cargo components to use for Fire Energy Weapons or Skill Roll.
 * **Action Type** drop down list for the action types described above (Chat, Skill Roll, Fire Energy Weapon).
 
-*Components:* this will auto populate from the Component tab and will be used for future development
-
 This process will need to be done for each position. Each position can have single or multiple action and is totally bespoke 
 
 Once positions are created the Character can be dragged to the new position. This will link all actions to the individual character and utilise their skills for the action. 
