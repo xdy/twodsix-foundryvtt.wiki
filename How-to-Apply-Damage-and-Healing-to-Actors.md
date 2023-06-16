@@ -26,4 +26,18 @@ If you right-click a token, an interface menu appears as shown below.
 
 The box below the token image is the "hits" field, which is the sum of all the damage characteristics mine the current damage.  It is the number of hit point the actor can sustain without dying.  In the image above, the token has 27 hit points left.  To add damage to the actor, click in the hits box and type in a negative number, e.g. -5.  This will subtract this many hit points from the various damage characteristics. Note that this is done automatically so no damage dialog will appear.  To heal the actor, enter a number preceded by a plus sign, e.g. +6.  A value of +6 will heal the actor by six points.
 
+# Targeting a Token Before Making a Weapon Skill Check
+Damage can also be applied automatically when making a successful weapon skill check by targeting another token prior to rolling.  Note that limitations in the Twodsix system prevent multiple tokens from being targeted.  As before, automatically rolling damage must be enabled.  If a successful weapons skills check is made, the damage popup dialog will appear to apply damage to the target.
+
 # Chat Card Context Menu
+Another way to apply damage or healing from any roll is to select any tokens to apply the damage or healing (this is not the same as targeting).  Next, right-click the roll chat card with the damage/healing value.  The roll does not need to be a damage roll, it can be any roll with a result that is greater than zero.  After right-clicking, a context menu appears:
+
+<img width="288" alt="Screenshot 2023-06-16 at 8 33 31 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/b2f8cf3e-4378-4a3c-ba95-55be57a0fdd1">
+
+There are four options to apply damage:
+* Apply damage applies the damage value to the actor and open the damage dialog (for all selected tokens)
+* Apply destructive damage is similar to above but multiplies the damage by 10.
+* Apply scale reduced damage divides the damage value by 10
+* Apply healing applies the value as healing (even if from a damage card).  No dialog appears as the amount is added automatically.
+
+The value used for the above actions depends on the type of chat card selected.  For a damage card, the damage/healing value used is the damage value for the card (and any chosen multiplier).  For a skill roll, the value is the effect value.  For a manual roll, the roll total is used.
