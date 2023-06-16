@@ -24,4 +24,6 @@ If you right-click a token, an interface menu appears as shown below.
  
 <img width="84" alt="Screenshot 2023-06-16 at 8 07 57 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/9fb3bd07-5f25-4eab-b1e0-ed158d477b4f">
 
-The box below the token image is the "hits" field, which is the sum of all the damage characteristics mine the current damage.  It is the number of hit point the actor can sustain without dying.  
+The box below the token image is the "hits" field, which is the sum of all the damage characteristics mine the current damage.  It is the number of hit point the actor can sustain without dying.  In the image above, the token has 27 hit points left.  To add damage to the actor, click in the hits box and type in a negative number, e.g. -5.  This will subtract this many hit points from the various damage characteristics. Note that this is done automatically so no damage dialog will appear.  To heal the actor, enter a number preceded by a plus sign, e.g. +6.  A value of +6 will heal the actor by six points.
+
+# Chat Card Context Menu
