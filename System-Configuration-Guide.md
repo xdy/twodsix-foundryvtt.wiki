@@ -107,7 +107,7 @@ To get the system closer to MGT2 change the following in the system settings aft
 * Rename 'advantage' to 'boon' and 'disadvantage' to 'bane'
 * Select CEL style autofire rules and make sure weapons have a single number for their 'Rate of Fire/Auto X' setting.
 * Set "What effect (if above 0) is required for a throw to be considered a critical success/failure (i.e. be colored green/red)." to 6.
-* Set encumbrance formula to "2*(@characteristics.endurance.current + @characteristics.strength.current + max(0, @skills.AthleticsEndurance) + max(0, @skills.AthleticsStrength))". Set the "Fraction of maximum encumbrance when encumbrance roll modifier applies" to "0.5".
+* Set encumbrance formula to "2*(@characteristics.endurance.current + @characteristics.strength.current + max(0, @skills.AthleticsEndurance) + max(0, @skills.AthleticsStrength))". Set the "Fraction of maximum encumbrance when encumbrance roll modifier applies" to 0.5
 * Set the "Animals use hits for damage" option to true.
 * Set "Factor to multiply the weight value of a equipped armor." to 0.25
 
