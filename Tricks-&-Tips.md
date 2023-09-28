@@ -4,7 +4,7 @@
 * Another feature you need to turn on in system settings if you want to use it is to automatically roll damage for items that have a connected skill, roll a success (i.e. Effect of 0 or greater) and immediately roll damage. (I.e. Weapons.)
 * You can drag damage rolls to a character-sheet or token (if option is enabled) and the damage is automatically applied to the character after subtracting any armor (but do note that after END runs out the damage always goes to the currently highest of STR and DEX, the target cannot currently choose which.) Or, by clicking shift when dragging you get a dialog that allows you to spread the damage manually.
 * You can right-click on an actor on the map, and select as target (round button in the lower left corner). Now when you do an attack it will automatically bring up the damage dialog for that actor (i.e. you don't need to drag and drop the damage)
-* There is built in support for _PDF Pager, Automated Animations, Autocomplete Inline Properties, Drag Ruler, Item Piles and Monk's Enhanced Journal_ modules.
+* There is built in support for _PDF Pager, Automated Animations, Autocomplete Inline Properties, Drag Ruler, Item Piles and Monk's Enhanced Journal_ modules.  There is a separate mode to support Token Action HUB: https://github.com/marvin9257/fvtt-token-action-hud-twodsix
 * Can drag a scene to ship actor to act as an attached deck plan.
 * Option to use ProseMirror editor for larger text input fields.
 * Dragging a vehicle actor to a ship component list creats a component copy of the vehicle.  Name links to actor.
