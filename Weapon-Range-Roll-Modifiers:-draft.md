@@ -1,5 +1,13 @@
 # Basics
 With release v4.7.0, Twodsix now includes a basic ability to include range modifiers for attack rolls. This feature only works for an active combat scene where there are tokens on a map.  To use, at least one token must be targeted before rolling the attack.  If no token is selected, no range modifiers are calculated.  The modifier is calculated based on the grid distance (e.g. number of squares times the square size) and not the Euclidean distance.  This measurement matches how the ruler works.  Also, there is a new rules setting (under Advanced Rules Settings -> General) that sets the calculation method for the modifier.
+# Limitations
+Twodsix makes a number of simplifications to make the calculations feasible across the various rulesets.  The most important to understand is that the calculations in Twodsix always apply a range modifier (e.g. -2) to the roll rather than changing the difficulty.  For example, Cepheus Deluxe rules changes the roll difficulty from average to difficult if the range is between optimal and maximum.  Twodsix would impose a -2 penalty to the roll instead.  This approach is functionally equivalent to changing the difficulty and has the added advantage of making all the calculation across the rulesets similar.
+
+Other limitations is that for the calculations to be applied, 
+* a token must be targeted (to calculate the distance). 
+* a player can control only one token on the active scene - with multiple tokens, the system doesn't know which actor to use.
+* A GM must select _one_ active token
+
 # Calculation Methods
 There are four different calculation methods include in Twodsix to determine the range modifier.  This covers the various rulesets included and is automatically set when a ruleset is chosen (although it can be overridden).
 1. None - This sets the calculation so that no modifier is applied.
