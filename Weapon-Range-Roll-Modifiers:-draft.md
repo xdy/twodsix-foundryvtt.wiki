@@ -8,7 +8,7 @@ Other limitations is that for the calculations to be applied,
 * a token must be targeted (to calculate the distance). 
 * a player can control only one token on the active scene - with multiple tokens, the system doesn't know which actor to use.
 * A GM must select _one_ active token
-* The modifier is calculated based on the grid distance (e.g. number of squares times the square size) and not the Euclidean distance.  This measurement matches how the ruler works. 
+* The range to the target is calculated based on the grid distance (e.g. number of squares times the square size) and not the Euclidean distance.  This measurement matches how the ruler works. 
 
 # Calculation Methods
 ## Types
