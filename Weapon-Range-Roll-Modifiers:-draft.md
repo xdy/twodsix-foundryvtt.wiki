@@ -6,24 +6,27 @@ Twodsix makes a number of simplifications to make the calculations feasible acro
 
 Other limitations is that for the calculations to be applied, 
 * A token must be targeted (to calculate the distance). If more than one token is targeted, the range modifier is calculated for each roll.  _However, the range modifier does not appear in the roll dialog (since it may be different for each target)_.
-* a player can control only one token on the active scene - with multiple tokens, the system doesn't know which actor to use.
-* A GM must select _one_ active token
-* The range to the target is calculated based on the grid distance (e.g. number of squares times the square size) and not the Euclidean distance.  This measurement matches how the ruler works. 
+* A player can control only one token on the active scene. If a player controls multiple tokens, the system doesn't know which actor to use for range calculations. For such cases no range modifier is calculated.
+* A GM must select _one_ active token for the roll for the modifier to be computed.
+* The range to the target is calculated based on the grid distance (i.e. the number of squares times the square size) and not the Euclidean distance.  This measurement matches how the FVTT ruler works. 
 
 # Calculation Methods
 ## Types
-There are four different calculation methods include in Twodsix to determine the range modifier.  This covers the various rulesets included and is automatically set when a ruleset is chosen (although it can be overridden).
-1. None - This sets the calculation so that no modifier is applied.
-2. Range Bands By Weapon Type - This is the Cepheus Engine method for calculating range modifiers (https://www.orffenspace.com/cepheus-srd/personal-combat.html#range). Briefly, each weapon is classified with a range type under the "Range Band" field.
+There are four different range modifier calculation methods included with Twodsix.  These methods covers the various rulesets included and the appropriate one is automatically set when an included ruleset is chosen (although it can be overridden).
+1. None - This method ignores the range modifier calculation.
+2. Range Bands By Weapon Type - This is the Cepheus Engine approach for calculating range modifiers (https://www.orffenspace.com/cepheus-srd/personal-combat.html#range). Briefly, each weapon is classified with a range type under the "Range Band" field.  The distance to target is also classified in a band.
 
   <img width="439" alt="Screenshot 2023-11-27 at 11 45 45 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/d96e7d57-9bbe-4923-a370-8411ca549bb4">
 
   This field is now a select option rather than a freeform text field (_note any existing weapons will need to have this field updated to work_).  The options are (per the CE SRD rules): Close Quarters, Extended Reach, Thrown, Pistol, Rifle, Shotgun, Assault Weapon, and Rocket.
 
-3. Single Range Value - This method uses a single numeric input from the _Range_ field on the weapon, e.g. 200. The MgT2 rules follow this calculation method.  If the target range is less than or equal to one quarter of the weapon range, a +1 modifier is added; less than or equal to the range results in zero modifier; less than or equal to twice the range uses -2 modifier, and less than or equal to four times the range results in a -4 roll modifier.
+3. Single Range Value - This method uses a single numeric input from the _Range_ field on the weapon, e.g. 200. The MgT2 rules, for example, follow this calculation method.  If the target range is less than or equal to one quarter of the weapon range, a +1 modifier is added; less than or equal to the range value but greater than the previous range results in a zero modifier; less than or equal to twice the range uses -2 modifier, and less than or equal to four times the range results in a -4 roll modifier.
 4. Double Range Value - This method is common across the Stellagamma Publishing rulesets (e.g. Cepheus Deluxe or Cepheus Faster than Light).  The weapon range setting has two values specified, e.g., 100/200.  The first is the optimal value, and a range less than or equal to it results in no roll modifier.  A range less than or equal to the maximum but more than the optimal value results in a -2 roll modifier (functionally equivalent to increasing the difficulty by one step).  To use this method, the weapons range setting (on the item) _must_ use the '/' character to separate the two ranges.
 
-For all that above methods, if the attack is infeasible, e.g. beyond maximum range, a -99 roll modifier is added to make the roll always fail.  be advised that ammunition will still be reduced, if applicable.
+For all that above methods, if the attack is infeasible, e.g. beyond maximum range, a -99 roll modifier is added to make the roll always fail.  Be advised that ammunition will still be reduced, if applicable.
 
 ## Melee Range
-
+Setting the range value for methods 3 & 4 on a melee weapon can be tricky.  Twodsix uses the following conventions for short ranges:
+* A zero range means zero or the same square
+* An empty value (nothing entered) means to skip the range modifier calculation
+* If using a standard Traveller grid, 1.5m is the dimension of one square.  So setting the range to 1.5 would be typical for a melee weapon that could strike an adjacent square.  For method 4, specifying only one value is allowed and no '/' is needed.
