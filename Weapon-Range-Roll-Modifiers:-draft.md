@@ -21,5 +21,7 @@ There are four different calculation methods include in Twodsix to determine the
 3. Single Range Value - This method uses a single numeric input from the _Range_ field on the weapon, e.g. 200. The MgT2 rules follow this calculation method.  If the target range is less than or equal to one quarter of the weapon range, a +1 modifier is added; less than or equal to the range results in zero modifier; less than or equal to twice the range uses -2 modifier, and less than or equal to four times the range results in a -4 roll modifier.
 4. Double Range Value - This method is common across the Stellagamma Publishing rulesets (e.g. Cepheus Deluxe or Cepheus Faster than Light).  The weapon range setting has two values specified, e.g., 100/200.  The first is the optimal value, and a range less than or equal to it results in no roll modifier.  A range less than or equal to the maximum but more than the optimal value results in a -2 roll modifier (functionally equivalent to increasing the difficulty by one step).  To use this method, the weapons range setting (on the item) _must_ use the '/' character to separate the two ranges.
 
+For all that above methods, if the attack is infeasible, e.g. beyond maximum range, a -99 roll modifier is added to make the roll always fail.  be advised that ammunition will still be reduced, if applicable.
+
 ## Melee Range
 
