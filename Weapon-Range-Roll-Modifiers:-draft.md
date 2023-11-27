@@ -2,10 +2,10 @@
 With release v4.7.0, Twodsix now includes a basic ability to include range modifiers for attack rolls. This feature only works for an active combat scene where there are tokens on a map.  If using theater of the mind, modifiers will need to be added manually.  To use this feature, at least one token must be targeted before rolling the attack.  If no token is selected, no range modifiers are calculated and the roll happens as it normally does. There is a new rules setting (under Advanced Rules Settings -> General) that configures the calculation method for the modifier (described later).
 
 # Limitations
-Twodsix makes a number of simplifications to make the calculations feasible across the various rulesets.  The most important to understand is that the calculations in Twodsix always apply a range modifier (e.g. -2) to the roll rather than changing the difficulty.  For example, Cepheus Deluxe rules changes the roll difficulty from average to difficult if the range is between optimal and maximum.  Twodsix would impose a -2 penalty to the roll instead.  This approach is functionally equivalent to changing the difficulty and has the added advantage of making all the calculation across the rulesets similar.
+Twodsix makes a number of simplifications to make the calculations feasible across the various rulesets.  The most important to understand is that the calculations in Twodsix always apply a range modifier (e.g. -2) to the roll rather than changing the difficulty.  For example, Cepheus Deluxe rules changes the roll difficulty from average to difficult if the range is between optimal and maximum.  Twodsix would impose a -2 penalty to the roll, instead.  This approach is functionally equivalent to changing the difficulty and has the added advantage of making all the calculation across the rulesets similar.
 
 Other limitations is that for the calculations to be applied, 
-* a token must be targeted (to calculate the distance). 
+* A token must be targeted (to calculate the distance). If more than one token is targeted, the range modifier is calculated for each roll.  _However, the range modifier does not appear in the roll dialog (since it may be different for each target)_.
 * a player can control only one token on the active scene - with multiple tokens, the system doesn't know which actor to use.
 * A GM must select _one_ active token
 * The range to the target is calculated based on the grid distance (e.g. number of squares times the square size) and not the Euclidean distance.  This measurement matches how the ruler works. 
