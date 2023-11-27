@@ -1,0 +1,4 @@
+# Basics
+With release v4.7.0, Twodsix now includes a basic ability to include range modifiers for attack rolls. This feature only works for an active combat scene where there are tokens on a map.  To use, at least one token must be targeted before rolling the attack.  If no token is selected, no range modifiers are calculated.  The modifier is calculated based on the grid distance (e.g. number of squares times the square size) and not the Euclidean distance.  This measurement matches how the ruler works.  Also, there is a new rules setting (under Advanced Rules Settings -> General) that sets the calculation method for the modifier.
+# Calculation Types
+There are 
