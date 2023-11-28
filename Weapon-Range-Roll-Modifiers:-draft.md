@@ -5,8 +5,8 @@ With release v4.7.0, Twodsix now includes a basic ability to include range modif
 Twodsix makes a number of simplifications to make the calculations feasible across the various rulesets.  The most important of these simplifications to understand is that the calculations in Twodsix always apply a range modifier (e.g. -2) to the roll rather than changing the difficulty.  For example, the Cepheus Deluxe rules change the roll difficulty from average to difficult if the range is between optimal and maximum.  Twodsix would impose a -2 penalty to the roll, instead.  This approach is functionally equivalent to changing the difficulty and has the added advantage of making all the range modifier calculations similar across the rulesets.
 
 Other limitations is that for the calculations to be applied, 
-* A token must be targeted (to calculate the distance). If more than one token is targeted, the range modifier is calculated for each roll.  _However, the range modifier does not appear in the roll dialog when multiple targets are selected (since it may be different for each target)_.
-* The actor making the attack roll can have _one_ token on the active scene. If an actor controls multiple tokens, the system doesn't know which actor to use for range calculations. For such cases, no range modifier is calculated.
+* If more than one token is targeted, the range modifier is calculated for each roll.  _However, the range modifier does not appear in the roll dialog when multiple targets are selected (since it may be different for each target)_.
+* The actor making the attack roll can have _one_ token on the active scene. If an actor controls multiple tokens, the system doesn't know which token to use for range calculations. For such cases, no range modifier is calculated.
 * A GM must select _one_ active token for the roll for the modifier to be computed.
 * The range to the target is calculated based on the grid distance (e.g. the number of squares times the square size) and not the Euclidean distance.  This measurement matches how the FVTT ruler works. 
 
