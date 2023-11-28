@@ -27,7 +27,7 @@ For all that above methods, if the attack is infeasible, e.g. beyond maximum ran
 
 ## Melee Range
 Setting the range value for methods 3 & 4 on a melee weapon can be tricky.  Twodsix uses the following conventions for short ranges:
-* A zero range means zero or the same square
+* A zero value for range means zero range or the same square
 * An empty value (nothing entered) means to skip the range modifier calculation (a zero modifier)
 * If using a standard Traveller grid, 1.5m is the dimension of one square.  So setting the range to 1.5 would be typical for a melee weapon that could strike an adjacent square.  For method 4, specifying only one value is allowed and no '/' is needed.
 * If the word 'Melee' is entered into the range, the attack is always allowed up to an adjacent square. Otherwise it is infeasible.
