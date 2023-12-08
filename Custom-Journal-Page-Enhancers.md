@@ -12,3 +12,4 @@ The format for the enhancer is `@DisplayTable[UUID or Table Name]{Text Label}`. 
 
 
 ## @SkillRoll
+The @SkillRoll feature creates a clickable skill roll similar to the way skill rolls work for ship positions (https://github.com/xdy/twodsix-foundryvtt/wiki/How-to-use-the-ship-sheet#positions-tab) except that there are no components to link.  The general format is `@SkillRoll[skill name | alt skill name / CHR #+]{Custom Text}`.  For example, this string `@SkillRoll[Zero-G/DEX 10+]{Zero-G Test}` creates a button label 'Zero-G Test' and rolls a skill check for the Zero-G skill using dexterity characteristic and a difficulty threshold of 10+ (very difficult or difficult - depending on rules).  The actor used for the roll is the players default character.  As a GM, the _selected_ character is used for the roll.
