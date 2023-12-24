@@ -34,3 +34,6 @@ Another quick way to find attribute keys is to look at the Token Resources Tab, 
 <img width="614" alt="Screenshot 2023-01-24 at 8 59 32 AM" src="https://user-images.githubusercontent.com/72580196/214328854-105febe6-b722-46e1-93e6-0991db63b118.png">
 
 Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
+
+# CUSTOM Change Mode
+The CUSTOM mode for active effects is now supported.  The CUSTOM mode _adds_ a value based on a valid, deterministic (no dice terms) roll formula.  For example, `(@system.characteristics.strength.value - 8)/2` as an effect value will subtract 8 from the actor's base strength value then divide by two.  _The result of this math is subsequently added to the specified key for the ActiveEffect.  Note that it may be possible to create circular references.  Please be cautious when using this mode._
