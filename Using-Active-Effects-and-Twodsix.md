@@ -48,3 +48,8 @@ The formulas are:
 * `system.characteristics.strength.mod` : `floor((@system.characteristics.strength.value + 4 - 6)/3) -floor((@system.characteristics.strength.value -6)/3)`
 * `system.characteristics.dexterity.mod` : `floor((@system.characteristics.dexterity.value + 4 - 6)/3) -floor((@system.characteristics.dexterity.value -6)/3)`
 * `system.encumbrance.max`: `(floor((@system.characteristics.strength.value + 4 - 6)/3) -floor((@system.characteristics.strength.value -6)/3)) * 3`
+
+Active on an actor:
+
+<img width="824" alt="Screenshot 2023-12-26 at 11 27 30 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/84c6b295-25c8-4e9a-8fc9-06222967a513">
+
