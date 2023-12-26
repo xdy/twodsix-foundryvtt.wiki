@@ -37,3 +37,14 @@ Note that you can stack multiple effects on an actor and attribute.  However as 
 
 # CUSTOM Change Mode
 The CUSTOM mode for active effects is now supported.  The CUSTOM mode _adds_ a value based on a valid, deterministic (no dice terms) roll formula.  For example, `(@system.characteristics.strength.value - 8)/2` as an effect value will subtract 8 from the actor's base strength value then divide by two.  _The result of this math is subsequently added to the specified key for the ActiveEffect.  Note that it may be possible to create circular references.  Please be cautious when using this mode._
+
+As an example of how this might be useful -
+Supposed you have powered armor that adds +4 to strength and dexterity values but only for the purposes of rolls and encumbrance (not hit points).  You can modify the effects for the powered armor by changing the mod values for strength and dexterity and adding to the max encumbrance.  It will look like:
+ 
+<img width="699" alt="Screenshot 2023-12-26 at 11 11 49 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/b081d6fe-363c-4ccb-9ca0-39e5a23d8db0">
+
+The formulas are:
+
+* system.characteristics.strength.mod : floor((@system.characteristics.strength.value + 4 - 6)/3) -floor((@system.characteristics.strength.value -6)/3)
+* system.characteristics.dexterity.mod : floor((@system.characteristics.dexterity.value + 4 - 6)/3) -floor((@system.characteristics.dexterity.value -6)/3)
+* system.encumbrance.max: (floor((@system.characteristics.strength.value + 4 - 6)/3) -floor((@system.characteristics.strength.value -6)/3)) * 3 
