@@ -26,9 +26,9 @@ There are four different range modifier calculation methods included with Twodsi
 For all that above methods, if the attack is infeasible, e.g. beyond maximum range, a -99 roll modifier is added to make the roll fail (except for where a natural 12 is always set to succeed with a setting).  Be advised that ammunition will still be reduced, if applicable.
 
 ## Melee Range
-Setting the range value for methods 3 & 4 on a melee weapon can be tricky.  Twodsix uses the following conventions for short ranges:
+Setting the range value _for methods 3 & 4_ on a melee weapon can be tricky (method 2 automatically adjust for this range).  Twodsix uses the following conventions for short ranges:
 * A zero value for range means zero range or the same square
 * An empty value (nothing entered) means to skip the range modifier calculation (a zero modifier)
 * If using a standard Traveller grid, 1.5m is the dimension of one square.  So setting the range to 1.5 would be typical for a melee weapon that could strike an adjacent square.  For method 4, specifying only one value is allowed and no '/' is needed.
 * If the word 'Melee' is entered into the range, the attack is always allowed up the melee range setting. Otherwise, it is infeasible.
-* For methods 3 & 4 only when a weapon has a melee range modifier value, that modifier is applied instead of any other range modifiers.   These settings cover cases when using a ranged weapon within melee combat distance.  For example, using a pistol within melee range might suffer a -2 penalty.
+* When a weapon has a melee range modifier value, that modifier is applied instead of any other range modifiers.   These settings cover cases when using a ranged weapon within melee combat distance.  For example, using a pistol within melee range might suffer a -2 penalty.
