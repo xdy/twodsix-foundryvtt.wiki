@@ -31,4 +31,4 @@ Setting the range value for methods 3 & 4 on a melee weapon can be tricky.  Twod
 * An empty value (nothing entered) means to skip the range modifier calculation (a zero modifier)
 * If using a standard Traveller grid, 1.5m is the dimension of one square.  So setting the range to 1.5 would be typical for a melee weapon that could strike an adjacent square.  For method 4, specifying only one value is allowed and no '/' is needed.
 * If the word 'Melee' is entered into the range, the attack is always allowed up the melee range setting. Otherwise, it is infeasible.
-* If a weapon has a melee range modifier value, that modifier is applied instead of any other range modifiers.  These settings cover cases when using a ranged weapon within melee combat distance.  For example, using a pistol within melee range might suffer a -2 penalty.
+* For methods 3 & 4 only when a weapon has a melee range modifier value, that modifier is applied instead of any other range modifiers.   These settings cover cases when using a ranged weapon within melee combat distance.  For example, using a pistol within melee range might suffer a -2 penalty.
