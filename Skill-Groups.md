@@ -8,6 +8,7 @@ In the above image, skills are organized into two, user defined categories: Soci
 # How to use
 1. Enable skill grouping in settings. Under Twodsix Settings -> Display Settings -> Actor there is a new setting to organize skills by group: 
 <img width="651" alt="Screenshot 2024-01-06 at 10 01 57 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/2ae2cfc2-5bfc-400b-a39e-8256e49c535a">
+
 It is off by default.
 
 2. Enter a label for each skill on the Traveller sheet.  There is a new field on each skill description call "Group Label".  This field is a freeform string field where the user can enter any group label they want.  The system will automatically group by labels that match _exactly_.  Int the example below, the group label is "Technical".  Note that there are no predefined labels.  Each traveller may have their own unique grouping.  If no label is entered, the skill is placed in the "No Group" group.
