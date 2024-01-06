@@ -14,3 +14,4 @@ It is off by default.
 
 <img width="550" alt="Screenshot 2024-01-06 at 10 05 49 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/cd6951c6-a0e7-4811-bf5d-600291d68d9c">
 
+Skills may be drag and dropped within a group (if that setting is used) but no between groups.  To move a skill between groups the "Group Label" on the skill must be changed.
