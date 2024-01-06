@@ -1,9 +1,9 @@
 # Overview
-With the release of Twodsix v4.16, Traveller sheets may now organizes skills into categories for easier organizations.  These categories have no functional mechanism other than display (e.g. can't be used as a skill or roll modifier).  Here is a simple example.
+With the release of Twodsix v4.16, Traveller sheets may now organizes skills into categories for easier organization.  These categories (or "Groups") have no function other than change how skills are displayed on the Traveller sheet (e.g. groups can't be used as a skill or roll modifier).  _Skill Groups don't affect NPC, Animal or Robot Sheets_.  Here is a simple example.
 
 <img width="492" alt="Screenshot 2024-01-06 at 9 57 11 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/a142c9ab-97e6-4b7d-b1ab-8abbdb3dd7c4">
 
-In the above image, skills are organized into two, user defined categories: Social and Technical.  The default categories (designated by the system) are used for when there is no skill group specified or when the skill is the special Untrained skill.
+In the above image, skills are organized into two, user defined categories: Social and Technical.  The default categories (designated by the system) are used for when there is no skill group specified or when the skill is the special (i.e. Untrained skill). The JOAT skill is not given a category.
 
 # How to use
 1. Enable skill grouping in settings. Under Twodsix Settings -> Display Settings -> Actor there is a new setting to organize skills by group: 
