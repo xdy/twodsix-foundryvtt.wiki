@@ -8,7 +8,7 @@ Normal dragging and dropping of a Roll Table onto a Journal Entry page creates a
 
 <img width="601" alt="Screenshot 2023-12-08 at 8 42 47 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/d5ba0742-0c20-42cc-8007-4f6d42866f73">
 
-The format for the enhancer is `@DisplayTable[UUID or Table Name]{Text Label}`.  The easiest way to create this display is to drag and drop the table.  You should see a UUID link something like `@UUID[RollTable.u8586ms09wZNqpwN]{Population}`.  Change the @UUID prefix to @DisplayTable: `@DisplayTable[RollTable.u8586ms09wZNqpwN]{Population}`
+The format for the enhancer is `@DisplayTable[UUID or Table Name]{Text Label}`.  The easiest way to create this display is to drag and drop the table.  You should see a UUID link something like `@UUID[RollTable.u8586ms09wZNqpwN]{Population}`.  Change the @UUID prefix to @DisplayTable: `@DisplayTable[RollTable.u8586ms09wZNqpwN]{Population}`.  Subtables are displayed as the default `@UUID[Rolltable.uuid]{description}` link.
 
 
 ## @SkillRoll
