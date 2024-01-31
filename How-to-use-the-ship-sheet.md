@@ -107,9 +107,12 @@ A component may either consume power or generate it.  The default is that a comp
 There are four different ways to calculate a component price:
 1. "MCr per unit": This method prices a component as the price value entered times the total quantity.
 2. "MCr per component ton": This method prices a component as the price value entered times the component's weight. Note that this weight may be dependent on the hull displacement, so it is important to enter a valid displacement value.
-3. "MCr per hull ton": This method prices a component as the price value entered times the hull's displacement weight.  again a valid displacement value is necessary. 
-4. "Percent of base hull value":  This method prices a component as percentage of the base hull value (the hull component designated as "Is Baseline Hull"). This is typical for components such as armor. It is independent of quantity.
-5. "Percent of base hull value per unit": This method prices a component similar to the above method, but now quantity plays into the calculation.  For example, with a component quantity of 3 and percentage of 5, the net percentage calculated is 15.
+3. "MCr per hull ton": This method prices a component as the price value entered times the hull's displacement weight.  Again, a valid displacement value is necessary.
+4. "MCr per 100 hull ton": Similar to the above method, for each 100 tons and not each ton (generally good for small values).
+5. "Percent of base hull value":  This method prices a component as percentage of the base hull value (the hull component designated as "Is Baseline Hull"). This is typical for components such as armor. It is independent of quantity.
+6. "Percent of base hull value per unit": This method prices a component similar to the above method, but now quantity plays into the calculation.  For example, with a component quantity of 3 and percentage of 5, the net percentage calculated is 15.
+
+For the base hull (i.e. Is Baseline Hull), be certain to include any factors that affect the baseline cost as part of the hull.  For example, a streamlined hull cost 10 percent more.  Enter a value of "0.11" MCr/ton if hulls cost 0.1 MCr per ton, generally.
 
 One thing to note is that Vehicle component costs are _not_ included in ship price - per community recommendation.
 Enjoy!
