@@ -126,5 +126,6 @@ A few things to note:
 * Encumbrance and item weight is in gm and not kg.  Please note this when entering items.
 * There is no initiative in CT, per se, as all combat actions occur simultaneously. Nonetheless an initiative formula has been added to the default settings if one wants to home-brew combat order.
 
+Right now there is no compendium for CT, although we may add one in the future.  As a starting point, the CE compendium would be a good start.  Just make certain to update weights, armor, and weapons features.
 
 
