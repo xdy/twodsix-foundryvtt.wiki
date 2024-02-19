@@ -120,7 +120,7 @@ With Twodsix v4.22 and beyond, basic support has been added for Classic Travelle
 
 A few things to note:
 * CT does not use characteristic modifiers.  So those appear as zero's on the actor sheets.
-* To use the DM. for weapons based on strength or dexterity ("Weapons and Equipment" table, _The Traveller Book_, pg. 44) - these features should be added to the handling modifiers - ``
+* To use the DM. for weapons based on strength or dexterity ("Weapons and Equipment" table, _The Traveller Book_, pg. 44) - these features should be added to the handling modifiers - https://github.com/xdy/twodsix-foundryvtt/wiki/Weapons-Handling-Feature
 * Armor does not reduce damage in CT.  Rather, DM are added based on the weapon used and the target's armor.  These modifiers, as defined in the _The Traveller Book_ (pg. 46) have been automated in the calculations.  However, one must specify the weapon type (range band) and armor type for the target.  As before, a target must be selected on the canvas.
 * Only Reflect armor may be layered - when layering, the system selects the lowest (best) DM of the two armors for the weapon type.
 * Encumbrance and item weight is in gm and not kg.  Please note this when entering items.
