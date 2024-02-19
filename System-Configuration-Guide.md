@@ -116,7 +116,7 @@ To get the system closer to MGT2 change the following in the system settings aft
 Compendiums with skills, items, etc. cannot be included for licensing reasons, so you have to enter those yourself, except that the '2e skills' compendium is sufficiently close that it should be useful, even though it is not based on MGT2. (It is for https://www.drivethrurpg.com/product/207738/Skills-List-2e which is an Open Gaming License Pay What You Want supplement for for Cepheus Engine - which is pretty much the Open Gaming License version of MGT1 - that provides a skill list that is very similar to the one in MGT2.)
 
 ## Classic Traveller
-With Twodsix v4.22 and beyond, basic support has been added for Classic Traveller (CT) as defined by _The Traveller Book_ (copy-write Far Future Enterprises-FFE). FFE, through Mongoose, have permitted Twodsix to implement rules for CT. Currently, most of the core functionality for personal combat and actor sheets have been added. The ship sheets have not been updated.  
+With Twodsix v4.22 and beyond, basic support has been added for Classic Traveller (CT) as defined by _The Traveller Book_ (copy-write Far Future Enterprises-FFE). FFE, through Mongoose, have permitted Twodsix to implement rules for CT. Currently, most of the core functionality for personal combat and actor sheets have been added. The ship sheets have not been updated.  To use the default configuration, select 'Classic Traveller' from the rulesets.
 
 A few things to note:
 * CT does not use characteristic modifiers.  So those appear as zero's on the actor sheets.
