@@ -129,6 +129,6 @@ A few things to note:
 * Armor has a 'DM' listed after the armor name on the actor sheets.  This DM is _added_ to the default weapon-armor modifier.  It is typical for animals that have modified armor type.  For example, using an automatic pistol against cloth armor with a DM of -2 would have a net weapon-armor DM of -5 (-3 base and -2 for the additional modifier).
 * Jack-of-All-Trades (JOAT) works a bit differently for CT than other rulesets.  For the RAW, the value is binary.  Meaning that a JOAT of one (or more), the untrained skill value is zero.  If JOAT is zero, the untrained skill is -3 (the system default).  The RAW have that player characters have default zero-level skills for all weapon types (that need to be added to the character sheet).  
 
-Right now, there is just a weapons and armor compendium for CT, although we may expand in the future.  All descriptions are from the Cepheus Item SRD and not _The Classic Traveller Book_ (per use terms).  As a starting point, the CE compendium would be a good start to add skill.
+Right now, there is just an items compendium consisting of skills, weapons and armor for CT, although we may expand in the future.  All descriptions are from the Cepheus Item SRD and not _The Classic Traveller Book_ (per use terms).  As a starting point, the CE compendium would be a good start to add other items.
 
 
