@@ -31,7 +31,8 @@ When dropping / applying damage to an actor, the net damage applied will conside
 <img width="401" alt="Screenshot 2023-03-29 at 9 16 05 AM" src="https://user-images.githubusercontent.com/72580196/228567311-46220f35-5523-454c-b859-8824074c7d72.png">
 
 # Display of Primary and Secondary Armor on Actor Sheets
-There are multiple ways to display the primary and secondary armor values on the actor sheet. This setting under Advanced Settings -> Damage determines whether these armor values are the sum of all layers work or the maximum value across the layers.
+## Options for Traveller Sheet
+There are multiple ways to display the primary and secondary armor values on the Traveller actor sheet. This setting under Advanced Settings -> Damage determines whether these armor values are the sum of all layers work or the maximum value across the layers.
 
 <img width="654" alt="Screenshot 2024-03-11 at 11 49 05 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/84bc836d-2d4e-4e33-9ace-37b1e428968f">
 
@@ -47,5 +48,7 @@ It results in the following display for the same actor as previously, but note t
 
 <img width="173" alt="Screenshot 2024-03-11 at 12 00 49 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/3bd0d0ab-f980-419a-88fc-31dd4d90afbb">
 
-_When wearing multiple layers, it is possible that the total might be higher than is possible to actually encounter during combat.  Note that the damage calculations are calculated for a specific damage type and should follow the rules.  The display on the actor sheet can't show all the potential possibilities where multiple layers are worn and thus should be seen as indicative only._
+## Notes
+* When wearing multiple layers, it is possible that the total might be higher than is possible to actually encounter during combat.  Note that the damage calculations are calculated for a specific damage type and should follow the rules.  _The display on the actor sheet can't show all the potential possibilities where multiple layers are worn and thus should be seen as indicative only._
 
+* Since Robot and Animal sheets use a direct input of the primary and secondary armor values (not calculated from the armor worn), these armor values are always shown as incremental (using the plus).
