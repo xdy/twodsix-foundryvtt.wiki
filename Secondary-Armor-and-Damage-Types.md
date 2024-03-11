@@ -37,4 +37,4 @@ There are multiple ways to display the primary and secondary armor values on the
 The default display of armor values is the primary armor and the _incremental_ secondary armor value.  It might look like 
 <img width="188" alt="Screenshot 2024-03-11 at 11 54 21 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/e66e451a-31d0-461a-8f77-2b842f641ece">
 
-where the primary armor is 6 and the 
+where the primary armor value is "6" (all damage is reduced by six) and the secondary armor reduces damage by an additional two if the damage type is corrosive (as shown in the tooltip). So if the damage is corrosive, the total reduction would be eight.
