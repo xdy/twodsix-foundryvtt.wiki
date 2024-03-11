@@ -37,4 +37,11 @@ There are multiple ways to display the primary and secondary armor values on the
 The default display of armor values is the primary armor and the _incremental_ secondary armor value.  It might look like 
 <img width="188" alt="Screenshot 2024-03-11 at 11 54 21 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/e66e451a-31d0-461a-8f77-2b842f641ece">
 
-where the primary armor value is "6" (all damage is reduced by six) and the secondary armor reduces damage by an additional two if the damage type is corrosive (as shown in the tooltip). So if the damage is corrosive, the total reduction would be eight.
+where the primary armor value is "6" (all damage is reduced by six) and the secondary armor reduces damage by an additional two if the damage type is corrosive (as shown in the tooltip). So if the damage is corrosive, the total reduction would be eight.  The "plus" sign indicates that the secondary damage is _additive_ to the primary value.  Some have found this display confusing, so there is a display option to show the primary and total armor value instead.  This display options is under Display Settings -> Actor.
+<img width="655" alt="Screenshot 2024-03-11 at 11 59 27 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/a97f6d11-ef00-4183-888d-e700815d07f8">
+
+It results in the following display for the same actor as previously, but note that the second number followed by the '/' is the potential total value and not the incremental value for secondary armor.
+<img width="173" alt="Screenshot 2024-03-11 at 12 00 49 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/3bd0d0ab-f980-419a-88fc-31dd4d90afbb">
+
+When wearing multiple layers, it is possible that the total might be higher than is possible to actually encounter during combat.  Note that the damage calculations are calculated for a specific damage type and should follow the rules.  The display on the actor sheet can't show all the potential possibilities where multiple layers are worn and thus should be seen as indicative only.
+
