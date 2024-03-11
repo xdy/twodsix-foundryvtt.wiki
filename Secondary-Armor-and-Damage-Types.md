@@ -30,3 +30,11 @@ When dropping / applying damage to an actor, the net damage applied will conside
 
 <img width="401" alt="Screenshot 2023-03-29 at 9 16 05 AM" src="https://user-images.githubusercontent.com/72580196/228567311-46220f35-5523-454c-b859-8824074c7d72.png">
 
+# Display of Primary and Secondary Armor on Actor Sheets
+There are multiple ways to display the primary and secondary armor values on the actor sheet. This setting under Advanced Settings -> Damage determines whether these armor values are the sum of all layers work or the maximum value across the layers.
+<img width="654" alt="Screenshot 2024-03-11 at 11 49 05 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/84bc836d-2d4e-4e33-9ace-37b1e428968f">
+
+The default display of armor values is the primary armor and the _incremental_ secondary armor value.  It might look like 
+<img width="188" alt="Screenshot 2024-03-11 at 11 54 21 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/e66e451a-31d0-461a-8f77-2b842f641ece">
+
+where the primary armor is 6 and the 
