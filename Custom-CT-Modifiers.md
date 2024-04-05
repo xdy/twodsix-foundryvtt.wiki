@@ -9,3 +9,4 @@ If the weapon has both single and automatic fire modes.  The modifiers are enter
 
 <img width="537" alt="Screenshot 2024-04-05 at 10 26 10 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/c8bec300-f924-4e38-8469-e39b89862664">
 
+Note that both these examples already exist in the system definition, the examples are meant for illustrative purposes.
