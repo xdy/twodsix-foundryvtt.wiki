@@ -43,7 +43,8 @@ As of version 4.24 of Twodsix, the way CUSTOM mode modifies the key value can be
 As an example of how this might be useful -
 Supposed you have powered armor that adds +4 to strength and dexterity values but only for the purposes of rolls and encumbrance (not hit points).  You can modify the effects for the powered armor by changing the mod values for strength and dexterity and adding to the max encumbrance.  For the example, encumbrance formula is `3 * (7 + @characteristics.strength.mod)` It will look like:
  
-<img width="699" alt="Screenshot 2023-12-26 at 11 11 49 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/b081d6fe-363c-4ccb-9ca0-39e5a23d8db0">
+<img width="698" alt="Screenshot 2024-04-09 at 2 36 14 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/a28ec854-4c4e-4039-9254-4e9e155793c7">
+
 
 The formulas are:
 
