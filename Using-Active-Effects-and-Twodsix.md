@@ -38,7 +38,7 @@ Note that you can stack multiple effects on an actor and attribute.  However as 
 # CUSTOM Change Mode
 The CUSTOM mode for active effects is now supported.  By default, the CUSTOM mode _adds_ a value based on a valid, deterministic (no dice terms) roll formula.  For example, `(@system.characteristics.strength.value - 8)/2` as an effect value will subtract 8 from the actor's base strength value then divide by two.  _The result of this math is subsequently added to the specified key for the ActiveEffect.  Note that it may be possible to create circular references.  Please be cautious when using this mode._
 
-As of version 4.24 of Twodsix, the way CUSTOM mode modifies the key value can be specified (similar to a regular active effect).  A '+' prefix to the formula (or no operator) adds the roll formula.  An '=' prefix OVERRIDES the key value with the formula.  A '*' or '/' prefix multiplies or divides respectively.
+As of version 4.24 of Twodsix, the way CUSTOM mode modifies the key value can be specified (similar to a regular active effect).  A `+` prefix to the formula (or no operator) adds the roll formula.  An `=` prefix OVERRIDES the key value with the formula.  A `*` or `/` prefix multiplies or divides respectively.
 
 As an example of how this might be useful -
 Supposed you have powered armor that adds +4 to strength and dexterity values but only for the purposes of rolls and encumbrance (not hit points).  You can modify the effects for the powered armor by changing the mod values for strength and dexterity and adding to the max encumbrance.  For the example, encumbrance formula is `3 * (7 + @characteristics.strength.mod)` It will look like:
