@@ -2,3 +2,5 @@ These modifiers are applied as bonuses or penalties depending on a specific acto
 
 It is possible to use actor attributes in the formula.  So for a bulky weapon in MgT2, the formula becomes
 `STR 8/@characteristics.strength.mod - 1 9/0`
+
+Please note that for Classic traveller, the required value (the first number) is less than and not less than or equal to.  So, to enter the CT values, subtract one from the first number as shown in the source material.  For example, if the book shows required as "8/-1", enter that value as "7/-1" in Twodsix.  The Advantageous input should match the source material. 
