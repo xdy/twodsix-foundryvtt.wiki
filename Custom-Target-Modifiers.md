@@ -27,4 +27,9 @@ The roll modifier will appear in the roll chat message.
 Note that only one modifier may be selected. So if you have combined modifiers (e.g. prone and in cover) for your rules, you'll need to create those as separate options.
 
 # Option Linking to Statuses
-With Twodsix v5.3.0, users can now link token/actor status conditions to target DM automatically.  This is done by expanding description string to the format `label1 +/-value2 | status tooltip`. For example (in English), the format for an automatic cover modifier could be `Cover (hard) -2 | In Cover,`. The status tooltip string must be an exact match to the status tooltip.  For single targets, the Target DM modifiers will auto populate in the roll popup form.  They can be amended as desired.  For multiple targets, the target DM will be automatically selected for each target _unless_ a target DM is selected in the popup form.  If any target DM is selected in the popup with multiple targets, this acts as an _override_ and any status conditions are ignored.
+With Twodsix v5.3.0, users can now link token/actor status conditions to target DM automatically.  This is done by expanding description string to the format `label1 +/-value2 | status tooltip`. For example (in English), the format for an automatic cover modifier could be `Cover (hard) -2 | In Cover,`. The status tooltip string must be an exact match to the status tooltip.  
+
+<img width="507" alt="Screenshot 2024-07-06 at 8 01 45 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/d50b2507-85c9-40e0-b841-fa78e7a47f32">
+
+
+For single targets, the Target DM modifiers will auto populate in the roll popup form.  They can be amended as desired.  For multiple targets, the target DM will be automatically selected for each target _unless_ a target DM is selected in the popup form.  If any target DM is selected in the popup with multiple targets, this acts as an _override_ and any status conditions are ignored.
