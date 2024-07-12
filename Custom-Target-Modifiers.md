@@ -31,5 +31,6 @@ With Twodsix v5.3.0, users can now link token/actor status conditions to target 
 
 <img width="507" alt="Screenshot 2024-07-06 at 8 01 45 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/d50b2507-85c9-40e0-b841-fa78e7a47f32">
 
+As of version 5.4.0, it is now possible to link actor traits to a target DM.  Instead of a status name, use the trait name after the vertical bar. Note that the name must be an exact match (capitalization counts).
 
-For single targets, the Target DM modifiers will auto populate in the roll popup form.  They can be amended as desired.  For multiple targets, the target DM will be automatically selected for each target _unless_ a target DM is selected in the popup form.  If any target DM is selected in the popup with multiple targets, this acts as an _override_ and any status conditions are ignored.
+For single targets, the Target DM modifiers will auto populate in the roll popup form.  They can be amended as desired.  For multiple targets, the target DM will be automatically selected for each target _unless_ a target DM is selected in the popup form.  If any target DM is selected in the popup form with multiple targets, this acts as an _override_ and any status conditions or traits are ignored.
