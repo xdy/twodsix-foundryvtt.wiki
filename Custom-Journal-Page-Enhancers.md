@@ -8,8 +8,10 @@ Normal dragging and dropping of a Roll Table onto a Journal Entry page creates a
 
 <img width="601" alt="Screenshot 2023-12-08 at 8 42 47 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/d5ba0742-0c20-42cc-8007-4f6d42866f73">
 
-The format for the enhancer is `@DisplayTable[UUID or Table Name]{Text Label}`.  The easiest way to create this display is to drag and drop the table.  You should see a UUID link something like `@UUID[RollTable.u8586ms09wZNqpwN]{Population}`.  Change the @UUID prefix to @DisplayTable: `@DisplayTable[RollTable.u8586ms09wZNqpwN]{Population}`.  Subtables are displayed as the default `@UUID[Rolltable.uuid]{description}` link.
+The format for the enhancer is `@DisplayTable[UUID or Table Name]{Text Label}`.  The easiest way to create this display is to drag and drop the table.  You should see a UUID link something like `@UUID[RollTable.u8586ms09wZNqpwN]{Population}`.  Change the @UUID prefix to @DisplayTable: `@DisplayTable[RollTable.u8586ms09wZNqpwN]{Population}`.  Subtables are displayed as the default `@UUID[Rolltable.uuid]{optional description}` link.
 
+## @Table
+This enricher creates a button to directly roll a table result without displaying the table.  It has the format `@Table[Rolltable.uuid]{optional description}`.  As per @DisplayTable, the easiest way to create is to drag-drop the table into the editor and replace @UUID with @Table.
 
 ## @SkillRoll
 The @SkillRoll feature creates a clickable skill roll similar to the way skill rolls work for ship positions (https://github.com/xdy/twodsix-foundryvtt/wiki/How-to-use-the-ship-sheet#positions-tab) except that there are no components to link.  The general format is `@SkillRoll[skill name | alt skill name / CHR #+]{Custom Text}`.  For example, this string `@SkillRoll[Zero-G/DEX 10+]{Zero-G Test}` creates a button label 'Zero-G Test' and rolls a skill check for the Zero-G skill using dexterity characteristic and a difficulty threshold of 10+ (very difficult or difficult - depending on rules).  Note that the characteristic and difficulty terms are optional.  The skill's default values for characteristic modifier and difficulty are used when nothing is specified in the formula. 
