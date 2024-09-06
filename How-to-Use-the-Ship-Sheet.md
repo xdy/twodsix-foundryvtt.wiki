@@ -117,7 +117,7 @@ For the base hull (i.e. Is Baseline Hull), be certain to include any factors tha
 One thing to note is that Vehicle component costs are _not_ included in ship price - per community recommendation.
 
 ## Optional Battle Sheet
-For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  One important difference is that the Battle Sheet does not display auto calculated values.  Here is an example view:
+For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  One important difference is that the Battle Sheet does not display auto calculated values. The values for power, jump, thrust, and displacement can be changed irrespective on the auto calculate setting.  If you return to the normal ship view, these values should auto calculate correctly. Here is an example view:
 
 <img width="848" alt="Screenshot 2024-09-06 at 10 33 55 AM" src="https://github.com/user-attachments/assets/a3b9685f-5373-461f-8b2d-be3d55f023ae">
 
@@ -148,7 +148,7 @@ The battle sheet has a few display options to customize its display:
 
 The cargo subtype is _always_ excluded.
 
-* Battle Position - Some systems use battle position in combat as opposed to range and/or initiative.  Optionally, a free form filed can be displayed to track this position in the Operations section.  The setting option can be found under Display Options -> Ship.
+* Battle Position - Some systems use battle position in combat as opposed to range and/or initiative.  Optionally, a free-form field can be displayed to track this position in the Operations section.  The setting option can be found under Display Options -> Ship.
 
 <img width="674" alt="Screenshot 2024-09-06 at 10 32 03 AM" src="https://github.com/user-attachments/assets/29556620-c9f3-4ff3-be38-edad8b9a2388">
 
