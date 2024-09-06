@@ -117,7 +117,7 @@ For the base hull (i.e. Is Baseline Hull), be certain to include any factors tha
 One thing to note is that Vehicle component costs are _not_ included in ship price - per community recommendation.
 
 ## Optional Battle Sheet
-For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  Please note that the one thing the Battle Sheet does not do is display auto calculated values.  Here is an example view:
+For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  One important difference is that the Battle Sheet does not display auto calculated values.  Here is an example view:
 
 <img width="848" alt="Screenshot 2024-09-06 at 10 33 55 AM" src="https://github.com/user-attachments/assets/a3b9685f-5373-461f-8b2d-be3d55f023ae">
 
