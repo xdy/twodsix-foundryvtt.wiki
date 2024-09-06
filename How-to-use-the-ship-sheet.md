@@ -124,7 +124,9 @@ To view the battle sheet, click on the gear icon of the sheet header.
 <img width="72" alt="Screenshot 2024-09-06 at 10 07 34 AM" src="https://github.com/user-attachments/assets/b998b208-6aed-427b-ac39-b14596febc49">
 
 A pop-up menu should open.
+
 <img width="401" alt="Screenshot 2024-09-06 at 10 10 13 AM" src="https://github.com/user-attachments/assets/64533b8e-02cf-428f-9aea-c2d8c3c70139">
+
 Select the "Battle Sheet" for the "This Sheet" option.
 
 ### Using the Battle Sheet
