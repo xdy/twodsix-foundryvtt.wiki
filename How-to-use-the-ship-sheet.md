@@ -115,4 +115,10 @@ There are four different ways to calculate a component price:
 For the base hull (i.e. Is Baseline Hull), be certain to include any factors that affect the baseline cost as part of the hull.  For example, a streamlined hull cost 10 percent more.  Enter a value of "0.11" MCr/ton if hulls cost 0.1 MCr per ton, generally.
 
 One thing to note is that Vehicle component costs are _not_ included in ship price - per community recommendation.
-Enjoy!
+
+## Optional Battle Sheet
+For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  Please note that the one thing the Battle Sheet does not do is display auto calculated values.
+### How to Access the Battle Sheet
+To view the battle sheet, click on the gear icon of the sheet header.  
+<img width="72" alt="Screenshot 2024-09-06 at 10 07 34 AM" src="https://github.com/user-attachments/assets/b998b208-6aed-427b-ac39-b14596febc49">
+ A pop-up menu should open. 
