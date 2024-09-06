@@ -131,3 +131,10 @@ Select the "Battle Sheet" for the "This Sheet" option.
 
 ### Using the Battle Sheet
 The battle sheet should have similar functionality to the main ship sheet for the interactive features it displays.  For example, it is possible to edit and delete components listed using the pencil and trashcan icons.  To use a ship position, first select the actor and action from the pulldown menus; next click the position name.  The position action selected should work as for the default sheet.  To edit the position information (e.g. add an actor or add a new action), click on the wrench (spanner) icon.  The position configuration screen should open.  Also note that the order of the positions is sorted by the "Order" value for the position and is not drag/dropable to a new position (unlike cargo and components lists).
+
+### Formatting the Battle Sheet
+The battle sheet has a few display options to customize its display
+* Color - Under the display settings -> general, there is an option to change the battle sheet's color (only when using Twodsix's default (dark) style).  This setting is independent of the other color settings but the initial value is the same as the default color setting.
+
+<img width="670" alt="Screenshot 2024-09-06 at 10 19 17 AM" src="https://github.com/user-attachments/assets/c9122eb4-2ad0-4d65-98c4-0a4597394de8">
+
