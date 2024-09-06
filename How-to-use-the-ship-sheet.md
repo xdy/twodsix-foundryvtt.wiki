@@ -120,5 +120,12 @@ One thing to note is that Vehicle component costs are _not_ included in ship pri
 For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  Please note that the one thing the Battle Sheet does not do is display auto calculated values.
 ### How to Access the Battle Sheet
 To view the battle sheet, click on the gear icon of the sheet header.  
+
 <img width="72" alt="Screenshot 2024-09-06 at 10 07 34 AM" src="https://github.com/user-attachments/assets/b998b208-6aed-427b-ac39-b14596febc49">
- A pop-up menu should open. 
+
+A pop-up menu should open.
+<img width="401" alt="Screenshot 2024-09-06 at 10 10 13 AM" src="https://github.com/user-attachments/assets/64533b8e-02cf-428f-9aea-c2d8c3c70139">
+Select the "Battle Sheet" for the "This Sheet" option.
+
+### Using the Battle Sheet
+The battle sheet should have similar functionality to the main ship sheet for the interactive features it displays.  For example, it is possible to edit and delete components listed using the pencil and trashcan icons.  To use a ship position, first select the actor and action from the pulldown menus; next click the position name.  The position action selected should work as for the default sheet.  To edit the position information (e.g. add an actor or add a new action), click on the wrench (spanner) icon.  The position configuration screen should open.  Also note that the order of the positions is sorted by the "Order" value for the position and is not drag/dropable to a new position (unlike cargo and components lists).
