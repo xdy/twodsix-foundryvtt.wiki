@@ -142,6 +142,5 @@ The battle sheet has a few display options to customize its display
 
 <img width="674" alt="Screenshot 2024-09-06 at 10 27 54 AM" src="https://github.com/user-attachments/assets/0ac5a72f-fce1-4fa5-b3a9-8fd6057dc25e">
 
-
 The cargo subtype is _always_ excluded.
 
