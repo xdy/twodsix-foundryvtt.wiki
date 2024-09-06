@@ -138,9 +138,13 @@ The battle sheet has a few display options to customize its display
 
 <img width="670" alt="Screenshot 2024-09-06 at 10 19 17 AM" src="https://github.com/user-attachments/assets/c9122eb4-2ad0-4d65-98c4-0a4597394de8">
 
-* Components to Display in Damage Window - The component list for the damage section may be filtered to exclude certain component subtypes. The setting is under display settings -> ship. For example, here is the setting for excluding accommodations and vehicles.  
+* Components to Display in Damage Window - The component list for the damage section may be filtered to exclude certain component subtypes. The setting is under Display Settings -> Ship. For example, here is the setting for excluding accommodations and vehicles.  
 
 <img width="674" alt="Screenshot 2024-09-06 at 10 27 54 AM" src="https://github.com/user-attachments/assets/0ac5a72f-fce1-4fa5-b3a9-8fd6057dc25e">
 
 The cargo subtype is _always_ excluded.
+
+* Battle Position - Some systems use battle position in combat as opposed to range and/or initiative.  Optionally, a free form filed can be displayed to track this position in the Operations section.  The setting option can be found under Display Options -> Ship.
+
+<img width="674" alt="Screenshot 2024-09-06 at 10 32 03 AM" src="https://github.com/user-attachments/assets/29556620-c9f3-4ff3-be38-edad8b9a2388">
 
