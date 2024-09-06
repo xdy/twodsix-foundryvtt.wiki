@@ -138,3 +138,10 @@ The battle sheet has a few display options to customize its display
 
 <img width="670" alt="Screenshot 2024-09-06 at 10 19 17 AM" src="https://github.com/user-attachments/assets/c9122eb4-2ad0-4d65-98c4-0a4597394de8">
 
+* Components to Display in Damage Window - The component list for the damage section may be filtered to exclude certain component subtypes. The setting is under display settings -> ship. For example, here is the setting for excluding accommodations and vehicles.  
+
+<img width="674" alt="Screenshot 2024-09-06 at 10 27 54 AM" src="https://github.com/user-attachments/assets/0ac5a72f-fce1-4fa5-b3a9-8fd6057dc25e">
+
+
+The cargo subtype is _always_ excluded.
+
