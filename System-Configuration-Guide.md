@@ -138,3 +138,7 @@ With version 5.9+ there is now basic support for Cepheus Universal (CU).  There 
 * Rate-of-fire / Auto X is used to specify an automatic weapon.  A single integer of 4, 10, or 20 is valid per rules.  The input is not constrained to these values and will default to single fire.
 * Weapon recoil is handled using the "weapons handling" feature ().  The CU compendium shows examples of how to configure this setting to work per the CU recoil rules.  Recoil for auto fire is adjusted per the rules.
 * Armor protection works very differently with CU.  Armor protects against specific armor types.  So all armor and weapons must define the type of damage.  Also, there is no primary or secondary armor values - just a single armor value.  For those wanting to make changes to the armor value using Active Effects, the field used is `system.secondaryArmor.value`.
+* Rolling for parry of an attack is handled automatically.  However, certain conditions must be met.  The attack must cause melee damage. For most weapons, the attack must be within personal or close range.  An item may parry longer ranged melee attacks (e.g. a bow and arrow) if the item has the "Acts as shield" characteristic checked (e.g. the weapon is a shield).
+* Characteristic rolls are meant to be 6+ in difficulty.  Twodsix still uses 8+ but applies a +2 DM to compensate.
+* Group initiative is not programmed at this time.
+* The compendium for CU is rather limited at this time (i.e. skills, low TL weapons and armor).  Happy for the community to contribute further to the compendium for other items. 
