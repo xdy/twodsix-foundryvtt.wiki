@@ -141,4 +141,5 @@ With version 5.9+ there is now basic support for Cepheus Universal (CU).  There 
 * Rolling for parry of an attack is handled automatically.  However, certain conditions must be met.  The attack must cause melee damage. For most weapons, the attack must be within personal or close range.  An item may parry longer ranged melee attacks (e.g. a bow and arrow) if the item has the "Acts as shield" characteristic checked (e.g. the weapon is a shield).
 * Characteristic rolls are meant to be 6+ in difficulty.  Twodsix still uses 8+ but applies a +2 DM to compensate.
 * Group initiative is not programmed at this time.
-* The compendium for CU is rather limited at this time (i.e. skills, low TL weapons and armor).  Happy for the community to contribute further to the compendium for other items. 
+* The compendium for CU is rather limited at this time (i.e. skills, low TL weapons and armor).  Happy for the community to contribute further to the compendium for other items.
+* Variable shotgun damage with range is not implemented.
