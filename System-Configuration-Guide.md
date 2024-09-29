@@ -133,3 +133,8 @@ A few things to note:
 Right now, there is just an items compendium consisting of skills, weapons and armor for CT, although we may expand in the future.  All descriptions are from the Cepheus Item SRD and not _The Classic Traveller Book_ (per use terms).  As a starting point, the CE compendium would be a good start to add other items.
 
 
+## Cepheus Universal
+With version 5.9+ there is now basic support for Cepheus Universal (CU).  There is a rules setting that customizes the advanced settings so there should be no other changes needed.  A few things to note about the implementation and the compromises to fit it within the broader Twodsix setting:
+* Rate-of-fire / Auto X is used to specify an automatic weapon.  A single integer of 4, 10, or 20 is valid per rules.  The input is not constrained to these values and will default to single fire.
+* Weapon recoil is handled using the "weapons handling" feature ().  The CU compendium shows examples of how to configure this setting to work per the CU recoil rules.  Recoil for auto fire is adjusted per the rules.
+* Armor protection works very differently with CU.  Armor protects against specific armor types.  So all armor and weapons must define the type of damage.  Also, there is no primary or secondary armor values - just a single armor value.  For those wanting to make changes to the armor value using Active Effects, the field used is `system.secondaryArmor.value`.
