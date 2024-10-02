@@ -139,6 +139,13 @@ With version 5.9+ there is now basic support for Cepheus Universal (CU).  There 
 * Weapon recoil is handled using the "weapons handling" feature ([Weapons Handling](https://github.com/xdy/twodsix-foundryvtt/wiki/Weapons-Handling-Feature)).  The CU compendium shows examples of how to configure this setting to work per the CU recoil rules.  Recoil for auto fire is adjusted per the rules.
 * Armor protection works very differently with CU.  Armor protects against specific armor types.  So all armor and weapons must define the type of damage.  Also, there is no primary or secondary armor values - just a single armor value.  For those wanting to make changes to the armor value using Active Effects, the field used is `system.secondaryArmor.value`.
 * Rolling for parry of an attack is handled automatically.  However, certain conditions must be met.  The attack must cause melee damage. For most weapons, the attack must be within personal or close range.  An item may parry longer ranged melee attacks (e.g. a bow and arrow) if the item has the "Acts as shield" characteristic checked (e.g. the weapon is a shield).
+Example of damage that can be parried (note arrow symbol)
+<img width="288" alt="Screenshot 2024-10-02 at 8 18 20 AM" src="https://github.com/user-attachments/assets/b0c5a1d6-b491-4bbc-8fd8-8e502ff908a8">
+
+Example of damage that can be shielded (note shield symbol):
+<img width="283" alt="Screenshot 2024-10-02 at 8 19 00 AM" src="https://github.com/user-attachments/assets/c8646b85-f821-4d26-a5c7-4d7dc998f61b">
+
+
 * Characteristic rolls are meant to be 6+ in difficulty.  Twodsix still uses 8+ but applies a +2 DM to compensate.
 * Group initiative is not programmed at this time.
 * The compendium for CU is rather limited at this time (i.e. skills, low TL weapons and armor).  Happy for the community to contribute further to the compendium for other items.
