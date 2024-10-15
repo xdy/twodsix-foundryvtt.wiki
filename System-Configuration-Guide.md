@@ -149,5 +149,5 @@ Example of damage that can be shielded (note shield symbol):
 
 * Characteristic rolls are meant to be 6+ in difficulty.  Twodsix still uses 8+ but applies a +2 DM to compensate.
 * Group initiative is not programmed at this time.
-* The compendium for CU is rather limited at this time (i.e. skills, low TL weapons and armor).  Happy for the community to contribute further to the compendium for other items.
+* The compendium for CU is rather limited at this time (i.e. skills, combat weapons and armor).  Happy for the community to contribute further to the compendium for other items.
 * Variable shotgun damage with range is not implemented.
