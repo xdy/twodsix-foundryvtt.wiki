@@ -1,0 +1,1 @@
+With version 5.11, basic support for psionic abilities has been added to Twodsix.  Abilities (or talents) are specific actions that a psionic actor can take - similar to spells.  
