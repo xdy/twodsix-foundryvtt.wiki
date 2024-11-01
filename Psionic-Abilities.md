@@ -6,7 +6,7 @@ The psionic ability sheet looks very similar to a spell or trait sheet.  With th
 
 <img width="549" alt="Screenshot 2024-11-01 at 10 14 37 AM" src="https://github.com/user-attachments/assets/e6d601a2-7445-4c7d-8d9e-23ecb79fcab1">
 
-All these fields are used with other sheet, such as damage (specified as a roll formula) or range (a value or band depending on the rules setting).  Unique is the Psionic Points Cost (described below).
+All these fields are used with other sheet, such as damage (specified as a roll formula) or range (a value or band depending on the rules setting). Not all abilities cause damage - thus the damage field may be left as zero or blank so that no roll is made. Unique is the Psionic Points Cost (described below).
 
 
 # Psionic Points Cost
