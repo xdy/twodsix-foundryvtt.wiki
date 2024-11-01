@@ -22,4 +22,7 @@ A new section for Psionic Abilities appears on the info tab for the Traveller sh
 Clicking the name of the ability sends a description of it to chat.  Clicking on the PP (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. 
 
 # Additional Rules Setting
-For some rules 
+Some rules sets require a skill roll to successfully use the skill.  Cepheus Engine is an example where a skill roll is required.  Other rules sets, such as Cepheus Deluxe Enhanced Edition, only require the expenditure of psionic points.  There is a new advanced rule setting (under rolls tab) to define whether or not a skill roll is needed.
+
+<img width="664" alt="Screenshot 2024-11-01 at 10 25 33 AM" src="https://github.com/user-attachments/assets/b7eb2675-942f-4912-9034-6ada758e8d39">
+
