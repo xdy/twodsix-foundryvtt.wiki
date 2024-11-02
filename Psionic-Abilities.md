@@ -2,23 +2,22 @@
 With version 5.11, basic support for psionic abilities has been added to Twodsix.  Abilities (or talents) are specific actions that a psionic actor can take - similar to spells.  Note that only basic support is provided at this time.  For example, abilities that scale with use are not supported.
 
 # Additional Rules Setting
-Some rulesets require a skill roll to successfully use the psionic ability.  Cepheus Engine is an example of a system where a skill roll is required to use Psionic Abilities.  Other rules sets, such as Cepheus Deluxe Enhanced Edition, only require the expenditure of psionic points - there is no skill roll.  To accommodate this difference, there is a new advanced rule setting (under rolls tab) to define whether or not a skill roll is needed to use a psionic ability.
+Some rulesets require a skill roll to successfully use the psionic ability.  _Cepheus Engine_ is an example of a system where a skill roll is required to use psionic abilities.  Other rulesets, such as _Cepheus Deluxe Enhanced Edition_, only require the expenditure of psionic points - there is no skill roll.  To accommodate this difference, there is a new advanced rule setting (under rolls tab) to define whether or not a skill roll is needed to use a psionic ability.
 
 <img width="664" alt="Screenshot 2024-11-01 at 10 25 33 AM" src="https://github.com/user-attachments/assets/b7eb2675-942f-4912-9034-6ada758e8d39">
 
 
 # Ability Sheet
-The psionic ability sheet looks very similar to a spell or trait sheet, but depends on the [Psionics Require Roll](https://github.com/xdy/twodsix-foundryvtt/wiki/Psionic-Abilities#additional-rules-setting). With the setting true, 
+The psionic ability sheet looks very similar to a spell or trait sheet, but depends on the [Psionics Require Roll](https://github.com/xdy/twodsix-foundryvtt/wiki/Psionic-Abilities#additional-rules-setting) setting. With this setting true, the item sheet looks like, 
 
 <img width="550" alt="Screenshot 2024-11-02 at 11 00 41 AM" src="https://github.com/user-attachments/assets/73e26029-0c90-479a-8a7f-97a4b4dfd5e8">
 
-When the setting is false, the 'Assign Skill', 'Difficulty Modifier', and 'Roll/Dice Modifier' fields are hidden.  _Also, it is important to note that the Roll/Dice modifier acts as a "level" for those rules that require individual levels for abilities talents. It is listed as level on the Traveller sheet._
+When the setting is false, the 'Assign Skill', 'Difficulty Modifier', and 'Roll/Dice Modifier' fields are hidden.  _Also, it is important to note that the Roll/Dice modifier acts as a "level" for those rules that require individual levels for abilities / talents. This Roll/Dice Modifier Value is listed as 'Level' on the Traveller info sheet._
 
-All these fields are used with other sheets, such as damage (specified as a roll formula) or range (a value or band depending on the rules setting). Not all abilities cause damage - thus the damage field may be left as zero or blank so that no roll is made. Unique is the Psionic Points Cost (described below).
-
+Most all the fields that appear on the Psionic Ability Sheet are used on other sheets, such as damage (specified as a roll formula) or range (a value or band depending on the rules setting). Not all abilities cause damage, however - thus the damage field may be left as zero or blank so that no damage roll is made. Unique to the Psionic Ability item sheet is the Psionic Points Cost (described below).
 
 # Psionic Points Cost
-Many abilities can be scaled to affect things such as range, damage, or the power of the ability.  Twodsix does not automatically calculate the number of psionic points used.  Rather, each ability has a default value (Psionic Points Cost).  The player is prompted to enter the number of points used, with the default value being preset.  So any adjustment for range or strength must be made manually.  Points are automatically deducted from the Psionic Strength characteristic.  If there are remaining points, these are added as damage.  If no points are selected, the action is stopped (i.e. no potential damage roll).
+Many abilities can be scaled to affect things such as range, damage, or the power of the ability.  Twodsix does not automatically calculate the number of psionic points used.  Rather, each ability has a default value (Psionic Points Cost).  The player is prompted to enter the number of points used, with the default value being preset in the popup window.  Thus, any adjustment for range or strength must be made manually by the person rolling.  Points are automatically deducted from the Psionic Strength characteristic.  If there are remaining points after all psionic strength is used, these additional points are added as damage.  If no points are selected, the action is stopped (i.e. no potential damage roll).
 
 <img width="217" alt="Screenshot 2024-11-01 at 10 11 29 AM" src="https://github.com/user-attachments/assets/1e4cecad-f335-4d57-857f-12776f34ed59">
 
@@ -28,5 +27,5 @@ A new section for Psionic Abilities appears on the info tab for the Traveller sh
 <img width="496" alt="Screenshot 2024-11-02 at 11 03 48 AM" src="https://github.com/user-attachments/assets/bd1886af-d180-44f9-98f9-2ec8b866edb0">
 
 
-Clicking the name of the ability sends its description to the chat.  Clicking on the 'Pts.' (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. Note that the actor must have at least one psionic point in order to make a roll.  Otherwise, the system stops the action and shows a warning.
+Clicking the name of the ability sends its description to the chat.  Clicking on the 'Pts.' (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. _Note that the actor must have at least one psionic point in order to make a roll._  Otherwise, the system stops the action and shows a warning.
 
