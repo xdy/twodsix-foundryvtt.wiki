@@ -12,7 +12,7 @@ The psionic ability sheet looks very similar to a spell or trait sheet, but depe
 
 <img width="550" alt="Screenshot 2024-11-02 at 11 00 41 AM" src="https://github.com/user-attachments/assets/73e26029-0c90-479a-8a7f-97a4b4dfd5e8">
 
-With the setting of the Assign Skill, Difficulty Modifier, and Roll/Dice Modifier fields are hidden.  _Also, it is important to note that the Roll/Dice modifier acts as a "level" for those rules that require individual levels for abilities talents._
+When the setting is false, the 'Assign Skill', 'Difficulty Modifier', and 'Roll/Dice Modifier' fields are hidden.  _Also, it is important to note that the Roll/Dice modifier acts as a "level" for those rules that require individual levels for abilities talents._
 
 All these fields are used with other sheets, such as damage (specified as a roll formula) or range (a value or band depending on the rules setting). Not all abilities cause damage - thus the damage field may be left as zero or blank so that no roll is made. Unique is the Psionic Points Cost (described below).
 
