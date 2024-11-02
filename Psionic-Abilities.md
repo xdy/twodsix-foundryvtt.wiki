@@ -25,7 +25,8 @@ Many abilities can be scaled to affect things such as range, damage, or the powe
 # Traveller Sheet
 A new section for Psionic Abilities appears on the info tab for the Traveller sheet - just below traits.
 
-<img width="517" alt="Screenshot 2024-11-01 at 10 18 01 AM" src="https://github.com/user-attachments/assets/d14e5456-2b8b-4149-b9b3-ca647e2072e9">
+<img width="496" alt="Screenshot 2024-11-02 at 11 03 48 AM" src="https://github.com/user-attachments/assets/bd1886af-d180-44f9-98f9-2ec8b866edb0">
 
-Clicking the name of the ability sends a description of it to chat.  Clicking on the PP (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. Note that the actor must have at least one psionic point in order to make a roll.  Otherwise the system stops the action and shows a warning.
+
+Clicking the name of the ability sends its description to the chat.  Clicking on the 'Pts.' (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. Note that the actor must have at least one psionic point in order to make a roll.  Otherwise, the system stops the action and shows a warning.
 
