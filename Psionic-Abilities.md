@@ -1,5 +1,5 @@
 # Introduction
-With version 5.11, basic support for psionic abilities has been added to Twodsix.  Abilities (or talents) are specific actions that a psionic actor can take - similar to spells.  Not that only basic support is provided at this time.  
+With version 5.11, basic support for psionic abilities has been added to Twodsix.  Abilities (or talents) are specific actions that a psionic actor can take - similar to spells.  Note that only basic support is provided at this time.  For example, abilities that scale with use are not supported.
 
 # Additional Rules Setting
 Some rulesets require a skill roll to successfully use the psionic ability.  Cepheus Engine is an example of a system where a skill roll is required to use Psionic Abilities.  Other rules sets, such as Cepheus Deluxe Enhanced Edition, only require the expenditure of psionic points - there is no skill roll.  To accommodate this difference, there is a new advanced rule setting (under rolls tab) to define whether or not a skill roll is needed to use a psionic ability.
