@@ -29,3 +29,5 @@ A new section for Psionic Abilities appears on the info tab for the Traveller sh
 
 Clicking the name of the ability sends its description to the chat.  Clicking on the 'Pts.' (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. _Note that the actor must have at least one psionic point in order to make a roll._  Otherwise, the system stops the action and shows a warning.
 
+# Psionic Damage
+Using a psionic ability always causes psionic damage.  Note that psionic damage _ignores_ primary armor (but not secondary) when calculating damage.
