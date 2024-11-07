@@ -24,10 +24,9 @@ Many abilities can be scaled to affect things such as range, damage, or the powe
 # Traveller Sheet
 A new section for Psionic Abilities appears on the info tab for the Traveller sheet - just below traits.
 
-<img width="496" alt="Screenshot 2024-11-02 at 11 03 48 AM" src="https://github.com/user-attachments/assets/bd1886af-d180-44f9-98f9-2ec8b866edb0">
+<img width="497" alt="Screenshot 2024-11-07 at 3 41 46 PM" src="https://github.com/user-attachments/assets/ec150100-5e06-49b5-bc1a-f07f0876b528">
 
-
-Clicking the name of the ability sends its description to the chat.  Clicking on the 'Pts.' (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. _Note that the actor must have at least one psionic point in order to make a roll._  Otherwise, the system stops the action and shows a warning.
+Clicking the name of the ability sends its description to the chat.  Clicking on the 'Pts.' (Psionic Points) activates the ability and prompts the user to roll a skill and/or specify the number of points to use. _Note that the actor must have at least one psionic strength point in order to make a roll._  Otherwise, the system stops the action and shows a warning.
 
 # Psionic Damage
 Using a psionic ability defaults to the psionic damage type (as opposed to ballistic, for example).  Note that the psionic damage type _ignores_ primary armor (but not secondary) when calculating damage. If you change the damage type on the Psionic Ability sheet from Psionic to something else, primary armor protection is applied normally. 
