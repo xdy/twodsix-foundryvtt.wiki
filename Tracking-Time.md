@@ -17,4 +17,4 @@ The in-world game time can be changed automatically based upon the results of th
 
 If the [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) module is installed, Twodsix will change the time using that modules API.  Otherwise, the general Foundry VTT game time is incremented by the results of the roll.  This makes Twodsix compatible with other time tracking modules, such as [SmallTime](https://foundryvtt.com/packages/smalltime).
 
-Please note that Foundry VTT does not have the native ability to show/display the in-game time.  You must use some type of module to interact with the game time.
+Please note that Foundry VTT does not have the native ability to show/display the in-world time.  You must use a module to interact with the game time.
