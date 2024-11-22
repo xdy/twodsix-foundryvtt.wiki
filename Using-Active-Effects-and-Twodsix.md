@@ -68,3 +68,10 @@ Then, create the effect using this simplified name as follows (be certain to inc
 On the skill list, you should now see an "adjusted" value for the skill level based on the active effect.  This is the new value for the skill using the AE.
 
 <img width="534" alt="Screenshot 2024-11-22 at 8 23 18 AM" src="https://github.com/user-attachments/assets/92895779-923d-452f-86d7-6312c7fed779">
+
+# Active Effects and Initiative Rolls
+There is no init value on the actor as it is a combatant attribute.  You can cheat by making a up a variable like "system.initiativeBonus" for the effect and add "+@initiativeBonus" to the end of the initiative formula in rules settings.
+
+![image](https://github.com/user-attachments/assets/a61fc466-2633-4e9f-9f5b-3dbc2c7c7198)
+
+![image](https://github.com/user-attachments/assets/442ae8e3-1bbc-4c55-a137-9453baf151cc)
