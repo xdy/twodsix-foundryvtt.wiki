@@ -56,3 +56,15 @@ Active on an actor:
 
 <img width="824" alt="Screenshot 2023-12-26 at 11 27 30 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/84c6b295-25c8-4e9a-8fc9-06222967a513">
 
+# Active Effects on Skills
+Skills are embedded items on the actor in Twodsix.  Thus, there isn't a direct way to change them.  However, actors have a 'getter' object for skill level under the data path `system.skills` where the keys of the object are the Simplified Skill Name for the skill and the value is the level.  To find the simplified skill name, open the skill sheet from the actor and note the simplified skill name.
+
+<img width="548" alt="Screenshot 2024-11-22 at 8 19 56 AM" src="https://github.com/user-attachments/assets/b3f0f14e-5dc0-4498-83a2-ffb035ff048a">
+
+Then, create the effect using this simplified name as follows (be certain to include the system prefix):
+
+<img width="581" alt="Screenshot 2024-11-22 at 8 21 51 AM" src="https://github.com/user-attachments/assets/93d503a7-0f28-488b-a65b-6befd93d9c12">
+
+On the skill list, you should now see an "adjusted" value for the skill level based on the active effect.  This is the new value for the skill using the AE.
+
+<img width="534" alt="Screenshot 2024-11-22 at 8 23 18 AM" src="https://github.com/user-attachments/assets/92895779-923d-452f-86d7-6312c7fed779">
