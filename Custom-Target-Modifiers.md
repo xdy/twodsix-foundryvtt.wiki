@@ -12,17 +12,18 @@ A 'None 0' modifier is automatically added to the list and is the default. The u
 Default, common settings have been added to rules sets that are allowed to have customization.
 
 # Usage
-Target modifiers can be applied to any _item_ roll. A new select field will appear on the roll dialog (listed as Target DM): 
+Target modifiers can be applied to any _item_ roll. A new multi-select field will appear on the roll dialog (listed as Target DM): 
 
-<img width="399" alt="Screenshot 2023-12-13 at 12 07 45 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/131393cb-48d3-4e82-a8eb-98b7348e3312">
+<img width="448" alt="Screenshot 2024-11-25 at 9 25 15 AM" src="https://github.com/user-attachments/assets/ba4e4c7a-f0db-466c-8834-672eb90c2668">
 
-The user may then select the appropriate Target Modifier before the roll.
+
+The user may then select the appropriate Target Modifiers before the roll.
 
 <img width="407" alt="Screenshot 2023-12-13 at 12 08 52 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/499e2916-0d95-4758-b2a2-69571809b25f">
 
 The roll modifier will appear in the roll chat message.
 
-<img width="289" alt="Screenshot 2023-12-13 at 12 10 08 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/82d924ca-4dc2-4ab8-9bc1-447ceaf3ddfe">
+<img width="289" alt="Screenshot 2024-11-25 at 9 26 17 AM" src="https://github.com/user-attachments/assets/032a37ed-a7e7-4989-a040-0f5a127928d6">
 
 Note that only one modifier may be selected. So if you have combined modifiers (e.g. prone and in cover) for your rules, you'll need to create those as separate options.
 
