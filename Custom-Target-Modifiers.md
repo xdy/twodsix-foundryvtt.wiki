@@ -16,6 +16,8 @@ Target modifiers can be applied to any _item_ roll. A new multi-select field wil
 
 <img width="407" alt="Screenshot 2023-12-13 at 12 08 52 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/499e2916-0d95-4758-b2a2-69571809b25f">
 
+<img width="402" alt="Screenshot 2024-11-25 at 9 28 41 AM" src="https://github.com/user-attachments/assets/41508eb8-c599-4351-8652-6c17e4c8660d">
+
 The roll modifier will appear in the roll chat message.
 
 <img width="289" alt="Screenshot 2024-11-25 at 9 26 17 AM" src="https://github.com/user-attachments/assets/032a37ed-a7e7-4989-a040-0f5a127928d6">
