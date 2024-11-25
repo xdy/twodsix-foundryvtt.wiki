@@ -22,8 +22,6 @@ The roll modifier will appear in the roll chat message.
 
 <img width="289" alt="Screenshot 2024-11-25 at 9 26 17 AM" src="https://github.com/user-attachments/assets/032a37ed-a7e7-4989-a040-0f5a127928d6">
 
-Note that only one modifier may be selected. So if you have combined modifiers (e.g. prone and in cover) for your rules, you'll need to create those as separate options.
-
 # Option Linking to Statuses
 With Twodsix v5.3.0, users can now link token/actor status conditions to target DM automatically.  This is done by expanding description string to the format `label1 +/-value2 | status tooltip`. For example (in English), the format for an automatic cover modifier could be `Cover (hard) -2 | In Cover,`. The status tooltip string must be an exact match to the status tooltip.  
 
