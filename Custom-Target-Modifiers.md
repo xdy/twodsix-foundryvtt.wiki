@@ -12,12 +12,7 @@ A 'None 0' modifier is automatically added to the list and is the default. The u
 Default, common settings have been added to rules sets that are allowed to have customization.
 
 # Usage
-Target modifiers can be applied to any _item_ roll. A new multi-select field will appear on the roll dialog (listed as Target DM): 
-
-<img width="448" alt="Screenshot 2024-11-25 at 9 25 15 AM" src="https://github.com/user-attachments/assets/ba4e4c7a-f0db-466c-8834-672eb90c2668">
-
-
-The user may then select the appropriate Target Modifiers before the roll.
+Target modifiers can be applied to any _item_ roll. A new multi-select field will appear on the roll dialog (listed as Target DM). The user may then select the appropriate Target Modifiers before the roll.
 
 <img width="407" alt="Screenshot 2023-12-13 at 12 08 52 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/499e2916-0d95-4758-b2a2-69571809b25f">
 
