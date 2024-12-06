@@ -41,3 +41,12 @@ There are four options to apply damage/healing:
 * Apply healing applies the value as healing (even if from a damage card).  No dialog appears as the amount is added automatically.
 
 The value used for the above actions depends on the type of chat card selected.  For a damage card, the damage/healing value used is the damage value for the card (and any chosen multiplier).  For a skill roll, the value is the effect value.  For a manual roll, the roll total is used.
+# Macros
+The actor method 'applyDamage' is open to macros where you have an actor reference, e.g. `_token.actor.damageActor({damageValue: 1, armorPiercingValue: 9999, damageType: "NONE", damageLabel: "NONE", canBeParried: false}, false)` applies one point of damage to the selected token from the console.  The fields are damage payload object and whether to show the damage dialog (boolean).  The damage payload object has the format:
+`{
+    damageValue: integer, (the value of damage apply, negative is healing)
+    armorPiercingValue: integer, (the amount of armor to bypass)
+    damageType: string, (type of damage, system dependent and affects secondary armor)
+    damageLabel: string, (freeform label describing damage)
+    canBeParried: boolean, (whether attack can be parried)
+}`
