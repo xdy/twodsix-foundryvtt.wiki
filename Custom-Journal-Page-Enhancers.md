@@ -19,3 +19,6 @@ The @SkillRoll feature creates a clickable skill roll similar to the way skill r
 If `None` is entered for the skill, the click will make a characteristic roll. The CHR string should be the abbreviation shown on the actor sheet.  So if the characteristic label has been customized, use that custom label in the formula.
 
 For difficulty values that are odd, e.g. 5+, the code chooses the next highest difficulty and adds a custom +1 DM. A player's default character is used for the skill roll actor/context data.  As a GM, the _selected_ character is used for the roll.
+
+## @ItemList
+The @ItemList feature creates a drag / droppable list of items that can be added to an actor.  This is a connivence to quickly drop a collection of items (of mixed types) - for example a character package with initial skills and items. The general format is `@ItemList itemRef1, itemRef2, ...`, where 'itemRef' can be an item name or UUID.  For example, `@ItemList Auto Pistol , Cloth, Item.8l6XwFOpHSDCO8tV,Item.pZ8gc26I9shWaAax, Compendium.twodsix.cepheus-deluxe-items.Item.bwjiHCfwS9naDUVy`.  UUID's can be easily access from an item sheet by clicking on the passport icon in the header.  Invalid UUID links will be displayed with the broken link symbol.
