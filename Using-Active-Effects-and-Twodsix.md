@@ -36,7 +36,7 @@ Another quick way to find attribute keys is to look at the Token Resources Tab, 
 Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
 
 # CUSTOM Change Mode
-The CUSTOM mode for active effects is now supported.  By default, the CUSTOM mode _adds_ a value based on a valid, deterministic (no dice terms) roll formula.  For example, `(@system.characteristics.strength.value - 8)/2` as an effect value will subtract 8 from the actor's base strength value then divide by two.  _The result of this math is subsequently added to the specified key for the ActiveEffect.  Note that it may be possible to create circular references.  Please be cautious when using this mode._
+The CUSTOM mode for active effects is now supported.  By default, the CUSTOM mode _adds_ a value based on a valid, deterministic (no dice terms) roll formula.  Also, no derived values (e.g. @system.characteristics.strength.mod) may be used in the calculations.  For example, `(@system.characteristics.strength.value - 8)/2` as an effect value will subtract 8 from the actor's base strength value then divide by two.  _The result of this math is subsequently added to the specified key for the ActiveEffect.  Note that it may be possible to create circular references.  Please be cautious when using this mode._
 
 As of version 4.24 of Twodsix, the way CUSTOM mode modifies the key value can be specified (similar to a regular active effect).  A `+` prefix to the formula (or no operator) adds the roll formula.  An `=` prefix OVERRIDES the key value with the formula.  A `*` or `/` prefix multiplies or divides respectively.
 
