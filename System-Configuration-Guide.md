@@ -119,7 +119,7 @@ Compendiums with skills, items, etc. cannot be included for licensing reasons, s
 With Twodsix v4.22 and beyond, basic support has been added for Classic Traveller (CT) as defined by _The Traveller Book_ (copy-write Far Future Enterprises-FFE). FFE, through Mongoose, have permitted Twodsix to implement rules for CT. Currently, most of the core functionality for personal combat and actor sheets have been added. The ship sheets have not been updated.  To use the default configuration, select 'Classic Traveller' from the rulesets.
 
 A few things to note:
-* CT does not use characteristic modifiers.  So those appear as zero's on the actor sheets.
+* CT does not use characteristic modifiers.  So those appear as zeroes on the actor sheets.
 * To use the DM for weapons based on characteristics of strength or dexterity ("Weapons and Equipment" table, _The Traveller Book_, pg. 44) - these features should be added to the handling modifiers for the weapon - https://github.com/xdy/twodsix-foundryvtt/wiki/Weapons-Handling-Feature
 * Armor does not reduce damage in CT.  Rather, DM are added based on the weapon used and the target's armor.  These modifiers, as defined in the _The Traveller Book_ (pg. 46) have been automated in the calculations.  However, one must specify the weapon type (range band) and armor type for the target.  As before, a target must be selected on the canvas.
 * Only Reflect armor may be layered - when layering, the system selects the lowest (best) DM of the two armors for the weapon type.
