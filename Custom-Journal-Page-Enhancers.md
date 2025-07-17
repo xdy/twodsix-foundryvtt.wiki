@@ -2,7 +2,7 @@
 Enhancers are special elements on a Journal Page that allow for interactivity.  For example, adding the text (while editing) `[[/r 2d6\]]` will create a button that makes a roll with two, six-sided dice.  Core foundry has many other enhanced features for Journal entries - such as dragging and dropping a link to other objects, actors and tables.  See this page (https://foundryvtt.com/article/journal/) under "Dynamic Document Links."
 
 # Custom Enhancers for Twodsix
-Twodsix currently has two custom enhancers that extend the core FVTT capability.  These enhancers are @DisplayTable and @SkillRoll.
+Twodsix currently has three custom enhancers that extend the core FVTT capability.  These enhancers are @DisplayTable, @SkillRoll, and @ItemList.
 ## @DisplayTable
 Normal dragging and dropping of a Roll Table onto a Journal Entry page creates a link that opens that table.  The @DisplayTable option will instead display the table in a html formatted table.  For example, displaying one of the compendium macro tables will look like this,
 
