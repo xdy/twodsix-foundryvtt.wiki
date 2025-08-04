@@ -29,4 +29,5 @@ This TWODSIX feature adds a button to the Foundry VTT Token Control menu so that
 
 <img width="304" alt="Screenshot 2023-05-05 at 10 59 06 AM" src="https://user-images.githubusercontent.com/72580196/236508291-c196db42-b7ba-4d8b-8078-b30225784d3e.png">
 
-
+# Item Rolls
+As of v6.5, roll requests can now specify an item for the roll.  The item types are restricted to weapons, equipment and tools and only _one_ token can be selected.  If more than one target token is selected, then request roll doesn't let allow an item to be selected.
