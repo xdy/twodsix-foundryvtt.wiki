@@ -30,7 +30,7 @@ This TWODSIX feature adds a button to the Foundry VTT Token Control menu so that
 <img width="304" alt="Screenshot 2023-05-05 at 10 59 06 AM" src="https://user-images.githubusercontent.com/72580196/236508291-c196db42-b7ba-4d8b-8078-b30225784d3e.png">
 
 # Item Rolls
-As of v6.5, roll requests can now specify an item for the roll.  The item types are restricted to weapons, equipment and tools and only _one_ token can be selected.  If more than one target token is selected, then request roll doesn't allow an item to be selected. Please note that changing the skill or item will change the skill's roll settings to the default for the first selected token (i.e., difficulty, type, and characteristic modifier). If a skill is also selected after selecting an item, that skill setting will _override_ the item's associated skill. With weapons, the player will still see a pop-up to roll so that target modifiers may be adjusted.
+As of v6.5, roll requests can now specify an item for the roll.  The item types are restricted to augments, computers, weapons, equipment and tools; and only _one_ token can be selected.  If more than one target token is selected, then request roll doesn't allow an item to be selected. Please note that changing the skill or item will change the skill's roll settings to the default for the first selected token (i.e., difficulty, type, and characteristic modifier). If a skill is also selected after selecting an item, that skill setting will _override_ the item's associated skill. With weapons, the player will still see a pop-up to roll so that target modifiers may be adjusted.
 
 <img width="366" height="528" alt="Screenshot 2025-08-04 at 8 15 00 AM" src="https://github.com/user-attachments/assets/7d56fc0c-4d9f-425c-a2a7-8ec17f6d2d1c" />
 
