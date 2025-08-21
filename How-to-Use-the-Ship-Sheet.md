@@ -73,7 +73,7 @@ Clicking on the spanner icon will open a new window:
 
 **Position Name:** As it says on the tin, type in chosen name for the position eg Sensor Op, Captain, etc Order: A simple numeric value to show the order of the positions shown on the ship sheet, ie. 1 will be top left , 2 will be top center, 3 top right 
 
-**Travellers:** Ignore this for now, this will populate automatically as you drag and drop the Character
+**Travellers:** This section is where crew members can be assigned. Travellers and robots are valid actor types.  If you are the GM or a player with permission to create new tokens, you can drag and drop the Character from the sidebar tab. Players without this permission may attach an actor by selecting the plus button.  A pop-up opens for the play to select _one_ of their owned actors to attach to the position.
 
 **Actions:** click on the + and it will add a new action. 
 * **Order** is a numeric value again showing position
