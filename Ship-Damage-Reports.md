@@ -41,6 +41,9 @@ There are four options for how damage is calculated to ships for this setting
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
 * Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the error type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).
 
+# The Increased Importance of the Armor Fields on the Ship Sheet
+
+
 # Limitations
 * Classic Traveller damage rules aren't yet implemented
 * There isn't yet a way to have Meson weapons bypass/reduce armor with the "Surface or Internal" damage rules.
@@ -48,3 +51,4 @@ There are four options for how damage is calculated to ships for this setting
 * Ship damage listed is not automatically applied to the ship
 * Systems might be damaged multiple times.  These aren't combined into a consolidated list to account for the cases where there may be duplicate or redundant systems and where the sequence of the damage is important.
 * Note that location rolls are not shown on the chat log, just the results.  Also the internal javascript random generator is used rather than Foundry's to speed up the code and not swamp the chat log.
+* Shields are not implemented for Surface or Internal damage rules.
