@@ -24,6 +24,7 @@ The CT (Classic Traveller) weapons options are,
 
 <img width="128" height="123" alt="Screenshot 2025-09-24 at 12 22 56 PM" src="https://github.com/user-attachments/assets/d32514bc-e3e9-4693-9d72-52aba76bf310" />
 
+### Selecting a Weapon Type on the Armament Sheet
 After making this selection, all armament ship components will now need to select an option from a new Weapon Type field on the armament sheet. For example,
 
 <img width="542" height="623" alt="Screenshot 2025-09-24 at 12 26 29 PM" src="https://github.com/user-attachments/assets/41deab62-cb21-4691-83b0-b01f44ca1148" />
