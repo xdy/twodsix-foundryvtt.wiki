@@ -35,7 +35,7 @@ There are four options for how damage is calculated to ships for this setting
 * Components damaged - this option implements rules per Cepheus Engine.  The damage roll is converted to a a number of single, double and triple hits to various ship components.  Armor reduces the damage.
 * Hull damage with critical - this setting implements damage mostly to the hull (after subtracting armor).  For critical attacks (effect >= 6), or when hull damage would cross below a major threshold (e.g. 90%, 80%, 70%...) a critical hit is generated.  Users playing MgT2e might find this setting more compatible.
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
-* Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. 
+* Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the table it must list the error type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).
 
 ## Limitations
 * Classic Traveller damage rules aren't yet implemented
