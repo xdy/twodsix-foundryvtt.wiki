@@ -31,3 +31,5 @@ _Any pre-existing armaments (either as items or on ships) will need to have this
 * Classic Traveller damage rules aren't yet implemented
 * There isn't yet a way to have Meson weapons bypass/reduce armor with the "Surface or Internal" damage rules.
 * It isn't feasible to make a migration for armament components to select weapon type.  So each existing armament will need to be adjusted by the ship owner to make this new feature work.
+* Ship damage listed is not automatically applied to the ship
+* Systems might be damaged multiple times.  These aren't combined into a consolidated list to account for the cases where there may be duplicate or redundant systems and where the sequence of the damage is important.
