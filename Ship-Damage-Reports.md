@@ -6,16 +6,20 @@ For this feature, two new settings (under Advanced Settings -> Ship) have been a
 <img width="677" height="247" alt="Screenshot 2025-09-24 at 12 04 55 PM" src="https://github.com/user-attachments/assets/f33b7677-6fb0-4ffa-bcae-4ee5dd49745b" />
 
 ## Ship Weapon Type Setting
-The first new setting defines the allowed weapon types for armaments.  The options are CE, CD, or CT.  This setting selects the valid list of weapons types that can be selected.  The CE option follows the Cepheus Engine rules.  The valid options look like 
+The first new setting defines the allowed weapon types for armaments.  The options are CE, CD, or CT.  This setting selects the valid list of weapons types that can be selected.  
+### CE (Cepheus Engine)
+The CE option follows the Cepheus Engine rules.  The valid options look like 
 
 <img width="146" height="259" alt="Screenshot 2025-09-24 at 12 15 59 PM" src="https://github.com/user-attachments/assets/50b3ed2d-424e-40ca-babd-e5ce01c9f072" />
 
+### CD (Cepheus Deluxe)
 The CD options is compatible with Cepheus Deluxe, Cepheus Deluxe Extended Edition, and Cepheus Light.  The valid options are:
  
 <img width="158" height="243" alt="Screenshot 2025-09-24 at 12 18 34 PM" src="https://github.com/user-attachments/assets/00977fa0-79ee-464e-b4ff-006d735ad24b" />
 
 Note that missiles for CD have been listed separately even though the penetration matrix does not list them separately.  The system converts them to either light or intermediate, as appropriate.  
 
+### CT (Classic Traveller)
 The CT (Classic Traveller) weapons options are,
 
 <img width="128" height="123" alt="Screenshot 2025-09-24 at 12 22 56 PM" src="https://github.com/user-attachments/assets/d32514bc-e3e9-4693-9d72-52aba76bf310" />
