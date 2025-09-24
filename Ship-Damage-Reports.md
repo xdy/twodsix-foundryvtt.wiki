@@ -1,12 +1,11 @@
-# Ship Damage Reports
-## Introduction
+# Introduction
 With the release of Twodsix v6.7, dropping damage generated from a ship weapon (an armament component) can now generate a damage report for the hull, systems and crew of the ship.  Please note that it _does not_ apply the damage to the ship but merely lists the hits to the various systems. You will have to adjust some settings and change armament information to fully use this new feature with existing ships and components.  Old damage rolls will not work, either.
 ## Ruleset Settings
 For this feature, two new settings (under Advanced Settings -> Ship) have been added so that users can customize to something compatible with their own system.
 
 <img width="677" height="247" alt="Screenshot 2025-09-24 at 12 04 55 PM" src="https://github.com/user-attachments/assets/f33b7677-6fb0-4ffa-bcae-4ee5dd49745b" />
 
-### Ship Weapon Type Setting
+## Ship Weapon Type Setting
 The first new setting defines the allowed weapon types for armaments.  The options are CE, CD, or CT.  This setting selects the valid list of weapons types that can be selected.  The CE option follows the Cepheus Engine rules.  The valid options look like 
 
 <img width="146" height="259" alt="Screenshot 2025-09-24 at 12 15 59 PM" src="https://github.com/user-attachments/assets/50b3ed2d-424e-40ca-babd-e5ce01c9f072" />
@@ -27,7 +26,7 @@ After making this selection, all armament ship components will now need to selec
 
 _Any pre-existing armaments (either as items or on ships) will need to have this field updated as there is no migration possible._
 
-### Rules for handling ship damage
+## Rules for handling ship damage
 There are four options for how damage is calculated to ships for this setting
 
 <img width="633" height="201" alt="Screenshot 2025-09-24 at 12 37 34 PM" src="https://github.com/user-attachments/assets/7422e1ff-b9d0-4107-8f88-fc9bdc3b652c" />
@@ -37,7 +36,7 @@ There are four options for how damage is calculated to ships for this setting
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
 * Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the error type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).
 
-## Limitations
+# Limitations
 * Classic Traveller damage rules aren't yet implemented
 * There isn't yet a way to have Meson weapons bypass/reduce armor with the "Surface or Internal" damage rules.
 * It isn't feasible to make a migration for armament components to select weapon type.  So each existing armament will need to be adjusted by the ship owner to make this new feature work.
