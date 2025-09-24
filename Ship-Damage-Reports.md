@@ -32,6 +32,10 @@ There are four options for how damage is calculated to ships for this setting
 
 <img width="633" height="201" alt="Screenshot 2025-09-24 at 12 37 34 PM" src="https://github.com/user-attachments/assets/7422e1ff-b9d0-4107-8f88-fc9bdc3b652c" />
 
+* Components damaged - this option implements rules per Cepheus Engine.  The damage roll is converted to a a number of single, double and triple hits to various ship components.  Armor reduces the damage.
+* Hull damage with critical - this setting implements damage mostly to the hull (after subtracting armor).  For critical attacks (effect >= 6), or when hull damage would cross below a major threshold (e.g. 90%, 80%, 70%...) a critical hit is generated.  Users playing MgT2e might find this setting more compatible.
+* Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
+* Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. 
 
 ## Limitations
 * Classic Traveller damage rules aren't yet implemented
@@ -39,3 +43,4 @@ There are four options for how damage is calculated to ships for this setting
 * It isn't feasible to make a migration for armament components to select weapon type.  So each existing armament will need to be adjusted by the ship owner to make this new feature work.
 * Ship damage listed is not automatically applied to the ship
 * Systems might be damaged multiple times.  These aren't combined into a consolidated list to account for the cases where there may be duplicate or redundant systems and where the sequence of the damage is important.
+* Note that location rolls are not shown on the chat log, just the results.  Also the internal javascript random generator is used rather than Foundry's to speed up the code and not swamp the chat log.
