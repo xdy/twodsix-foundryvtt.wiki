@@ -41,8 +41,12 @@ There are four options for how damage is calculated to ships for this setting
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
 * Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the error type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).
 
-# The Increased Importance of the Armor Fields on the Ship Sheet
+### The Increased Importance of the Armor and Hull Fields on the Ship Sheet
+For this new feature, it is important to use the armor and hull fields on the ship sheet in specific ways. 
 
+<img width="207" height="141" alt="Screenshot 2025-09-24 at 1 14 40 PM" src="https://github.com/user-attachments/assets/81c2d02f-1c36-4cb0-a0c2-b73f48c06fe5" />
+
+The hull values (current - top and, maximum - bottom) become important for using the Hull Damage with Critical as critical are added for each damage threshold (i.e. each 10%). So manually updating the current hull value is necessary between applying attacks.  Also, The armor description filed is important when using Surface or Internal ship damage rules.  The description box must contain one of the armor descriptors (either _unarmored_, _light_, _heavy_, or _massive_). Finally the armor current value will reduce incoming damage by that amount (e.g. a current hull value of 5 will reduce the incoming damage by 5 hits).  Any damage to the armor will need updated between attacks.
 
 # Limitations
 * Classic Traveller damage rules aren't yet implemented
