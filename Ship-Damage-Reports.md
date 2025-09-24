@@ -17,6 +17,15 @@ The CD options is compatible with Cepheus Deluxe, Cepheus Deluxe Extended Editio
 
 Note that missiles for CD have been listed separately even though the penetration matrix does not list them separately.  The system converts them to either light or intermediate, as appropriate.  
 
+The CT (Classic Traveller) weapons options are,
+
+<img width="128" height="123" alt="Screenshot 2025-09-24 at 12 22 56 PM" src="https://github.com/user-attachments/assets/d32514bc-e3e9-4693-9d72-52aba76bf310" />
+
+After making this selection, all armament ship components will now need to select an option from a new Weapon Type field on the armament sheet. For example,
+
+<img width="542" height="623" alt="Screenshot 2025-09-24 at 12 26 29 PM" src="https://github.com/user-attachments/assets/41deab62-cb21-4691-83b0-b01f44ca1148" />
+
+_Any pre-existing armaments (either as items or on ships) will need to have this field updated as there is no migration possible._
 
 ## Limitations
 * Classic Traveller damage rules aren't yet implemented
