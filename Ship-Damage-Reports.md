@@ -27,6 +27,12 @@ After making this selection, all armament ship components will now need to selec
 
 _Any pre-existing armaments (either as items or on ships) will need to have this field updated as there is no migration possible._
 
+### Rules for handling ship damage
+There are four options for how damage is calculated to ships for this setting
+
+<img width="633" height="201" alt="Screenshot 2025-09-24 at 12 37 34 PM" src="https://github.com/user-attachments/assets/7422e1ff-b9d0-4107-8f88-fc9bdc3b652c" />
+
+
 ## Limitations
 * Classic Traveller damage rules aren't yet implemented
 * There isn't yet a way to have Meson weapons bypass/reduce armor with the "Surface or Internal" damage rules.
