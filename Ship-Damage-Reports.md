@@ -32,6 +32,11 @@ The CT (Classic Traveller) weapons options are,
 
 <img width="128" height="123" alt="Screenshot 2025-09-24 at 12 22 56 PM" src="https://github.com/user-attachments/assets/d32514bc-e3e9-4693-9d72-52aba76bf310" />
 
+### Alpha Cephei
+The AC options are,
+
+<img width="185" height="332" alt="Screenshot 2025-09-25 at 3 12 38 PM" src="https://github.com/user-attachments/assets/9433a94a-3cae-44ec-838f-84941deb193a" />
+
 ### Selecting a Weapon Type on the Armament Sheet
 After making this selection, all armament ship components will now need to select an option from a new Weapon Type field on the armament sheet. For example,
 
