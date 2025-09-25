@@ -45,9 +45,9 @@ After making this selection, all armament ship components will now need to selec
 _Any pre-existing armaments (either as items or on ships) will need to have this field updated as there is no migration possible._
 
 ## Rules for handling ship damage
-There are five options for how damage is calculated to ships for this setting
+There are several options for how damage is calculated to ships for this setting
 
-<img width="621" height="232" alt="Screenshot 2025-09-24 at 8 33 38 PM" src="https://github.com/user-attachments/assets/0db895ed-a7e4-40f4-8205-c3cc9465112d" />
+<img width="620" height="268" alt="Screenshot 2025-09-25 at 3 13 31 PM" src="https://github.com/user-attachments/assets/779b4b36-160a-442f-8107-af91d40312aa" />
 
 * Components damaged - this option implements rules per Cepheus Engine.  The damage roll is converted to a number of single, double and triple hits to various ship components.  Armor reduces the damage.
 * Hull damage with critical - this setting implements damage mostly to the hull (after subtracting armor).  For critical attacks (effect >= 6), or when hull damage would cross below a major threshold (e.g. 90%, 80%, 70%...) a critical hit is generated.  Users playing MgT2e might find this setting more compatible.
