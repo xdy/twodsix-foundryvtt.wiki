@@ -70,4 +70,4 @@ The hull values (current - top and, maximum - bottom) become important for using
 * Ship damage listed is not automatically applied to the ship.
 * Systems might be damaged multiple times.  These aren't combined into a consolidated list to account for cases where there may be duplicate or redundant systems and/or where the sequence of the damage is important.
 * Note that location rolls are not shown on the chat log, just the results.  Also, the internal javascript random generator is used rather than Foundry's to speed up the code and not swamp the chat log.
-* Shields are not implemented for Surface or Internal damage rules.
+* Shields are not implemented for Surface or Internal damage rules or Screens for CU.
