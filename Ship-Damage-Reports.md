@@ -9,7 +9,7 @@ When dropping a damage roll card onto a ship (or its token) a damage report is s
 # Ruleset Settings
 For this feature, two new settings (under Advanced Settings -> Ship) have been added so that users can customize to something compatible with their own system.
 
-<img width="677" height="247" alt="Screenshot 2025-09-24 at 12 04 55 PM" src="https://github.com/user-attachments/assets/f33b7677-6fb0-4ffa-bcae-4ee5dd49745b" />
+<img width="641" height="237" alt="Screenshot 2025-09-24 at 8 38 12 PM" src="https://github.com/user-attachments/assets/944e69a5-0a2a-411a-a98d-f0e22775df3b" />
 
 ## Ship Weapon Type Setting
 The first new setting defines the allowed weapon types for armaments.  The options are CE, CD, or CT.  This setting selects the valid list of weapons types that can be selected.  
