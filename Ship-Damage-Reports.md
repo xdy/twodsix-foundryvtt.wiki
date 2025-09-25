@@ -56,10 +56,9 @@ For this new feature, it is important to use the armor and hull fields on the sh
 The hull values (current - top and, maximum - bottom) become important for using the Hull Damage with Critical as critical are added for each damage threshold (i.e. each 10%). So manually updating the current hull value is necessary between applying attacks.  Also, The armor description filed is important when using Surface or Internal ship damage rules.  The description box must contain one of the armor descriptors (either _unarmored_, _light_, _heavy_, or _massive_). Finally the armor current value will reduce incoming damage by that amount (e.g. a current hull value of 5 will reduce the incoming damage by 5 hits).  Any damage to the armor will need updated between attacks.
 
 # Limitations
-* Classic Traveller damage rules aren't yet implemented
 * There isn't yet a way to have Meson weapons bypass/reduce armor with the "Surface or Internal" damage rules.
-* It isn't feasible to make a migration for armament components to select weapon type.  So each existing armament will need to be adjusted by the ship owner to make this new feature work.
-* Ship damage listed is not automatically applied to the ship
-* Systems might be damaged multiple times.  These aren't combined into a consolidated list to account for the cases where there may be duplicate or redundant systems and where the sequence of the damage is important.
-* Note that location rolls are not shown on the chat log, just the results.  Also the internal javascript random generator is used rather than Foundry's to speed up the code and not swamp the chat log.
+* It isn't feasible to make a migration for existing armament components so that weapon type is correct.  So, each existing armament will need to be adjusted by the ship owner/GM to make this new feature work.
+* Ship damage listed is not automatically applied to the ship.
+* Systems might be damaged multiple times.  These aren't combined into a consolidated list to account for cases where there may be duplicate or redundant systems and/or where the sequence of the damage is important.
+* Note that location rolls are not shown on the chat log, just the results.  Also, the internal javascript random generator is used rather than Foundry's to speed up the code and not swamp the chat log.
 * Shields are not implemented for Surface or Internal damage rules.
