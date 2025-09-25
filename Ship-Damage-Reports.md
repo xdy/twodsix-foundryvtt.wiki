@@ -38,14 +38,15 @@ After making this selection, all armament ship components will now need to selec
 _Any pre-existing armaments (either as items or on ships) will need to have this field updated as there is no migration possible._
 
 ## Rules for handling ship damage
-There are four options for how damage is calculated to ships for this setting
+There are five options for how damage is calculated to ships for this setting
 
-<img width="633" height="201" alt="Screenshot 2025-09-24 at 12 37 34 PM" src="https://github.com/user-attachments/assets/7422e1ff-b9d0-4107-8f88-fc9bdc3b652c" />
+<img width="621" height="232" alt="Screenshot 2025-09-24 at 8 33 38 PM" src="https://github.com/user-attachments/assets/0db895ed-a7e4-40f4-8205-c3cc9465112d" />
 
 * Components damaged - this option implements rules per Cepheus Engine.  The damage roll is converted to a a number of single, double and triple hits to various ship components.  Armor reduces the damage.
 * Hull damage with critical - this setting implements damage mostly to the hull (after subtracting armor).  For critical attacks (effect >= 6), or when hull damage would cross below a major threshold (e.g. 90%, 80%, 70%...) a critical hit is generated.  Users playing MgT2e might find this setting more compatible.
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
 * Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the error type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).
+* Classic Traveller - hits are processed through single lookup table (Hit Locations).  No rules for radiation damage.
 
 ### The Increased Importance of the Armor and Hull Fields on the Ship Sheet
 For this new feature, it is important to use the armor and hull fields on the ship sheet in specific ways. 
