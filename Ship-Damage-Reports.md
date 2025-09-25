@@ -1,7 +1,7 @@
 # Introduction
 With the release of Twodsix v6.7, dropping damage generated from a ship weapon (an armament component) can now generate a damage report for the hull, systems and crew of the ship.  Please note that it _does not_ apply the damage to the ship but merely lists the hits to the various systems. You will have to adjust some settings and change armament information to fully use this new feature with existing ships and components.  Old damage rolls will not work, either.
 
-#Example Damage Report
+# Example Damage Report
 When dropping a damage roll card onto a ship (or its token) a damage report is set to chat listing the hits to each ship component and the crew.  An example report looks like,
 
 <img width="296" height="270" alt="Screenshot 2025-09-24 at 1 24 41 PM" src="https://github.com/user-attachments/assets/1dedbea4-ba4e-4042-9229-3e6a1b1beea4" />
@@ -42,10 +42,10 @@ There are five options for how damage is calculated to ships for this setting
 
 <img width="621" height="232" alt="Screenshot 2025-09-24 at 8 33 38 PM" src="https://github.com/user-attachments/assets/0db895ed-a7e4-40f4-8205-c3cc9465112d" />
 
-* Components damaged - this option implements rules per Cepheus Engine.  The damage roll is converted to a a number of single, double and triple hits to various ship components.  Armor reduces the damage.
+* Components damaged - this option implements rules per Cepheus Engine.  The damage roll is converted to a number of single, double and triple hits to various ship components.  Armor reduces the damage.
 * Hull damage with critical - this setting implements damage mostly to the hull (after subtracting armor).  For critical attacks (effect >= 6), or when hull damage would cross below a major threshold (e.g. 90%, 80%, 70%...) a critical hit is generated.  Users playing MgT2e might find this setting more compatible.
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
-* Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the error type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).
+* Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the armor type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).  The system does not adjust armor type based on ship size (displacement) so the value used should be the effective one.
 * Classic Traveller - hits are processed through single lookup table (Hit Locations).  No rules for radiation damage.
 
 ### The Increased Importance of the Armor and Hull Fields on the Ship Sheet
