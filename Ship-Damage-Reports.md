@@ -1,5 +1,7 @@
 # Introduction
-With the release of Twodsix v6.7, dropping damage generated from a ship weapon (an armament component) can now generate a damage report for the hull, systems and crew of the ship.  Please note that it _does not_ apply the damage to the ship but merely lists the hits to the various systems. You will have to adjust some settings and change armament information to fully use this new feature with existing ships and components.  Old damage rolls will not work, either.
+With the release of Twodsix v6.7, dropping damage generated from a ship weapon (an armament component) can now generate a damage report for the hull, systems and crew of the ship.  Please note that it _does not_ apply the damage to the ship but merely lists the hits to the various systems. The damage rules implementation are for ships and not vessels.  
+
+Legacy ships and components will not work right away without some changes/edits.  You will have to adjust some rules settings, change armament information, and possibly change armor information to fully use this new feature with existing ships and components.  Also, damage rolls made prior to this version will not work as they don't contain all the extra data needed.  
 
 # Example Damage Report
 When dropping a damage roll card onto a ship (or its token) a damage report is set to chat listing the hits to each ship component and the crew.  An example report looks like,
