@@ -54,7 +54,7 @@ There are several options for how damage is calculated to ships for this setting
 * Hull only - only the hull of the ship is damaged (subtracting the current armor value first)
 * Surface or Internal - This method implements the method used by several Stellagama Publishing products (e.g. Cepheus Deluxe, Cepheus Light, etc.).  A successful attack is referenced to a penetration matrix and the type of hit is selected (i.e. surface, internal, critical, destroyed).  After the hit type is selected, the location randomly selected. For this option, the armor label used for the ship becomes very important.  Somewhere in the armor label, you must list the armor type, either _unarmored_, _light_, _heavy_, or _massive_ (if Twodsix has localized terms for these armor types, use those instead).  The system does not adjust armor type based on ship size (displacement) so the value used should be the effective one.
 * Classic Traveller - hits are processed through single lookup table (Hit Locations).  No rules for radiation damage.
-* Alpha Cephei - This option implements the AC rules for ship damage by looking up individual hits on a location table.  Armor gates damage rather than reducing it.
+* Alpha Cephei - This option implements the AC rules for ship damage by looking up individual hits on a location table.  Armor gates damage rather than reducing it. Note that Crew critical hits are displayed as having the maximum number of hits for a component.
 * Cepheus Universal - This damage mechanism translates damage to a number of hull and component hits.  There are no defined rules for radiation hits.  Screen mechanics haven't been implemented.
 
 ### The Increased Importance of the Armor and Hull Fields on the Ship Sheet
