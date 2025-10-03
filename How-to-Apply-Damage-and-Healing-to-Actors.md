@@ -38,7 +38,7 @@ There are four options to apply damage/healing:
 * Apply damage applies the damage value to the actor and open the damage dialog (for all selected tokens)
 * Apply destructive damage is similar to above but multiplies the damage by 10.
 * Apply scale reduced damage divides the damage value by 10
-* Apply healing applies the value as healing (even if from a damage card).  No dialog appears as the amount is added automatically.
+* Apply healing applies the value as healing (even if from a damage card).  A dialog appears if auto damage/heal setting is not enabled.
 
 The value used for the above actions depends on the type of chat card selected.  For a damage card, the damage/healing value used is the damage value for the card (and any chosen multiplier).  For a skill roll, the value is the effect value.  For a manual roll, the roll total is used.
 # Macros
