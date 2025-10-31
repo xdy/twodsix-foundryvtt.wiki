@@ -66,11 +66,5 @@ Displays combined armor value on character sheet (disabled automatically for per
 ## Armor Damage Formula
 Determines how armor reduces damage in Cepheus Engine/Classic Traveller (affects calculation order).
 
-# Armor Display
-
-The character sheet shows:
-- **Primary Armor:** Main damage reduction value
-- **Secondary Armor:** Additional protection types and values
-- **Total Armor:** Sum of all armor (if enabled and not using percentage)
-- **Armor Type:** Label for Classic Traveller armor classification
-- **Protection Types:** List of damage types with secondary protection
+## Ruleset
+Cepheus Universal and Classic Traveller use different armor mechanisms.  For example with CU, primary armor doesn't apply as all armor has specific protections.  Thus, fractional protection doesn't apply.  For Classic Traveller, armor increases the difficulty of hitting a target and doesn't reduce damage.
