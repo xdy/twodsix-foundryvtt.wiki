@@ -50,6 +50,8 @@ Secondary armor provides protection against **specific damage types only**:
 - Against kinetic damage: 5 armor only
 - Against energy damage: 5 primary + 3 secondary = 8 total armor
 
+See this page [Secondary Armor](https://github.com/xdy/twodsix-foundryvtt/wiki/Secondary-Armor-and-Damage-Types) for more information.
+
 # Settings That Affect Armor
 
 ## Use Maximum Armor Value
