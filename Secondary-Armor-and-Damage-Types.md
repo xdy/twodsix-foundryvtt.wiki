@@ -44,7 +44,7 @@ where the primary armor value is "6" (all damage is reduced by six) and the seco
 
 <img width="655" alt="Screenshot 2024-03-11 at 11 59 27 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/a97f6d11-ef00-4183-888d-e700815d07f8">
 
-It results in the following display for the same actor as previously, but note that the second number followed by the '/' is the potential total value and not the incremental value for secondary armor.
+It results in the following display for the same actor as previously, but note that the second number followed by the '/' is the potential total value and not the incremental value for secondary armor. Also, this display mode is disabled when using armor that protects a fraction of the damage (armor values less than one).
 
 <img width="173" alt="Screenshot 2024-03-11 at 12 00 49 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/3bd0d0ab-f980-419a-88fc-31dd4d90afbb">
 
