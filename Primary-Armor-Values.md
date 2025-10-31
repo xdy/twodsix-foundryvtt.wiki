@@ -21,7 +21,7 @@ When armor has a value of **1 or greater**, it represents traditional armor poin
 
 ## Percentage Armor (Fractional Values)
 
-When armor has a value **between 0 and 1**, it represents a percentage of damage blocked:
+As of Twodsix version 6.9, you can now specify armor that blocks a percentage of the damage. When armor has a value **between 0 and 1**, it represents a percentage of damage blocked:
 
 - **Armor 0.5** = blocks 50% of incoming damage
 - **Armor 0.25** = blocks 25% of incoming damage
