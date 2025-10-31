@@ -37,7 +37,7 @@ As of Twodsix version 6.9, you can now specify armor that blocks a percentage of
 ## Mixed Armor Types
 
 You **cannot mix** flat and percentage armor on the same character:
-- If any equipped armor has a fractional value (0 < armor < 1), all armor is treated as percentage-based
+- If all equipped armor has a fractional value (0 < armor < 1), all armor is treated as percentage-based and the protection is compounded. If any equipped armor has a value >=1, then the calculation uses the flat approach.
 - The system automatically handles this distinction based on the armor values equipped
 
 # Secondary Armor
