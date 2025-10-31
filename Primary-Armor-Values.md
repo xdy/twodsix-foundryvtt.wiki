@@ -68,3 +68,6 @@ Determines how armor reduces damage in Cepheus Engine/Classic Traveller (affects
 
 ## Ruleset
 Cepheus Universal and Classic Traveller use different armor mechanisms.  For example with CU, primary armor doesn't apply as all armor has specific protections.  Thus, fractional protection doesn't apply.  For Classic Traveller, armor increases the difficulty of hitting a target and doesn't reduce damage.
+
+## Damage Type
+Any damage raged as psionic damage bypass primary armor.
