@@ -3,6 +3,9 @@
 The Twodsix system supports flexible armor mechanics that work with both traditional flat armor values and percentage-based damage reduction.
 
 # How Primary Armor Works
+The primary armor value is the `Armor` field on the armor sheet.
+
+<img width="591" height="695" alt="Screenshot 2025-10-31 at 9 07 24 AM" src="https://github.com/user-attachments/assets/454f182c-1f85-4b05-a409-d20fb05ea87d" />
 
 ## Flat Armor (Standard)
 
