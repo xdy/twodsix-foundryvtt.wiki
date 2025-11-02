@@ -1,5 +1,5 @@
 # Overview
-Ship armaments (subtype: armament) can fire using a linked ammo item this is stored in cargo. When an armament has a valid ammo link, damage rolls use the linked ammo’s stats instead of the armament’s own damage information. This supports ammo types (missiles, torpedoes, specialized rounds) that change damage per shot.
+Ship armaments (subtype: armament) can fire using a linked ammo item stored on the same actor (in the ship’s cargo). When an armament has a valid ammo link, damage rolls use the linked ammo’s stats instead of the armament’s own damage information. This supports ammo types (missiles, torpedoes, specialized rounds) that change damage per shot.
 
 # Setup
 1. Create or import an Ammo item suitable for ships (e.g., Missile, Torpedo, Nuclear Missile).
