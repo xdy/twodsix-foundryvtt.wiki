@@ -14,7 +14,7 @@ On a successful hit or rolling damage directly, if there is a valid ammo link, t
 If you track ammo on the ship sheet, you need to decrease the loaded quantity (that ammo already in the weapon) manually using the +/- buttons.  These quantities are also shown on the armament's sheet under the attack tab (Ammunitions fields). The armament can be reloaded from the cargo ammo by clicking on the circular arrow.
 
 # Best Practices
-- Keep ammo items scoped to the same ship actor to avoid broken links.
+- Keep ammo items scoped to the same ship actor to avoid broken links. Don't link from compendiums.
 - Use distinct ammo items for different payloads (HE, Nuclear, etc.) to make swaps explicit.
 - Name ammo items clearly so GMs can see which payload is active in logs.
 
