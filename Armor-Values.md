@@ -2,8 +2,8 @@
 
 The Twodsix system supports flexible armor mechanics that work with both traditional flat armor values and percentage-based damage reduction.
 
-# How Primary Armor Works
-The primary armor value is the `Armor` field on the armor sheet.
+# How Armor Works
+The armor values are either the `Armor` or the `SecondaryArmor` field on the armor sheet.
 
 <img width="591" height="695" alt="Screenshot 2025-10-31 at 9 07 24 AM" src="https://github.com/user-attachments/assets/454f182c-1f85-4b05-a409-d20fb05ea87d" />
 
@@ -33,6 +33,8 @@ As of Twodsix version 6.9, you can now specify armor that blocks a percentage of
 **Example with multiple percentage armors:** You wear two items with 0.3 (30%) and 0.4 (40%) armor:
 - Combined armor = 1 - ((1 - 0.3) × (1 - 0.4)) = 1 - (0.7 × 0.6) = 1 - 0.42 = **0.58** (58% blocked)
 - Taking 10 damage results in: 10 × (1 - 0.58) = 4.2 points (rounded)
+
+_Please note that if you also want to use active effects that change fractional armor value, you **must** use the `CUSTOM` calculation mode._
 
 ## Mixed Armor Types
 
@@ -67,7 +69,7 @@ Displays combined armor value on character sheet (disabled automatically for per
 Determines how armor reduces damage in Cepheus Engine/Classic Traveller (affects calculation order).
 
 ## Ruleset
-Cepheus Universal and Classic Traveller use different armor mechanisms.  For example with CU, primary armor doesn't apply as all armor has specific protections.  Thus, fractional protection doesn't apply.  For Classic Traveller, armor increases the difficulty of hitting a target and doesn't reduce damage.
+Cepheus Universal and Classic Traveller use different armor mechanisms.  For example with CU, primary armor doesn't apply as all armor has specific protections.  For Classic Traveller, armor increases the difficulty of hitting a target and doesn't reduce damage.
 
 ## Damage Type
-Any damage raged as psionic damage bypass primary armor.
+Any damage raged as psionic damage bypass armor.
