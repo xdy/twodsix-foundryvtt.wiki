@@ -32,7 +32,7 @@ As of Twodsix version 6.9, you can now specify armor that blocks a percentage of
 
 **Example with multiple percentage armors:** You wear two items with 0.3 (30%) and 0.4 (40%) armor:
 - Combined armor = 1 - ((1 - 0.3) × (1 - 0.4)) = 1 - (0.7 × 0.6) = 1 - 0.42 = **0.58** (58% blocked)
-- Taking 10 damage results in: 10 × (1 - 0.58) = 4.2 points (rounded)
+- Taking 10 damage results in: 10 × (1 - 0.58) = 4 points (rounded down)
 
 _Please note that if you also want to use active effects that change fractional armor value, you **must** use the `CUSTOM` calculation mode._
 
