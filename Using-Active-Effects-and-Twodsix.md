@@ -77,3 +77,6 @@ There is no init value on the actor as it is a combatant attribute.  You can che
 ![image](https://github.com/user-attachments/assets/a61fc466-2633-4e9f-9f5b-3dbc2c7c7198)
 
 ![image](https://github.com/user-attachments/assets/442ae8e3-1bbc-4c55-a137-9453baf151cc)
+
+# Active Effects on encumbrance.max
+Because the maximum encumbrance calculation is based on a formula in settings, calculations of the value for `system.encumbrance.max` can be complex as it is both a derived attribute and it can depend on a derived attribute.  This can lead to some odd results in calculating the final value if multiple AE's affect encumbrance.max.  To avoid such issues, version 6.9+ now includes and `system.encumbrance.offset` value which is directly added to the encumbrance.max calculation.  This attribute is only accessible through active effects or macros.
