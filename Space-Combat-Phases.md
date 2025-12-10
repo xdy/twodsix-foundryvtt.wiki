@@ -1,10 +1,12 @@
 # Introduction
-Phases appear automatically when **all combatants are ships or space-objects**. If any traveller/animal/robot is in the fight, phases hide and combat runs with normal initiative.
+As of version Twodsix v7 (using core FVTT v14+), combat phases appear automatically when **all combatants are ships or space-objects**. If any traveller/animal/robot is in the fight, phases hide and combat runs with normal initiative.
 
 What you get:
 - Phase banner in the combat tracker (shows current phase and 1/N indicator).
 - GM buttons to move Previous / Next.
 - Per-ship action/thrust counters under each combatant row.
+
+<img width="301" height="369" alt="Screenshot 2025-12-10 at 12 25 48 PM" src="https://github.com/user-attachments/assets/3454f39b-745c-4c4c-b81b-4dd662e0702b" />
 
 # Quick Start
 1) Start a combat with only ships/space-objects.
