@@ -52,7 +52,9 @@ Below these you will find a tab bar showing:
 
 **Crew:** Shows the crew roster
 
-**Components:** The different component parts of the ship as described in the build process
+**Components:** The different component parts of the ship as described in the build process. Each component displays its name, tech level, weight, power usage, quantity, damage, hardness, and hits. But the values displayed depend on whether using the single-line display option for ships.
+
+Note on Cost Display: When auto-calculation is enabled, an "Installed Cost" column displays the calculated cost for each component. When auto-calculation is disabled (manual mode), this column is hidden to prevent confusion from displaying stale values. In manual mode, ship builders can focus on manually entering the values they need.
 
 **Locker:** The ship locker and allow the cataloging of equipment stored in the Ship’s Locker 
 
