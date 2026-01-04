@@ -58,7 +58,7 @@ Below these you will find a tab bar showing:
 
 **Cargo** The manifest of cargo components and notes for tracking cargo
 
-**Finance:** A basic text field to allow the tracking of funds.  At the top are the ship hull's basic costs: purchase value, 40-year mortgage value, and monthly maintenance costs.  If auto calc is enabled, these values are calculated based on the component data.  Otherwise the fields are manual entry.
+**Finance:** Basic fields to allow the tracking of funds. At the top-left is a freeform text entry area to keep notes.  On the top-right are the ship hull's basic costs: whether the ship is mass-produced, the mass production discount, purchase value, 40-year mortgage term, estimated monthly mortgage payment, and monthly maintenance costs. If auto calc is enabled, these values are calculated based on the component data and component costs are displayed in the Components tab. Otherwise the fields are manual entry and the component cost column is hidden in the Components tab.
 
 **Notes:** This is a simple text box to allow the GM or player to add reference notes about the given ship
 
