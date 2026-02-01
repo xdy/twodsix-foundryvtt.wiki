@@ -27,7 +27,7 @@ You have to enable the feature to use item effects (that are transferred to an a
 **_Note that if you turn off this setting, any effects on actors due to items will be deleted.  This deletion cannot be reversed by re-enabling the option._**
 
 # Data Paths
-Most data (the "Attribute Key") that you will want to change begin with "system." The Foundry link above has good instruction on how to find data paths - so start there.  Here is a recent capture of the Traveller data object.  It does not include the "system." prefix, which is required.
+Most data keys you will change no longer require a leading system. prefix. Use the attribute path starting at the root of the actor data model (for example `characteristics.strength.value` instead of `system.characteristics.strength.value`). Similarly, skill keys use the simplified skill name under skills (for example `skills.GunCombat` rather than `system.skills.GunCombat`). If you find older examples in this page that include system. you can drop that prefix.
 
 <img width="773" alt="Screenshot 2023-01-24 at 12 18 18 PM" src="https://user-images.githubusercontent.com/72580196/214375524-f888ba67-2d04-4b23-9e40-cb908cb8d7bd.png">
 
@@ -38,11 +38,9 @@ Another quick way to find attribute keys is to look at the Token Resources Tab, 
 Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
 
 # CUSTOM Change Mode
-The CUSTOM mode for active effects is now supported.  By default, the CUSTOM mode _adds_ a value based on a valid, deterministic (no dice terms) roll formula.  ~Also, no derived values (e.g. @system.characteristics.strength.mod) may be used in the calculations.~  For example, `(@system.characteristics.strength.value - 8)/2` as an effect value will subtract 8 from the actor's base strength value then divide by two.  _The result of this math is subsequently added to the specified key for the ActiveEffect.  Note that it may be possible to create circular references.  Please be cautious when using this mode._
+You do not need to select a special "CUSTOM" active-effect change mode just to use formulas. Foundry now accepts deterministic roll/formula expressions directly in AE value fields without an extra custom-mode step. Also, formulas no longer need the system. prefix — reference attributes by their data-path without system. (for example `characteristics.strength.value`).
 
-As of version 4.24 of Twodsix, the way CUSTOM mode modifies the key value can be specified (similar to a regular active effect).  A `+` prefix to the formula (or no operator) adds the roll formula.  An `=` prefix OVERRIDES the key value with the formula.  A `*` or `/` prefix multiplies or divides respectively.
-
-As of version 6.0.10 of Twodsix, CUSTOM mode may now include derived data in the formula.  However, this means all CUSTOM calculations occur _after_ any other AE calculations.  So CUSTOM calculations will always have a higher priority in calculations.  If you use multiple AE's for the same attribute and priority of the calculations matter, use CUSTOM mode for all the calculations for that attribute.
+Derived data may still be used in formulas, but be mindful of calculation order and possible circular references. When using derived values, test effect ordering and priorities: mixing override/add/multiply modes across multiple AEs can produce unexpected results if priority matters, so keep related calculations consistent.
 
 As an example of how this might be useful -
 Supposed you have powered armor that adds +4 to strength and dexterity values but only for the purposes of rolls and encumbrance (not hit points).  You can modify the effects for the powered armor by changing the mod values for strength and dexterity and adding to the max encumbrance.  For the example, encumbrance formula is `3 * (7 + @characteristics.strength.mod)` It will look like:
@@ -52,9 +50,9 @@ Supposed you have powered armor that adds +4 to strength and dexterity values bu
 
 The formulas are:
 
-* `system.characteristics.strength.mod` : `=floor((@system.characteristics.strength.value + 4 - 6)/3)`
-* `system.characteristics.dexterity.mod` : `=floor((@system.characteristics.dexterity.value + 4 - 6)/3)`
-* `system.encumbrance.max`: `=(floor((@system.characteristics.strength.value + 4 - 6)/3) + 7)*3`
+* `system.characteristics.strength.mod` : `=floor((@characteristics.strength.value + 4 - 6)/3)`
+* `system.characteristics.dexterity.mod` : `=floor((@characteristics.dexterity.value + 4 - 6)/3)`
+* `system.encumbrance.max`: `=(floor((@characteristics.strength.value + 4 - 6)/3) + 7)*3`
 
 Active on an actor:
 
