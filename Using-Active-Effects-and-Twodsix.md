@@ -1,5 +1,5 @@
 # Overview
-Twodsix now includes the ability to add active effects either directly to Travellers or attached to items/traits (that transfer to an actor when the item is attached).  Such active effect convey bonuses and penalties to an actors attributes.  Most of the attributes can be changed with an active effect - including skills.  For more on how active effects work in Foundry, see this page https://foundryvtt.com/article/active-effects/.  
+Twodsix includes the ability to add active effects either directly to Travellers or attached to items/traits (that transfer to an actor when the item is attached).  Such active effect convey bonuses and penalties to an actors attributes.  Most of the attributes can be changed with an active effect - including skills.  For more on how active effects work in Foundry, see this page https://foundryvtt.com/article/active-effects/.  
 
 There is a new tab on the actor's sheet that shows which effects (both active and inactive) are attached to an actor.  Also, at the bottom of most items there are buttons to create, edit and/or delete active effects on items. Note that if you edit an active effect on an item already attached to an actor, it will also modify the effect on the actor, too. Note that for items that can be equipped/carried/stored, the effect is _only_ active when the item is equipped.
 
@@ -17,8 +17,10 @@ A helpful option is to display condition icons on the actor image.  This setting
 
 <img width="645" alt="Screenshot 2023-01-24 at 9 21 59 AM" src="https://user-images.githubusercontent.com/72580196/214334707-7bba728a-0659-4734-a7b8-089d02685e65.png">
 
+_NOTE: As of Foundry v14, Active effects have changed significantly.  Core active effect change values now natively support roll formula values, i.e. values that depend on actor data - such as_ '@characteristics.strength.value'. _So CUSTOM type Active Effects are no longer needed.  The first compatible v14 release of Twodsix will include a one-time migration to core Foundry AE types. Custom will still be supported for a while, but note that the formulas are no longer prefixed with_ `@system.`.  _The migration should correct these formulas too._
+
 # Using Item active effects
-You have to enable in debug settings.  
+You have to enable the feature to use item effects (that are transferred to an actor) in debug settings.  
 
 <img width="646" alt="Screenshot 2023-01-24 at 9 05 47 AM" src="https://user-images.githubusercontent.com/72580196/214330304-8447d099-4f29-4d65-b55a-e7adfb6f35b3.png">
 
