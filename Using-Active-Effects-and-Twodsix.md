@@ -17,6 +17,8 @@ A helpful option is to display condition icons on the actor image.  This setting
 
 <img width="645" alt="Screenshot 2023-01-24 at 9 21 59 AM" src="https://user-images.githubusercontent.com/72580196/214334707-7bba728a-0659-4734-a7b8-089d02685e65.png">
 
+
+# Important Changes for Foundry v14+
 _NOTE: As of Foundry v14, Active effects have changed significantly.  Core active effect change values now natively support roll formula values, i.e. values that depend on actor data - such as_ '@characteristics.strength.value'. _So CUSTOM type Active Effects are no longer needed.  The first compatible v14 release of Twodsix will include a one-time migration to core Foundry AE types. Custom will still be supported for a while, but note that the formulas are no longer prefixed with_ `@system.`.  _The migration should correct these formulas too. Importantly (and somewhat confusing) the Attribute Key for the AE change STILL needs the `system.` prefix._
 
 # Using Item active effects
