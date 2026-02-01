@@ -45,14 +45,14 @@ Derived data may still be used in formulas, but be mindful of calculation order 
 As an example of how this might be useful -
 Supposed you have powered armor that adds +4 to strength and dexterity values but only for the purposes of rolls and encumbrance (not hit points).  You can modify the effects for the powered armor by changing the mod values for strength and dexterity and adding to the max encumbrance.  For the example, encumbrance formula is `3 * (7 + @characteristics.strength.mod)` It will look like:
  
-<img width="698" alt="Screenshot 2024-04-09 at 2 36 14 PM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/a28ec854-4c4e-4039-9254-4e9e155793c7">
+<img width="565" height="347" alt="Screenshot 2026-02-01 at 2 11 26 PM" src="https://github.com/user-attachments/assets/cbe69b05-4e73-45ba-8aa2-9f7a0e54c8a7" />
 
 
 The formulas are:
 
-* `system.characteristics.strength.mod` : `=floor((@characteristics.strength.value + 4 - 6)/3)`
-* `system.characteristics.dexterity.mod` : `=floor((@characteristics.dexterity.value + 4 - 6)/3)`
-* `system.encumbrance.max`: `=(floor((@characteristics.strength.value + 4 - 6)/3) + 7)*3`
+* `system.characteristics.strength.mod` : `floor((@characteristics.strength.value + 4 - 6)/3)`
+* `system.characteristics.dexterity.mod` : `floor((@characteristics.dexterity.value + 4 - 6)/3)`
+* `system.encumbrance.max`: `(floor((@characteristics.strength.value + 4 - 6)/3) + 7)*3`
 
 Active on an actor:
 
