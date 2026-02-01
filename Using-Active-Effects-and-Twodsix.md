@@ -17,7 +17,7 @@ A helpful option is to display condition icons on the actor image.  This setting
 
 <img width="645" alt="Screenshot 2023-01-24 at 9 21 59 AM" src="https://user-images.githubusercontent.com/72580196/214334707-7bba728a-0659-4734-a7b8-089d02685e65.png">
 
-_NOTE: As of Foundry v14, Active effects have changed significantly.  Core active effect change values now natively support roll formula values, i.e. values that depend on actor data - such as_ '@characteristics.strength.value'. _So CUSTOM type Active Effects are no longer needed.  The first compatible v14 release of Twodsix will include a one-time migration to core Foundry AE types. Custom will still be supported for a while, but note that the formulas are no longer prefixed with_ `@system.`.  _The migration should correct these formulas too._
+_NOTE: As of Foundry v14, Active effects have changed significantly.  Core active effect change values now natively support roll formula values, i.e. values that depend on actor data - such as_ '@characteristics.strength.value'. _So CUSTOM type Active Effects are no longer needed.  The first compatible v14 release of Twodsix will include a one-time migration to core Foundry AE types. Custom will still be supported for a while, but note that the formulas are no longer prefixed with_ `@system.`.  _The migration should correct these formulas too. Importantly (and somewhat confusing) the Attribute Key for the AE change STILL needs the `system.` prefix._
 
 # Using Item active effects
 You have to enable the feature to use item effects (that are transferred to an actor) in debug settings.  
@@ -38,7 +38,7 @@ Another quick way to find attribute keys is to look at the Token Resources Tab, 
 Note that you can stack multiple effects on an actor and attribute.  However as the order of calculation is set by FVTT, you may get unexpected results if you mix override and add effects.
 
 # CUSTOM Change Mode
-You do not need to select a special "CUSTOM" active-effect change mode just to use formulas. Foundry now accepts deterministic roll/formula expressions directly in AE value fields without an extra custom-mode step. Also, formulas no longer need the system. prefix — reference attributes by their data-path without system. (for example `characteristics.strength.value`).
+You do not need to select a special "CUSTOM" active-effect change mode just to use formulas. Foundry now accepts deterministic roll/formula expressions directly in AE change value fields without an extra custom-mode step. Also, formulas in the change value no longer use the system. prefix — reference attributes by their data-path without @system. prefix (for example `@characteristics.strength.value`).
 
 Derived data may still be used in formulas, but be mindful of calculation order and possible circular references. When using derived values, test effect ordering and priorities: mixing override/add/multiply modes across multiple AEs can produce unexpected results if priority matters, so keep related calculations consistent.
 
