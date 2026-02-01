@@ -27,7 +27,7 @@ You have to enable the feature to use item effects (that are transferred to an a
 **_Note that if you turn off this setting, any effects on actors due to items will be deleted.  This deletion cannot be reversed by re-enabling the option._**
 
 # Data Paths
-Most data keys you will change no longer require a leading system. prefix. Use the attribute path starting at the root of the actor data model (for example `characteristics.strength.value` instead of `system.characteristics.strength.value`). Similarly, skill keys use the simplified skill name under skills (for example `skills.GunCombat` rather than `system.skills.GunCombat`). If you find older examples in this page that include system. you can drop that prefix.
+AE attribute _keys_ require a leading `system.` prefix. Use the attribute path starting at the root of the actor model (for example `system.characteristics.strength.value`). Similarly, skill keys use the simplified skill name under skills (for example `system.skills.GunCombat`).
 
 <img width="773" alt="Screenshot 2023-01-24 at 12 18 18 PM" src="https://user-images.githubusercontent.com/72580196/214375524-f888ba67-2d04-4b23-9e40-cb908cb8d7bd.png">
 
