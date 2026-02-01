@@ -56,7 +56,7 @@ The formulas are:
 
 Active on an actor:
 
-<img width="824" alt="Screenshot 2023-12-26 at 11 27 30 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/84c6b295-25c8-4e9a-8fc9-06222967a513">
+<img width="913" height="716" alt="Screenshot 2026-02-01 at 2 13 02 PM" src="https://github.com/user-attachments/assets/6885b650-5d41-41e0-9bf5-6009135e6992" />
 
 # Active Effects on Skills
 Skills are embedded items on the actor in Twodsix.  Thus, there isn't a direct way to change them.  However, actors have a 'getter' object for skill level under the data path `system.skills` where the keys of the object are the Simplified Skill Name for the skill and the value is the level.  To find the simplified skill name, open the skill sheet from the actor and note the simplified skill name.
