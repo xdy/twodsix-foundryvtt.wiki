@@ -47,7 +47,7 @@ Derived data may still be used in formulas, but be mindful of calculation order 
 As an example of how this might be useful -
 Supposed you have powered armor that adds +4 to strength and dexterity values but only for the purposes of rolls and encumbrance (not hit points).  You can modify the effects for the powered armor by changing the mod values for strength and dexterity and adding to the max encumbrance.  For the example, encumbrance formula is `3 * (7 + @characteristics.strength.mod)` It will look like:
  
-<img width="565" height="347" alt="Screenshot 2026-02-01 at 2 11 26 PM" src="https://github.com/user-attachments/assets/cbe69b05-4e73-45ba-8aa2-9f7a0e54c8a7" />
+<img width="862" height="484" alt="Screenshot 2026-02-02 at 7 35 46 AM" src="https://github.com/user-attachments/assets/fa5b2a75-349b-4a97-9cb3-0e7b22a9c81d" />
 
 
 The formulas are:
