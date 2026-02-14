@@ -62,9 +62,8 @@ The World Sheet tracks planetary features including:
 - Naval Base
 - Scout Base
 - Pirate Base
-- Research Station
 - TAS (Travellers' Aid Society)
-- Consulate
+- HighPort
 
 These features are displayed as icons on the world token and affect the calculated UWP base code (N=Naval, S=Scout, A=Both, G=Scout+Pirate, P=Pirate).
 
@@ -96,9 +95,6 @@ Trade codes are automatically calculated based on UWP values per **Cepheus SRD r
 | **Wa** | Water World | Hydrographics 10 |
 
 The World Sheet displays derived trade codes beneath the UWP fields. These codes are used automatically in trade price calculations. World tokens are tinted with colors based on primary trade classification (Garden=green, Water=blue, Desert=orange, Barren=gray, etc.).
-
-**Screenshot:**  
-![Trade Codes Display](PLACEHOLDER_IMAGE_URL)
 
 # Trade System
 
@@ -205,9 +201,6 @@ Common goods use the same 2d6 price checks but have no trade code modifiers.
 
 The system uses the **largest applicable trade code modifier** for each good. For example, if a world has both Ag (DM+2) and Ga (DM+3) for a good, the system applies DM+3.
 
-**Screenshot:**  
-![Trade Goods List](PLACEHOLDER_IMAGE_URL)
-
 ## Broker Skill and Local Brokers
 
 **Trader's Broker Skill** (0-15) modifies all purchase and sale checks.
@@ -246,9 +239,9 @@ Trade reports show:
 - Sale price (what this world pays for imported goods)
 - Trade code DMs and applicability
 - Broker commission (if enabled)
+ 
+<img width="499" height="730" alt="Screenshot 2026-02-14 at 10 42 16 AM" src="https://github.com/user-attachments/assets/74844594-2da8-48d6-977f-f3a537543b60" />
 
-**Screenshot:**  
-![Trade Generation Dialog](PLACEHOLDER_IMAGE_URL)
 
 **Screenshot:**  
 ![Trade Report in Chat](PLACEHOLDER_IMAGE_URL)
