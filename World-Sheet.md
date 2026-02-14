@@ -1,9 +1,9 @@
 # Introduction
 
-The World Sheet was introduced in Twodsix v6.x to provide a centralized location for world data and trade management. A World actor serves as the canonical source for Universal World Profile (UWP) data and trade good pricing for a specific planet or station.
+The World Sheet was introduced in Twodsix v7.x to provide a centralized location for world data and rudimentary trade management. A World actor serves as the source for Universal World Profile (UWP) data and trade good pricing for a specific planet or station.
 
 The World Sheet is designed to:
-- Store and display UWP statistics in a format compatible with Traveller and Cepheus Engine variants  
+- Store and display UWP statistics in a format compatible with Traveller and Cepheus Engine variants (currently set to Cepheus SRD rules, some systems might be slightly different for descriptions)
 - Calculate trade codes automatically based on UWP values per Cepheus SRD rules
 - Generate trade good pricing using 2d6 checks with modifiers from world characteristics, trade codes, starport class, and travel zones
 - Enable drag-and-drop transfer of trade goods to ship cargo holds
@@ -44,7 +44,8 @@ Each field accepts hexadecimal values (0-9, A-F) consistent with standard UWP no
 The system also tracks **populationModifier**, **numPlanetoidBelts**, and **numGasGiants** for complete sector/subsector data.
 
 **Screenshot:**  
-![UWP Fields](PLACEHOLDER_IMAGE_URL)
+<img width="838" height="452" alt="Screenshot 2026-02-14 at 10 37 23 AM" src="https://github.com/user-attachments/assets/1fbcf52d-dd4a-4f93-8b29-6c4fd08d3c9b" />
+
 
 ## Travel Zones
 
@@ -68,7 +69,7 @@ The World Sheet tracks planetary features including:
 These features are displayed as icons on the world token and affect the calculated UWP base code (N=Naval, S=Scout, A=Both, G=Scout+Pirate, P=Pirate).
 
 **Screenshot:**  
-![Features and Bases](PLACEHOLDER_IMAGE_URL)
+
 
 ## Trade Code Derivation
 
