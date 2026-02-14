@@ -286,21 +286,6 @@ The cargo entry created on the ship includes:
 **Screenshot:**  
 ![Dragging Trade from Chat to Ship](PLACEHOLDER_IMAGE_URL)
 
-## Trade Data Structure
-
-When dragging trade goods, the payload includes:
-
-```javascript
-{
-  type: "trade-cargo",
-  name: "Luxury Goods",
-  quantity: 5,
-  price: 150000,  // Base price
-  purchasePrice: 135000, // Actual purchase price with modifiers
-  salePrice: 180000, // Projected sale price
-  totalValue: 675000  // quantity × purchasePrice
-}```
-
 # Settings Affecting Trade
 
 Trade behavior is controlled by the **ruleset** setting under **Game Settings > System Settings**.
