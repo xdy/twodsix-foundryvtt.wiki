@@ -1,0 +1,318 @@
+# World Sheet and Trade
+
+## Introduction
+
+The World Sheet was introduced in Twodsix v6.x to provide a centralized location for world data and trade management. A World actor serves as the canonical source for Universal World Profile (UWP) data and trade good pricing for a specific planet or station.
+
+The World Sheet is designed to:
+- Store and display UWP statistics in a format compatible with Traveller and Cepheus Engine variants  
+- Calculate trade codes automatically based on UWP values per Cepheus SRD rules
+- Generate trade good pricing using 2d6 checks with modifiers from world characteristics, trade codes, starport class, and travel zones
+- Enable drag-and-drop transfer of trade goods to ship cargo holds
+- Generate trade reports to chat for reference during speculative trade
+
+**Important:** Trade calculations vary by ruleset. The system currently implements distinct pricing rules for **CE** (Cepheus Engine) and **CDEE/CD/CEL/CLU/AC** (Cepheus Deluxe, Cepheus Light, Cepheus Light Upgraded, Alpha Cephei). Other rulesets (CT, CEATOM, etc.) use the CE pricing table but follow their own characteristic/skill rules.
+
+## Creating a World Actor
+
+To create a World actor:
+
+1. Open the Actors Directory  
+2. Click "Create Actor"  
+3. Select "World" as the actor type  
+4. Name the world (e.g., "Regina", "Aramis", "Starport Delta")  
+
+The World Sheet opens showing the UWP, trade codes, and data entry sections.
+
+**Screenshot:**  
+![Creating a World Actor](PLACEHOLDER_IMAGE_URL)
+
+## Universal World Profile (UWP)
+
+The UWP is the foundation of world data in Traveller-based systems. The World Sheet provides input fields for all standard UWP characteristics and automatically generates the UWP string.
+
+### UWP Fields
+
+The following fields are available on the World Sheet (defined in `src/module/data/world.ts`):
+
+- **Starport** - Quality rating from A (excellent) to E (frontier) or X (no starport)
+- **Size** - Planetary diameter code (0-10+, where 0 is asteroid belt, 10 is Earth-sized)
+- **Atmosphere** - Atmospheric composition and pressure (0-15+)
+- **Hydrographics** - Percentage of surface water (0-10, where 10 is 100%)
+- **Population** - Population scale (0-10+, logarithmic)
+- **Government** - Government type code (0-15+)
+- **Law Level** - Restrictiveness of local laws (0-10+)
+- **Tech Level** - Technological advancement (0-15+)
+
+Each field accepts hexadecimal values (0-9, A-F) consistent with standard UWP notation. For example, a UWP of "A867AA9-C" would be entered as:
+
+| Field | Value | Meaning |
+|-------|-------|---------|
+| Starport | A | Excellent starport |
+| Size | 8 | Large (Earth-sized) |
+| Atmosphere | 6 | Standard breathable |
+| Hydrographics | 7 | 70% water coverage |
+| Population | A | Tens of billions |
+| Government | A | Charismatic dictator |
+| Law Level | 9 | Extreme restrictions |
+| Tech Level | C | Tech Level 12 (high tech) |
+
+The system also tracks **populationModifier**, **numPlanetoidBelts**, and **numGasGiants** for complete sector/subsector data.
+
+**Screenshot:**  
+![UWP Fields](PLACEHOLDER_IMAGE_URL)
+
+### Travel Zones
+
+The World Sheet includes a **Travel Zone** field with three options:
+- **Green** - Safe for travel (default)
+- **Amber** - Travel caution advised
+- **Red** - Dangerous, travel prohibited
+
+Travel zones affect trade pricing in CDEE/CD/CLU/AC rulesets. Amber and Red zones add risk premiums to purchase and sale prices.
+
+### Features and Bases
+
+The World Sheet tracks planetary features including:
+- Naval Base
+- Scout Base
+- Pirate Base
+- Research Station
+- TAS (Travellers' Aid Society)
+- Consulate
+
+These features are displayed as icons on the world token and affect the calculated UWP base code (N=Naval, S=Scout, A=Both, G=Scout+Pirate, P=Pirate).
+
+**Screenshot:**  
+![Features and Bases](PLACEHOLDER_IMAGE_URL)
+
+### Trade Code Derivation
+
+Trade codes are automatically calculated based on UWP values per **Cepheus SRD rules** (implemented in `src/module/sheets/TwodsixWorldSheet.ts:generateTradeCodes()`). The system derives the following trade codes:
+
+| Code | Name | Conditions |
+|------|------|------------|
+| **Ag** | Agricultural | Atmosphere 4-9, Hydrographics 4-8, Population 5-7 |
+| **As** | Asteroid | Size 0, Atmosphere 0, Hydrographics 0 |
+| **Ba** | Barren | Population 0, Government 0, Law Level 0 |
+| **De** | Desert | Atmosphere >= 2, Hydrographics 0 |
+| **Fl** | Fluid Oceans | Atmosphere >= 10, Hydrographics >= 1 |
+| **Ga** | Garden | Size 5, 6, or 8; Atmosphere 4-9; Hydrographics 4-8 |
+| **Hi** | High Population | Population >= 9 |
+| **Ht** | High Technology | Tech Level >= 12 |
+| **Ic** | Ice-Capped | Atmosphere 0-1, Hydrographics >= 1 |
+| **In** | Industrial | (Atmosphere 0-2, 4, 7, or 9) AND Population >= 9 |
+| **Lo** | Low Population | Population 1-3 |
+| **Lt** | Low Technology | Tech Level <= 5 |
+| **Na** | Non-Agricultural | Atmosphere 0-3, Hydrographics 0-3, Population >= 6 |
+| **Ni** | Non-Industrial | Population 4-6 |
+| **Po** | Poor | Atmosphere 2-5, Hydrographics 0-3 |
+| **Ri** | Rich | (Atmosphere 6 or 8) AND Population 6-8 |
+| **Va** | Vacuum | Atmosphere 0 |
+| **Wa** | Water World | Hydrographics 10 |
+
+The World Sheet displays derived trade codes beneath the UWP fields. These codes are used automatically in trade price calculations. World tokens are tinted with colors based on primary trade classification (Garden=green, Water=blue, Desert=orange, Barren=gray, etc.).
+
+**Screenshot:**  
+![Trade Codes Display](PLACEHOLDER_IMAGE_URL)
+
+## Trade System
+
+The trade system models speculative cargo using the **Cepheus Engine SRD Chapter 7** trade rules. Prices are calculated using 2d6 skill checks modified by world characteristics, trade codes, broker skill, starport class, and travel zones.
+
+### How Trade Pricing Works
+
+Trade pricing follows this workflow (implemented in `src/module/utils/TradeGenerator.ts`):
+
+1. **Base Price** - Each trade good has a base price (in Credits per ton)
+2. **Supplier Check** - Roll 2d6 + Broker Skill + Starport Bonus + Supplier Modifier to find goods
+3. **Purchase Price Check** - Roll 2d6 + Broker Skill + Trade Code DM + Traffic Mod + Zone Mod
+4. **Price Modifier Table** - Look up the check result on the price table (varies by ruleset)
+5. **Final Purchase Price** - Base Price × (percentage from table) ± Broker Commission
+6. **Sale Price Check** - Roll 2d6 + Broker Skill + Trade Code DM + Traffic Mod + Zone Mod + Illegal Bonus
+7. **Final Sale Price** - Base Price × (percentage from table) ± Broker Commission
+
+#### Price Modifier Tables
+
+The system uses two different price modifier tables:
+
+**CE (Cepheus Engine, Classic Traveller, Cepheus Atom):**
+| Check | Purchase % | Sale % |
+|-------|------------|--------|
+| 2 | 200% | 40% |
+| 3-7 | 180%-110% | 50%-90% |
+| 8 | 100% | 100% |
+| 9-14 | 90%-40% | 110%-200% |
+| 15 | 30% | 300% |
+| 16+ | 20% | 400% |
+
+**CDEE/CD/CEL/CLU/AC (Cepheus Deluxe, Light, Upgraded, Alpha Cephei):**
+| Check | Purchase % | Sale % |
+|-------|------------|--------|
+| 2 | 200% | 40% |
+| 3-7 | 180%-110% | 50%-90% |
+| 8 | 100% | 100% |
+| 9-14 | 90%-40% | 110%-160% |
+| 15 | 30% | 180% |
+| 16+ | 20% | 200% |
+
+The CDEE table is more conservative at high rolls, limiting windfall profits from exceptional sale checks.
+
+#### Starport Bonuses (Supplier Check)
+
+Starport class affects the availability of trade goods:
+
+| Starport | Supplier Bonus |
+|----------|----------------|
+| A | +6 |
+| B | +4 |
+| C | +2 |
+| D, E, X | +0 |
+
+#### Traffic Modifiers (CDEE/CD/CLU/AC only)
+
+High-traffic starports have competitive markets. Traffic modifiers apply to price checks:
+
+**Purchase (buying from world):**
+- A: +2, B: +1, C: 0, D: -1, E: -2, X: -3 (CLU: -2)
+
+**Sale (selling to world):**
+- **CDEE/CD/AC:** A: -1, B: -2, C/D/E: 0, X: +1
+- **CLU:** A: -3, B: -2, C: -1, D/E: 0, X: +1
+
+#### Zone Safety Modifiers (CDEE/CD/CLU/AC only)
+
+Dangerous zones increase prices due to risk:
+
+**Purchase:**
+- Green: 0, Amber: +1, Red: +3
+
+**Sale:**
+- Green: 0, Amber: 0, Red: +2
+
+**Illegal Goods Sale Bonus:**
+- Green/Amber: +1, Red: +2
+
+### Trade Good Categories
+
+Trade goods are organized into two categories (defined in `src/module/utils/TradeGenerator.ts`):
+
+#### Common Goods (Always Available)
+
+These six goods are available on any world at base price:
+- **Basic Consumable Goods** - 1,000 Cr/ton, 2D6×5 tons
+- **Electronics** - 25,000 Cr/ton, 2D6×5 tons
+- **Machine Parts** - 10,000 Cr/ton, 2D6×5 tons
+- **Manufactured Goods** - 20,000 Cr/ton, 2D6×5 tons
+- **Raw Materials** - 5,000 Cr/ton, 2D6×5 tons
+- **Unrefined Ore** - 2,000 Cr/ton, 2D6×5 tons
+
+Common goods use the same 2d6 price checks but have no trade code modifiers.
+
+#### Trade Goods (Speculative Cargo)
+
+30+ trade goods with specific trade code modifiers. Examples:
+
+- **Advanced Electronics** (100,000 Cr/ton) - Purchase DM: Ht+2, In+3; Sale DM: Ni+2, Po+1
+- **Agricultural Equipment** (150,000 Cr/ton) - Purchase DM: In+3, Ri+2; Sale DM: Ag+2, Ga+1
+- **Luxury Goods** (150,000 Cr/ton) - Purchase DM: Ag+2, Ga+3; Sale DM: In+1, Ri+2
+- **Medical Equipment** (50,000 Cr/ton) - Purchase DM: Ht+2, In+3; Sale DM: Ni+1, Po+2
+- **Weapons** (250,000 Cr/ton, **illegal**) - Purchase DM: In+2; Sale DM: Po+1, Ri+2
+
+The system uses the **largest applicable trade code modifier** for each good. For example, if a world has both Ag (DM+2) and Ga (DM+3) for a good, the system applies DM+3.
+
+**Screenshot:**  
+![Trade Goods List](PLACEHOLDER_IMAGE_URL)
+
+### Broker Skill and Local Brokers
+
+**Trader's Broker Skill** (0-15) modifies all purchase and sale checks.
+
+**Local Brokers:**
+- Available at starports A-E (capped by starport class: A=4, B=3, C=2, D=1, E=1, X=0)
+- Charge commission based on skill level: 1=5%, 2=10%, 3=15%, 4=20%
+- Commission increases purchase prices and decreases sale prices
+- Useful when the trader has no Broker skill
+
+### Generating Trade Reports
+
+To generate a trade report:
+
+1. Open the World Sheet
+2. Click the **Trade** tab
+3. Click **"Generate Speculative Trade"** button
+4. Configure the dialog:
+   - Broker Skill (0-15) or use Local Broker checkbox
+   - Supplier Modifier (availability)
+   - Buyer Modifier (demand)
+   - Restrict to trade codes (limits goods to those with world's trade code DMs)
+   - Cap same-world resale (prevents buying and reselling on the same world)
+   - Include illegal goods checkbox
+5. Click **Generate**
+
+The system will:
+- Roll supplier checks to determine available goods
+- Roll quantity (using dice formulas like "1D6×5", "2D6", etc.)
+- Calculate purchase and sale prices with all applicable modifiers
+- Post a formatted report to chat
+
+Trade reports show:
+- Good name and quantity available
+- Purchase price (if available from this world)
+- Sale price (what this world pays for imported goods)
+- Trade code DMs and applicability
+- Broker commission (if enabled)
+
+**Screenshot:**  
+![Trade Generation Dialog](PLACEHOLDER_IMAGE_URL)
+
+**Screenshot:**  
+![Trade Report in Chat](PLACEHOLDER_IMAGE_URL)
+
+### Dragging Trade Goods to Ships
+
+Trade goods can be transferred from the World Sheet or chat trade reports to ship cargo holds using drag-and-drop.
+
+#### From World Sheet to Ship
+
+1. Open the World Sheet and navigate to the Trade tab (after generating trade)
+2. Open the target Ship Sheet
+3. Drag a trade row from the World Sheet
+4. Drop it onto the Ship Sheet (anywhere on the sheet)
+5. Enter the quantity to transfer (up to available max)
+6. Click OK
+
+#### From Chat to Ship
+
+1. Generate a trade report to chat (from World Sheet)
+2. Open the target Ship Sheet
+3. Drag a trade row from the chat message
+4. Drop it onto the Ship Sheet
+5. Enter the quantity to transfer
+6. Click OK
+
+The cargo entry created on the ship includes:
+- Good name
+- Quantity transferred
+- Purchase price per ton (at time of transfer)
+- Total value
+
+**Important:** Prices are locked at transfer time. If world prices change (e.g., regenerating the trade report after time passes), existing cargo retains its original purchase price.
+
+**Screenshot:**  
+![Dragging Trade from Chat to Ship](PLACEHOLDER_IMAGE_URL)
+
+### Trade Data Structure
+
+When dragging trade goods, the payload includes:
+
+```javascript
+{
+  type: "trade-cargo",
+  name: "Luxury Goods",
+  quantity: 5,
+  price: 150000,  // Base price
+  purchasePrice: 135000, // Actual purchase price with modifiers
+  salePrice: 180000, // Projected sale price
+  totalValue: 675000  // quantity × purchasePrice
+}
