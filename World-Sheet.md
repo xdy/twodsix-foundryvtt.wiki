@@ -1,6 +1,4 @@
-# World Sheet and Trade
-
-## Introduction
+# Introduction
 
 The World Sheet was introduced in Twodsix v6.x to provide a centralized location for world data and trade management. A World actor serves as the canonical source for Universal World Profile (UWP) data and trade good pricing for a specific planet or station.
 
@@ -13,25 +11,11 @@ The World Sheet is designed to:
 
 **Important:** Trade calculations vary by ruleset. The system currently implements distinct pricing rules for **CE** (Cepheus Engine) and **CDEE/CD/CEL/CLU/AC** (Cepheus Deluxe, Cepheus Light, Cepheus Light Upgraded, Alpha Cephei). Other rulesets (CT, CEATOM, etc.) use the CE pricing table but follow their own characteristic/skill rules.
 
-## Creating a World Actor
-
-To create a World actor:
-
-1. Open the Actors Directory  
-2. Click "Create Actor"  
-3. Select "World" as the actor type  
-4. Name the world (e.g., "Regina", "Aramis", "Starport Delta")  
-
-The World Sheet opens showing the UWP, trade codes, and data entry sections.
-
-**Screenshot:**  
-![Creating a World Actor](PLACEHOLDER_IMAGE_URL)
-
-## Universal World Profile (UWP)
+# Universal World Profile (UWP)
 
 The UWP is the foundation of world data in Traveller-based systems. The World Sheet provides input fields for all standard UWP characteristics and automatically generates the UWP string.
 
-### UWP Fields
+## UWP Fields
 
 The following fields are available on the World Sheet (defined in `src/module/data/world.ts`):
 
@@ -62,7 +46,7 @@ The system also tracks **populationModifier**, **numPlanetoidBelts**, and **numG
 **Screenshot:**  
 ![UWP Fields](PLACEHOLDER_IMAGE_URL)
 
-### Travel Zones
+## Travel Zones
 
 The World Sheet includes a **Travel Zone** field with three options:
 - **Green** - Safe for travel (default)
@@ -71,7 +55,7 @@ The World Sheet includes a **Travel Zone** field with three options:
 
 Travel zones affect trade pricing in CDEE/CD/CLU/AC rulesets. Amber and Red zones add risk premiums to purchase and sale prices.
 
-### Features and Bases
+## Features and Bases
 
 The World Sheet tracks planetary features including:
 - Naval Base
@@ -86,7 +70,7 @@ These features are displayed as icons on the world token and affect the calculat
 **Screenshot:**  
 ![Features and Bases](PLACEHOLDER_IMAGE_URL)
 
-### Trade Code Derivation
+## Trade Code Derivation
 
 Trade codes are automatically calculated based on UWP values per **Cepheus SRD rules** (implemented in `src/module/sheets/TwodsixWorldSheet.ts:generateTradeCodes()`). The system derives the following trade codes:
 
@@ -116,11 +100,11 @@ The World Sheet displays derived trade codes beneath the UWP fields. These codes
 **Screenshot:**  
 ![Trade Codes Display](PLACEHOLDER_IMAGE_URL)
 
-## Trade System
+# Trade System
 
 The trade system models speculative cargo using the **Cepheus Engine SRD Chapter 7** trade rules. Prices are calculated using 2d6 skill checks modified by world characteristics, trade codes, broker skill, starport class, and travel zones.
 
-### How Trade Pricing Works
+## How Trade Pricing Works
 
 Trade pricing follows this workflow (implemented in `src/module/utils/TradeGenerator.ts`):
 
@@ -132,7 +116,7 @@ Trade pricing follows this workflow (implemented in `src/module/utils/TradeGener
 6. **Sale Price Check** - Roll 2d6 + Broker Skill + Trade Code DM + Traffic Mod + Zone Mod + Illegal Bonus
 7. **Final Sale Price** - Base Price × (percentage from table) ± Broker Commission
 
-#### Price Modifier Tables
+### Price Modifier Tables
 
 The system uses two different price modifier tables:
 
@@ -158,7 +142,7 @@ The system uses two different price modifier tables:
 
 The CDEE table is more conservative at high rolls, limiting windfall profits from exceptional sale checks.
 
-#### Starport Bonuses (Supplier Check)
+### Starport Bonuses (Supplier Check)
 
 Starport class affects the availability of trade goods:
 
@@ -169,7 +153,7 @@ Starport class affects the availability of trade goods:
 | C | +2 |
 | D, E, X | +0 |
 
-#### Traffic Modifiers (CDEE/CD/CLU/AC only)
+### Traffic Modifiers (CDEE/CD/CLU/AC only)
 
 High-traffic starports have competitive markets. Traffic modifiers apply to price checks:
 
@@ -180,7 +164,7 @@ High-traffic starports have competitive markets. Traffic modifiers apply to pric
 - **CDEE/CD/AC:** A: -1, B: -2, C/D/E: 0, X: +1
 - **CLU:** A: -3, B: -2, C: -1, D/E: 0, X: +1
 
-#### Zone Safety Modifiers (CDEE/CD/CLU/AC only)
+### Zone Safety Modifiers (CDEE/CD/CLU/AC only)
 
 Dangerous zones increase prices due to risk:
 
@@ -193,11 +177,11 @@ Dangerous zones increase prices due to risk:
 **Illegal Goods Sale Bonus:**
 - Green/Amber: +1, Red: +2
 
-### Trade Good Categories
+## Trade Good Categories
 
 Trade goods are organized into two categories (defined in `src/module/utils/TradeGenerator.ts`):
 
-#### Common Goods (Always Available)
+### Common Goods (Always Available)
 
 These six goods are available on any world at base price:
 - **Basic Consumable Goods** - 1,000 Cr/ton, 2D6×5 tons
@@ -209,7 +193,7 @@ These six goods are available on any world at base price:
 
 Common goods use the same 2d6 price checks but have no trade code modifiers.
 
-#### Trade Goods (Speculative Cargo)
+### Trade Goods (Speculative Cargo)
 
 30+ trade goods with specific trade code modifiers. Examples:
 
@@ -224,7 +208,7 @@ The system uses the **largest applicable trade code modifier** for each good. Fo
 **Screenshot:**  
 ![Trade Goods List](PLACEHOLDER_IMAGE_URL)
 
-### Broker Skill and Local Brokers
+## Broker Skill and Local Brokers
 
 **Trader's Broker Skill** (0-15) modifies all purchase and sale checks.
 
@@ -234,7 +218,7 @@ The system uses the **largest applicable trade code modifier** for each good. Fo
 - Commission increases purchase prices and decreases sale prices
 - Useful when the trader has no Broker skill
 
-### Generating Trade Reports
+## Generating Trade Reports
 
 To generate a trade report:
 
@@ -269,11 +253,11 @@ Trade reports show:
 **Screenshot:**  
 ![Trade Report in Chat](PLACEHOLDER_IMAGE_URL)
 
-### Dragging Trade Goods to Ships
+## Dragging Trade Goods to Ships
 
 Trade goods can be transferred from the World Sheet or chat trade reports to ship cargo holds using drag-and-drop.
 
-#### From World Sheet to Ship
+### From World Sheet to Ship
 
 1. Open the World Sheet and navigate to the Trade tab (after generating trade)
 2. Open the target Ship Sheet
@@ -282,7 +266,7 @@ Trade goods can be transferred from the World Sheet or chat trade reports to shi
 5. Enter the quantity to transfer (up to available max)
 6. Click OK
 
-#### From Chat to Ship
+### From Chat to Ship
 
 1. Generate a trade report to chat (from World Sheet)
 2. Open the target Ship Sheet
@@ -302,7 +286,7 @@ The cargo entry created on the ship includes:
 **Screenshot:**  
 ![Dragging Trade from Chat to Ship](PLACEHOLDER_IMAGE_URL)
 
-### Trade Data Structure
+## Trade Data Structure
 
 When dragging trade goods, the payload includes:
 
