@@ -299,7 +299,7 @@ When dragging trade goods, the payload includes:
   purchasePrice: 135000, // Actual purchase price with modifiers
   salePrice: 180000, // Projected sale price
   totalValue: 675000  // quantity × purchasePrice
-}
+}```
 
 # Settings Affecting Trade
 
