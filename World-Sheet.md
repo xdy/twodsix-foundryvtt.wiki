@@ -300,3 +300,132 @@ When dragging trade goods, the payload includes:
   salePrice: 180000, // Projected sale price
   totalValue: 675000  // quantity × purchasePrice
 }
+
+# Settings Affecting Trade
+
+Trade behavior is controlled by the **ruleset** setting under **Game Settings > System Settings**.
+
+## Ruleset Selection
+
+The ruleset determines which price modifier table and optional rules are used:
+
+- **CE (Cepheus Engine)** - Standard Cepheus Engine trade, higher sale multipliers at extremes
+- **CT (Classic Traveller)** - Uses CE price table, CT skill mechanics
+- **CEATOM (Cepheus Atom)** - Uses CE price table, Atom characteristic system
+- **CD/CDEE (Cepheus Deluxe / Deluxe Enhanced)** - Conservative price table, traffic and zone modifiers
+- **CEL (Cepheus Light)** - Conservative price table, traffic and zone modifiers
+- **CLU (Cepheus Light Upgraded)** - Conservative price table, stricter traffic penalties
+- **AC (Alpha Cephei)** - Conservative price table, traffic and zone modifiers
+
+Changing the ruleset affects:
+- Which price modifier table is used
+- Whether traffic modifiers apply (A/B/C starport effects)
+- Whether zone safety modifiers apply (Amber/Red premiums)
+- Roll mechanics for skill checks
+
+**Screenshot:**  
+![Ruleset Setting](PLACEHOLDER_IMAGE_URL)
+
+## Price Display Format
+
+**Note:** Currently, prices are displayed in **Credits (Cr)**. The system uses base prices in credits per ton as specified in the Cepheus SRD. For large trades, GMs may want to track values in KCr (thousands) or MCr (millions) manually.
+
+## Automatic Trade Code Calculation
+
+Trade codes are always automatically recalculated whenever UWP values change. The system uses the `generateTradeCodes()` function to derive codes per Cepheus SRD rules each time the world sheet renders.
+
+# World Sheet Workflow Example
+
+Here's a typical workflow for using the World Sheet in play:
+
+### Step 1: Create and Configure the World
+
+1. Create a World actor for the planet the party is visiting (e.g., "Regina")
+2. Enter the UWP values:
+   - Starport: A
+   - Size: 8
+   - Atmosphere: 6
+   - Hydrographics: 7
+   - Population: A (10)
+   - Government: 5
+   - Law Level: 9
+   - Tech Level: C (12)
+3. Set Travel Zone: Green
+4. Add features: Naval Base, Scout Base
+5. Save the world
+
+The system automatically:
+- Calculates trade codes: Hi, Ht, Ri
+- Generates UWP string: "A867A59-C A"
+- Tints the world token (if placed on a scene)
+
+## Step 2: Generate Trade Report
+
+1. Open the World Sheet and click the Trade tab
+2. Click "Generate Speculative Trade"
+3. Enter Broker Skill 2
+4. Leave other modifiers at 0
+5. Uncheck "Restrict to trade codes"
+6. Check "Include illegal goods"
+7. Click Generate
+
+The system rolls:
+- Supplier check: 2d6 + 2 (Broker) + 6 (Starport A) = high availability
+- Purchase checks for each good: 2d6 + 2 (Broker) + Trade DMs
+- Sale checks for each good: 2d6 + 2 (Broker) + Trade DMs
+- Applies Hi, Ht, Ri modifiers where relevant
+
+Trade report posts to chat showing available goods, quantities, and prices.
+
+## Step 3: Purchase Cargo
+
+1. Players review the trade report and identify profitable goods
+2. Example: Luxury Goods available, 5 tons, purchase price 135,000 Cr/ton
+3. Drag the Luxury Goods row from chat to the ship sheet
+4. Enter quantity: 5
+5. Click OK
+
+Cargo entry created on ship:
+- Luxury Goods, 5 tons, 135,000 Cr/ton, Total: 675,000 Cr
+
+## Step 4: Travel to Destination
+
+1. Party travels to destination world (e.g., "Catuz")
+2. Create or open the destination World actor
+3. Enter Catuz UWP: "A967742-9"
+4. Trade codes automatically calculated: Ag, Ga, Ri
+5. Generate trade report for Catuz
+
+## Step 5: Sell Cargo
+
+1. Review Catuz trade report to see sale prices
+2. Example: Luxury Goods sale price on Catuz: 180,000 Cr/ton (Ag +1, Ga +3, Ri +2)
+3. Manually track sale: 5 tons × 180,000 = 900,000 Cr
+4. Profit: 900,000 - 675,000 = 225,000 Cr
+5. Update ship finances
+6. Delete cargo entry from ship
+
+**Note:** The system does not automatically apply cargo sales. GMs and players must track transactions manually and update ship finances.
+
+# Tips for Trade Management
+
+- **Keep World actors for major trade hubs** - Create persistent World actors for frequently visited systems
+- **Use consistent UWP notation** - Hexadecimal values (0-9, A-F) for all UWP fields
+- **Regenerate trade reports when time passes** - Trade availability and prices are randomly generated per Cepheus rules
+- **Check cargo capacity before loading** - Ships have finite cargo tonnage
+- **Track purchase locations** - Add notes to cargo items indicating where they were purchased and at what price
+- **Use broker NPCs for narrative flavor** - Local broker checkbox represents hiring an NPC
+- **Restrict to trade codes for realistic markets** - Checking this option limits goods to those with world-appropriate modifiers
+- **Zone matters for CDEE/CD/CLU/AC** - Red zones offer higher profits but also higher costs
+- **Illegal goods are risky but profitable** - DM+1 or +2 on sale checks, but subject to Law Level enforcement
+
+# Limitations
+
+- World Sheet trade prices do not automatically update cargo already stored on ships. Cargo retains its purchase price at time of transfer.
+- Drag-and-drop is only supported from World Sheet to Ship Sheet. Dropping trade goods onto traveller or non-ship actors shows a warning.
+- Cargo sales are not automated. Players must manually calculate profit/loss and update ship finances.
+- Trade reports reflect a single moment in time. Real-world economies would shift over time, requiring GMs to regenerate reports or rule on how prices change.
+- Some rulesets have complex trade modifiers (e.g., speculative availability rolls, passenger trade, mail contracts) that are not fully automated.
+- The system does not track supply/demand dynamics across worlds. GMs may need to manually adjust or restrict goods if the party repeatedly farms the same trade route.
+- Broker commission is applied to prices, but the system does not automatically deduct the commission from ship finances.
+- Law Level enforcement for illegal goods is not automated. GMs must manually adjudicate smuggling checks and penalties.
