@@ -20,7 +20,7 @@ The UWP is the foundation of world data in Traveller-based systems. The World Sh
 The following fields are available on the World Sheet (defined in `src/module/data/world.ts`):
 
 - **Starport** - Quality rating from A (excellent) to E (frontier) or X (no starport)
-- **Size** - Planetary diameter code (0-10+, where 0 is asteroid belt, 10 is Earth-sized)
+- **Size** - Planetary diameter code (0-10+, where 0 is an asteroid, 10 is Earth-sized)
 - **Atmosphere** - Atmospheric composition and pressure (0-15+)
 - **Hydrographics** - Percentage of surface water (0-10, where 10 is 100%)
 - **Population** - Population scale (0-10+, logarithmic)
@@ -220,7 +220,7 @@ To generate a trade report:
 2. Click the **Trade** tab
 3. Click **"Generate Speculative Trade"** button
 4. Configure the dialog:
-   - Broker Skill (0-15) or use Local Broker checkbox
+   - Trader/Broker Skill (0-15) the effect of the character's skill roll (must be done outside of the dialog, not automatic) or use Local Broker checkbox and enter the level (0-4)
    - Supplier Modifier (availability)
    - Buyer Modifier (demand)
    - Restrict to trade codes (limits goods to those with world's trade code DMs)
@@ -250,11 +250,11 @@ Trade reports show:
 
 Trade goods can be transferred from the World Sheet or chat trade reports to ship cargo holds using drag-and-drop.
 
-### From World Sheet to Ship
+### From Trade Dialog Window Sheet to Ship
 
-1. Open the World Sheet and navigate to the Trade tab (after generating trade)
+1. Open the World Sheet and generate trade report
 2. Open the target Ship Sheet
-3. Drag a trade row from the World Sheet
+3. Drag a trade row from the trade report
 4. Drop it onto the Ship Sheet (anywhere on the sheet)
 5. Enter the quantity to transfer (up to available max)
 6. Click OK
@@ -271,13 +271,10 @@ Trade goods can be transferred from the World Sheet or chat trade reports to shi
 The cargo entry created on the ship includes:
 - Good name
 - Quantity transferred
-- Purchase price per ton (at time of transfer)
-- Total value
+- Purchase price (at time of transfer) - this is the quantity * unit purchase price
+- Total value (the base price for the goods)
 
-**Important:** Prices are locked at transfer time. If world prices change (e.g., regenerating the trade report after time passes), existing cargo retains its original purchase price.
-
-**Screenshot:**  
-![Dragging Trade from Chat to Ship](PLACEHOLDER_IMAGE_URL)
+**Important:** Prices are locked at transfer time. If world prices change (e.g., regenerating the trade report after time passes), existing cargo retains its original purchase price.  When a cargo item is dragged to ship sheet.  The total purchase price is deducted from common funds (on finance tab).  If there are insufficient funds, the trade is cancelled.
 
 # Settings Affecting Trade
 
@@ -301,109 +298,30 @@ Changing the ruleset affects:
 - Whether zone safety modifiers apply (Amber/Red premiums)
 - Roll mechanics for skill checks
 
-**Screenshot:**  
-![Ruleset Setting](PLACEHOLDER_IMAGE_URL)
-
 ## Price Display Format
 
-**Note:** Currently, prices are displayed in **Credits (Cr)**. The system uses base prices in credits per ton as specified in the Cepheus SRD. For large trades, GMs may want to track values in KCr (thousands) or MCr (millions) manually.
+**Note:** Currently, prices are displayed in **Credits (Cr)** on the trade report and cargo item sheet. The cargo tab on the ship sheet lists cargo purchase prices in MCr (price).
 
 ## Automatic Trade Code Calculation
 
 Trade codes are always automatically recalculated whenever UWP values change. The system uses the `generateTradeCodes()` function to derive codes per Cepheus SRD rules each time the world sheet renders.
 
-# World Sheet Workflow Example
-
-Here's a typical workflow for using the World Sheet in play:
-
-### Step 1: Create and Configure the World
-
-1. Create a World actor for the planet the party is visiting (e.g., "Regina")
-2. Enter the UWP values:
-   - Starport: A
-   - Size: 8
-   - Atmosphere: 6
-   - Hydrographics: 7
-   - Population: A (10)
-   - Government: 5
-   - Law Level: 9
-   - Tech Level: C (12)
-3. Set Travel Zone: Green
-4. Add features: Naval Base, Scout Base
-5. Save the world
-
-The system automatically:
-- Calculates trade codes: Hi, Ht, Ri
-- Generates UWP string: "A867A59-C A"
-- Tints the world token (if placed on a scene)
-
-## Step 2: Generate Trade Report
-
-1. Open the World Sheet and click the Trade tab
-2. Click "Generate Speculative Trade"
-3. Enter Broker Skill 2
-4. Leave other modifiers at 0
-5. Uncheck "Restrict to trade codes"
-6. Check "Include illegal goods"
-7. Click Generate
-
-The system rolls:
-- Supplier check: 2d6 + 2 (Broker) + 6 (Starport A) = high availability
-- Purchase checks for each good: 2d6 + 2 (Broker) + Trade DMs
-- Sale checks for each good: 2d6 + 2 (Broker) + Trade DMs
-- Applies Hi, Ht, Ri modifiers where relevant
-
-Trade report posts to chat showing available goods, quantities, and prices.
-
-## Step 3: Purchase Cargo
-
-1. Players review the trade report and identify profitable goods
-2. Example: Luxury Goods available, 5 tons, purchase price 135,000 Cr/ton
-3. Drag the Luxury Goods row from chat to the ship sheet
-4. Enter quantity: 5
-5. Click OK
-
-Cargo entry created on ship:
-- Luxury Goods, 5 tons, 135,000 Cr/ton, Total: 675,000 Cr
-
-## Step 4: Travel to Destination
-
-1. Party travels to destination world (e.g., "Catuz")
-2. Create or open the destination World actor
-3. Enter Catuz UWP: "A967742-9"
-4. Trade codes automatically calculated: Ag, Ga, Ri
-5. Generate trade report for Catuz
-
-## Step 5: Sell Cargo
-
-1. Review Catuz trade report to see sale prices
-2. Example: Luxury Goods sale price on Catuz: 180,000 Cr/ton (Ag +1, Ga +3, Ri +2)
-3. Manually track sale: 5 tons × 180,000 = 900,000 Cr
-4. Profit: 900,000 - 675,000 = 225,000 Cr
-5. Update ship finances
-6. Delete cargo entry from ship
-
-**Note:** The system does not automatically apply cargo sales. GMs and players must track transactions manually and update ship finances.
-
 # Tips for Trade Management
 
 - **Keep World actors for major trade hubs** - Create persistent World actors for frequently visited systems
-- **Use consistent UWP notation** - Hexadecimal values (0-9, A-F) for all UWP fields
 - **Regenerate trade reports when time passes** - Trade availability and prices are randomly generated per Cepheus rules
-- **Check cargo capacity before loading** - Ships have finite cargo tonnage
+- **Check cargo capacity before loading** - Ships have finite cargo tonnage but the system does not restrict the tonnage transferred.
 - **Track purchase locations** - Add notes to cargo items indicating where they were purchased and at what price
-- **Use broker NPCs for narrative flavor** - Local broker checkbox represents hiring an NPC
 - **Restrict to trade codes for realistic markets** - Checking this option limits goods to those with world-appropriate modifiers
 - **Zone matters for CDEE/CD/CLU/AC** - Red zones offer higher profits but also higher costs
-- **Illegal goods are risky but profitable** - DM+1 or +2 on sale checks, but subject to Law Level enforcement
 
 # Limitations
 
 - World Sheet trade prices do not automatically update cargo already stored on ships. Cargo retains its purchase price at time of transfer.
-- Drag-and-drop is only supported from World Sheet to Ship Sheet. Dropping trade goods onto traveller or non-ship actors shows a warning.
-- Cargo sales are not automated. Players must manually calculate profit/loss and update ship finances.
-- Trade reports reflect a single moment in time. Real-world economies would shift over time, requiring GMs to regenerate reports or rule on how prices change.
+- Drag-and-drop is only supported from Trade Report or Chat Report to Ship Sheet. Dropping trade goods onto traveller or non-ship actors shows a warning.
+- Drag-dropping cargo form trade report or chat does not reduce quantity available on the report. This will need to be tracked separately.
+- Cargo sales are not automated. Players must manually calculate profit/loss and update ship finances. Items can't currently be dropped from Ship to a World for automatic calculations.
 - Some rulesets have complex trade modifiers (e.g., speculative availability rolls, passenger trade, mail contracts) that are not fully automated.
 - The system does not track supply/demand dynamics across worlds. GMs may need to manually adjust or restrict goods if the party repeatedly farms the same trade route.
-- Broker commission is applied to prices, but the system does not automatically deduct the commission from ship finances.
+- Broker commission is applied to prices.
 - Law Level enforcement for illegal goods is not automated. GMs must manually adjudicate smuggling checks and penalties.
