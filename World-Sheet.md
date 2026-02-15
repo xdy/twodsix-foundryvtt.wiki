@@ -276,11 +276,11 @@ The cargo entry created on the ship includes:
 
 **Important:** Prices are locked at transfer time. If world prices change (e.g., regenerating the trade report after time passes), existing cargo retains its original purchase price.  When a cargo item is dragged to ship sheet.  The total purchase price is deducted from common funds (on finance tab).  If there are insufficient funds, the trade is cancelled.
 
-# Settings Affecting Trade
+## Settings Affecting Trade
 
 Trade behavior is controlled by the **ruleset** setting under **Game Settings > System Settings**.
 
-## Ruleset Selection
+### Ruleset Selection
 
 The ruleset determines which price modifier table and optional rules are used:
 
@@ -298,7 +298,7 @@ Changing the ruleset affects:
 - Whether zone safety modifiers apply (Amber/Red premiums)
 - Roll mechanics for skill checks
 
-## Price Display Format
+### Price Display Format
 
 **Note:** Currently, prices are displayed in **Credits (Cr)** on the trade report and cargo item sheet. The cargo tab on the ship sheet lists cargo purchase prices in MCr (price).
 
@@ -306,7 +306,7 @@ Changing the ruleset affects:
 
 Trade codes are always automatically recalculated whenever UWP values change. The system uses the `generateTradeCodes()` function to derive codes per Cepheus SRD rules each time the world sheet renders.
 
-# Tips for Trade Management
+## Tips for Trade Management
 
 - **Keep World actors for major trade hubs** - Create persistent World actors for frequently visited systems
 - **Regenerate trade reports when time passes** - Trade availability and prices are randomly generated per Cepheus rules
@@ -314,8 +314,9 @@ Trade codes are always automatically recalculated whenever UWP values change. Th
 - **Track purchase locations** - Add notes to cargo items indicating where they were purchased and at what price
 - **Restrict to trade codes for realistic markets** - Checking this option limits goods to those with world-appropriate modifiers
 - **Zone matters for CDEE/CD/CLU/AC** - Red zones offer higher profits but also higher costs
+- **If you want players to be able to generate trade reports (without the GM posting it to chat or a journal entry), they must have OWNER permission for the world.
 
-# Limitations
+## Limitations
 
 - World Sheet trade prices do not automatically update cargo already stored on ships. Cargo retains its purchase price at time of transfer.
 - Drag-and-drop is only supported from Trade Report or Chat Report to Ship Sheet. Dropping trade goods onto traveller or non-ship actors shows a warning.
