@@ -8,6 +8,7 @@ The World Sheet is designed to:
 - Generate trade good pricing using 2d6 checks with modifiers from world characteristics, trade codes, starport class, and travel zones
 - Enable drag-and-drop transfer of trade goods to ship cargo holds
 - Generate trade reports to chat for reference during speculative trade
+- Store GM specific information (such as NPC and Adventure information).  This is only visible to users who have GM permissions.  Players who are owners won't be able to see GM Information.
 
 **Important:** Trade calculations vary by ruleset. The system currently implements distinct pricing rules for **CE** (Cepheus Engine) and **CDEE/CD/CEL/CLU/AC** (Cepheus Deluxe, Cepheus Light, Cepheus Light Upgraded, Alpha Cephei). Other rulesets (CT, CEATOM, etc.) use the CE pricing table but follow their own characteristic/skill rules.
 
@@ -316,7 +317,7 @@ Trade codes are always automatically recalculated whenever UWP values change. Th
 - **Zone matters for CDEE/CD/CLU/AC** - Red zones offer higher profits but also higher costs
 - **If you want players to be able to generate trade reports (without the GM posting it to chat or a journal entry), they must have OWNER permission for the world.
 
-## Limitations
+## Trade Limitations
 
 - World Sheet trade prices do not automatically update cargo already stored on ships. Cargo retains its purchase price at time of transfer.
 - Drag-and-drop is only supported from Trade Report or Chat Report to Ship Sheet. Dropping trade goods onto traveller or non-ship actors shows a warning.
