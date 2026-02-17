@@ -256,8 +256,7 @@ Trade reports show:
  
 <img width="499" height="730" alt="Screenshot 2026-02-14 at 10 42 16 AM" src="https://github.com/user-attachments/assets/74844594-2da8-48d6-977f-f3a537543b60" />
 
-<img width="702" height="858" alt="Screenshot 2026-02-14 at 10 45 08 AM" src="https://github.com/user-attachments/assets/2bb5a33b-04c9-4fe3-92b9-13e83ddaf048" />
-
+<img width="702" height="860" alt="Screenshot 2026-02-17 at 9 37 10 AM" src="https://github.com/user-attachments/assets/91d6f125-7c3a-4f19-b6e7-8bfda3b58598" />
 
 ## Dragging Trade Goods to Ships
 
