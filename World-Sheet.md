@@ -260,33 +260,57 @@ Trade reports show:
 
 ## Dragging Trade Goods to Ships
 
-Trade goods can be transferred from the World Sheet or chat trade reports to ship cargo holds using drag-and-drop.
+Trade goods can be transferred from three sources to ship cargo holds using drag-and-drop: the World Sheet cargo list, the Trade Report dialog, or chat messages. When a trade good is transferred to a ship, the purchase price is automatically deducted from the ship's common funds. If insufficient funds are available, the transfer is cancelled.
+
+### From World Sheet Cargo List to Ship
+Cargo items created on the World Sheet can be dragged directly to a ship:
+
+1. Generate a trade report on the World Sheet Trade tab
+1. Click the Create Cargo Items button to add cargo component items to the World actor
+1. The cargo items now appear in the World Sheet item list
+1. Open the target Ship Sheet in another window
+1. Drag a cargo item from the World Sheet
+1. Drop it onto the Ship Sheet (anywhere on the sheet)
+1. Enter the quantity to transfer (up to available maximum)
+1. Click OK
 
 ### From Trade Dialog Window Sheet to Ship
+Trade goods can be transferred directly from the trade report dialog before creating cargo items:
 
-1. Open the World Sheet and generate trade report
-2. Open the target Ship Sheet
-3. Drag a trade row from the trade report
-4. Drop it onto the Ship Sheet (anywhere on the sheet)
-5. Enter the quantity to transfer (up to available max)
-6. Click OK
+1. Open the World Sheet Trade tab and click Generate Speculative Trade
+1. Verify trade parameters and click Generate
+1. The trade report dialog displays all available goods with draggable rows
+1. Open the target Ship Sheet in another window
+1. Drag a trade row from the trade report dialog
+1. Drop it onto the Ship Sheet (anywhere on the sheet)
+1. Enter the quantity to transfer (up to available maximum)
+1. Click OK
 
 ### From Chat to Ship
+Trade goods can also be transferred from a posted trade report in chat:
 
-1. Generate a trade report to chat (from World Sheet)
-2. Open the target Ship Sheet
-3. Drag a trade row from the chat message
-4. Drop it onto the Ship Sheet
-5. Enter the quantity to transfer
-6. Click OK
+1. Generate a trade report on the World Sheet Trade tab
+1. Click the Copy to Chat button to post the report to the game chat
+1. Open the target Ship Sheet in another window
+1. Drag a trade row from the chat message
+1. Drop it onto the Ship Sheet (anywhere on the sheet)
+1. Enter the quantity to transfer (up to available maximum)
+1. Click OK
 
-The cargo entry created on the ship includes:
-- Good name
-- Quantity transferred
-- Purchase price (at time of transfer) - this is the quantity * unit purchase price
-- Total value (the base price for the goods)
+### Cargo Entry Details
+When a trade good is successfully transferred to a ship, a cargo entry is created with:
 
-**Important:** Prices are locked at transfer time. If world prices change (e.g., regenerating the trade report after time passes), existing cargo retains its original purchase price.  When a cargo item is dragged to ship sheet.  The total purchase price is deducted from common funds (on finance tab).  If there are insufficient funds, the trade is cancelled.
+* Good name - The name of the trade good
+* Quantity - The number of tons transferred
+* Purchase price - The total acquisition cost (quantity × unit purchase price), deducted from common funds at transfer time
+* Base price - The base price per ton of the good (for reference)
+
+### Important Notes
+* Price Locking: Prices are frozen at the moment of transfer. If the world's trade prices change (e.g., you regenerate the trade report after time passes), existing cargo retains its original purchase price.
+* Fund Deduction: The total purchase price is immediately deducted from the ship's common funds (Finance tab). If the ship has insufficient funds, the entire transfer is cancelled and no cargo is created.
+* Drag-Drop Restrictions: Drag-and-drop is only supported to Ship Sheets. Dropping trade goods onto Traveller or other non-ship actors shows a warning.
+* Manual Tracking: Dragging cargo does not automatically reduce the quantity listed on the source (World Sheet, Trade Report, or Chat). You must track quantities separately if conducting multiple transfers from the same report.
+* World Sheet vs. Dialog Transfer: Cargo items created via Create Cargo Items button are stored permanently on the World actor and can be accessed later. Items dragged from the Trade Report dialog or Chat transfer immediately without creating permanent items on the World.
 
 ## Settings Affecting Trade
 
