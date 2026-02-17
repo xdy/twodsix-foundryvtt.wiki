@@ -205,11 +205,11 @@ Common goods use the same 2d6 price checks but have no trade code modifiers.
 The system uses the **largest applicable trade code modifier** for each good. For example, if a world has both Ag (DM+2) and Ga (DM+3) for a good, the system applies DM+3.
 
 #### Illegal Goods
-- **Illicit Luxury Goods (150,000 Cr/ton) – Purchase DM: Ag+2, Ga+3; Sale DM: In+4, Ri+6
-- **Illicit Pharmaceuticals (100,000 Cr/ton) – Purchase DM: Ht+3, Wa+2; Sale DM: In+6, Ri+4
-- **Military Equipment (150,000 Cr/ton) – Purchase DM: Ht+3, In+2; Sale DM: Hi+6, Ni+4
-- **Personal Weapons and Armor (30,000 Cr/ton) – Purchase DM: In+3, Ri+2; Sale DM: Ni+6, Po+4
-- **Medical Research Material (50,000 Cr/ton, illegal) – Purchase DM: Ht+2, Ri+3; Sale DM: In+6, Na+4
+- **Illicit Luxury Goods** (150,000 Cr/ton) – Purchase DM: Ag+2, Ga+3; Sale DM: In+4, Ri+6
+- **Illicit Pharmaceuticals** (100,000 Cr/ton) – Purchase DM: Ht+3, Wa+2; Sale DM: In+6, Ri+4
+- **Military Equipment** (150,000 Cr/ton) – Purchase DM: Ht+3, In+2; Sale DM: Hi+6, Ni+4
+- **Personal Weapons and Armor** (30,000 Cr/ton) – Purchase DM: In+3, Ri+2; Sale DM: Ni+6, Po+4
+- **Medical Research Material** (50,000 Cr/ton, illegal) – Purchase DM: Ht+2, Ri+3; Sale DM: In+6, Na+4
 
 Note: Illegal goods have significantly higher sale modifiers and are only included if the "Include illegal goods" checkbox is enabled in the trade dialog. Law Level enforcement for illegal goods is not automated; GMs must manually adjudicate smuggling checks and penalties.
 
