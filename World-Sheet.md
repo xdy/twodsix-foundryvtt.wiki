@@ -320,13 +320,13 @@ Dropping a cargo item from a ship onto a world sheet performs a sale: the system
 1. Open the ship actor sheet and find the cargo entry you want to sell.
 1. Drag the cargo entry from the ship sheet and drop it onto the target world sheet.
 1. A quantity dialog appears showing:
-> 1. Maximum quantity available on the ship
-> 1. Unit sell price and any sell modifiers
-> 1. Total proceeds for the chosen quantity
+   - Maximum quantity available on the ship
+   - Unit sell price and any sell modifiers
+   - Total proceeds for the chosen quantity
 1. Choose a quantity and confirm. On confirm:
-1. > The ship's cargo quantity is decreased (item removed if quantity becomes 0).
-> 1. The ship's cash balance is increased by the computed proceeds.
-> 1. A confirmation notification is shown.
+   - The ship's cargo quantity is decreased (item removed if quantity becomes 0).
+   - The ship's cash balance is increased by the computed proceeds.
+   - A confirmation notification is shown.
 
 ### Rules & behavior
 * Only items that normalize to a cargo row (see developer notes) are treated as cargo and sold. Non-cargo items fall back to normal inventory handling.
