@@ -312,6 +312,29 @@ c
 * Manual Tracking: Dragging cargo does not automatically reduce the quantity listed on the source (World Sheet, Trade Report, or Chat). You must track quantities separately if conducting multiple transfers from the same report.
 * World Sheet vs. Dialog Transfer: Cargo items created via Create Cargo Items button are stored permanently on the World actor and can be accessed later. Items dragged from the Trade Report dialog or Chat transfer immediately without creating permanent items on the World.
 
+## Selling Ship Cargo to the World (Drag → World Sheet)
+### Summary
+Dropping a cargo item from a ship onto a world sheet performs a sale: the system prompts for quantity, computes proceeds using the cargo sell price and modifiers, reduces the ship's cargo, and credits the ship's cash balance.
+
+### How to use
+1. Open the ship actor sheet and find the cargo entry you want to sell.
+1. Drag the cargo entry from the ship sheet and drop it onto the target world sheet.
+1. A quantity dialog appears showing:
+> 1. Maximum quantity available on the ship
+> 1. Unit sell price and any sell modifiers
+> 1. Total proceeds for the chosen quantity
+1. Choose a quantity and confirm. On confirm:
+1. > The ship's cargo quantity is decreased (item removed if quantity becomes 0).
+> 1. The ship's cash balance is increased by the computed proceeds.
+> 1. A confirmation notification is shown.
+
+### Rules & behavior
+* Only items that normalize to a cargo row (see developer notes) are treated as cargo and sold. Non-cargo items fall back to normal inventory handling.
+* Partial sales are supported: sell any integer quantity from 1 up to the ship's available amount.
+* Canceling the dialog aborts the sale with no changes.
+* Trade logic only triggers for ship↔world drops; other actor-pair drops do not start trades by design.
+* Standard permission checks apply — you must have the necessary ownership to perform the drop/sale.
+
 ## Settings Affecting Trade
 
 Trade behavior is controlled by the **ruleset** setting under **Game Settings > System Settings**.
