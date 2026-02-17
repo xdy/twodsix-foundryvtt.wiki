@@ -304,7 +304,7 @@ When a trade good is successfully transferred to a ship, a cargo entry is create
 * Quantity - The number of tons transferred
 * Purchase price - The total acquisition cost (quantity × unit purchase price), deducted from common funds at transfer time
 * Base price - The base price per ton of the good (for reference)
-
+c
 ### Important Notes
 * Price Locking: Prices are frozen at the moment of transfer. If the world's trade prices change (e.g., you regenerate the trade report after time passes), existing cargo retains its original purchase price.
 * Fund Deduction: The total purchase price is immediately deducted from the ship's common funds (Finance tab). If the ship has insufficient funds, the entire transfer is cancelled and no cargo is created.
