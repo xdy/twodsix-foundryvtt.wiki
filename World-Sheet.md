@@ -193,15 +193,27 @@ Common goods use the same 2d6 price checks but have no trade code modifiers.
 
 ### Trade Goods (Speculative Cargo)
 
-30+ trade goods with specific trade code modifiers. Examples:
+30+ trade goods with specific trade code modifiers organized in categories. The actual list includes legal goods (26+ types) and illegal goods (6 types). Examples:
 
+#### Legal Goods
 - **Advanced Electronics** (100,000 Cr/ton) - Purchase DM: Ht+2, In+3; Sale DM: Ni+2, Po+1
 - **Agricultural Equipment** (150,000 Cr/ton) - Purchase DM: In+3, Ri+2; Sale DM: Ag+2, Ga+1
 - **Luxury Goods** (150,000 Cr/ton) - Purchase DM: Ag+2, Ga+3; Sale DM: In+1, Ri+2
-- **Medical Equipment** (50,000 Cr/ton) - Purchase DM: Ht+2, In+3; Sale DM: Ni+1, Po+2
+- **Medical Equipment** (50,000 Cr/ton) - Purchase DM: Ht+2, Ri+3; Sale DM: Ht+1, In+2
 - **Weapons** (250,000 Cr/ton, **illegal**) - Purchase DM: In+2; Sale DM: Po+1, Ri+2
 
 The system uses the **largest applicable trade code modifier** for each good. For example, if a world has both Ag (DM+2) and Ga (DM+3) for a good, the system applies DM+3.
+
+#### Illegal Goods
+- **Illicit Luxury Goods (150,000 Cr/ton) – Purchase DM: Ag+2, Ga+3; Sale DM: In+4, Ri+6
+- **Illicit Pharmaceuticals (100,000 Cr/ton) – Purchase DM: Ht+3, Wa+2; Sale DM: In+6, Ri+4
+- **Military Equipment (150,000 Cr/ton) – Purchase DM: Ht+3, In+2; Sale DM: Hi+6, Ni+4
+- **Personal Weapons and Armor (30,000 Cr/ton) – Purchase DM: In+3, Ri+2; Sale DM: Ni+6, Po+4
+- **Medical Research Material (50,000 Cr/ton, illegal) – Purchase DM: Ht+2, Ri+3; Sale DM: In+6, Na+4
+
+Note: Illegal goods have significantly higher sale modifiers and are only included if the "Include illegal goods" checkbox is enabled in the trade dialog. Law Level enforcement for illegal goods is not automated; GMs must manually adjudicate smuggling checks and penalties.
+
+The system also includes a special "Unusual Cargo" entry that generates non-standard goods on exceptional rolls. This cargo type has no base price or trade code modifiers and requires GM interpretation.
 
 ## Broker Skill and Local Brokers
 
