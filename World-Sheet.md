@@ -69,7 +69,7 @@ The World Sheet tracks planetary features including:
 These features are displayed as icons on the world token and affect the calculated UWP base code (N=Naval, S=Scout, A=Both, G=Scout+Pirate, P=Pirate).
 
 **Screenshot:**
-<img width="866" height="771" alt="Screenshot 2026-02-14 at 10 39 12 AM" src="https://github.com/user-attachments/assets/2343ad2e-da28-4130-9cfe-e16efa982a2f" />
+<img width="920" height="796" alt="Screenshot 2026-02-17 at 9 19 20 AM" src="https://github.com/user-attachments/assets/71481a18-f9f0-49c1-b56c-dda4ec78e60e" />
 
 ## Trade Code Derivation
 
