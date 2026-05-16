@@ -42,4 +42,4 @@ The default distance calculation use center-to-center of the tokens to calculate
 <img width="636" height="127" alt="Screenshot 2026-05-16 at 9 10 30 AM" src="https://github.com/user-attachments/assets/4aec86b5-4dc9-4f23-b41d-1245b41f0551" />
 
 
-This calculation method is a bit more realistic, but may cause issues with preexisting melee weapons that generally expect a distance of one grid unit or less.  To offset this issue, make certain that  
+This calculation method is a bit more realistic, but may cause issues with preexisting melee weapons that generally expect a distance of one grid unit or less.  To offset this issue, make certain that 'Melee Combat Range' setting is zero or a small value and that the weapon's 'Weapon Type' is set to 'melee'.  Please note that this is different from the Melee Range discussion above.
