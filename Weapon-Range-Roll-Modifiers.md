@@ -35,3 +35,11 @@ Setting the range value _for methods 4 & 5_ on a melee weapon can be tricky (met
 * When a weapon has a melee range modifier value, that modifier is applied instead of any other range modifiers.   These settings cover cases when using a ranged weapon within melee combat distance.  For example, using a pistol within melee range might suffer a -2 penalty. The melee range modifier can be an integer (e.g. -2) or the string name of the terms used for rolling with advantage or disadvantage per the roll settings (per example 'boon' or 'bane'):
 
 <img width="653" alt="Screenshot 2023-12-31 at 10 02 58 AM" src="https://github.com/xdy/twodsix-foundryvtt/assets/72580196/d044b012-52b3-4a6a-b97f-2e3e7a50ec9b">
+
+## Optional Token Edge-to-Edge Distance Calculation
+The default distance calculation use center-to-center of the tokens to calculate the distance for attacks.  This becomes an issue when tokens are no longer 1x1 grid units - as distances calculated will be greater than expected.  As an alternative to center-to-center, Twodsix now includes an experimental option to use token edge-to-edge calculations.
+
+<img width="636" height="127" alt="Screenshot 2026-05-16 at 9 10 30 AM" src="https://github.com/user-attachments/assets/4aec86b5-4dc9-4f23-b41d-1245b41f0551" />
+
+
+This calculation method is a bit more realistic, but may cause issues with preexisting melee weapons that generally expect a distance of one grid unit or less.  To offset this issue, make certain that  
