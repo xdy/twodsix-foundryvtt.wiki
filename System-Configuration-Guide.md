@@ -98,7 +98,7 @@ To get the system closer to MGT1 switch to 'Cepheus Engine' in the dropdown near
 Compendiums with skills, items, etc cannot be included for licensing reasons, so you have to enter those yourself, but the various Cepheus Engine compendium are sufficiently close that they should be useful, even though they are not for MTG1. (Cepheus Engine is pretty much the Open Gaming License version of MTG1.)
 
 ## MGT2
-To get the system closer to MGT2 change the following in the system settings after switching to 'Other' in the dropdown near the top of the system settings:
+Use the 'Mongoose Traveller 2nd Edition' setting, which should configure the following settings:
 
 * Choose the CE difficulty list.
 * Change the initiative formula to "2d6 -8  + max(@characteristics.dexterity.mod,@characteristics.intelligence.mod)"
