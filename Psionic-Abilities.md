@@ -22,7 +22,7 @@ Many abilities can be scaled to affect things such as range, damage, or the powe
 <img width="217" alt="Screenshot 2024-11-01 at 10 11 29 AM" src="https://github.com/user-attachments/assets/1e4cecad-f335-4d57-857f-12776f34ed59">
 
 # Traveller Sheet
-A new section for Psionic Abilities appears on the info tab for the Traveller sheet - just below traits.
+A new section for Psionic Abilities appears on the info tab for the Traveller sheet - just below traits.  This section is only shown if the PSI attribute is displayed.
 
 <img width="497" alt="Screenshot 2024-11-07 at 3 41 46 PM" src="https://github.com/user-attachments/assets/ec150100-5e06-49b5-bc1a-f07f0876b528">
 
