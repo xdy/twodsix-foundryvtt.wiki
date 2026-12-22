@@ -59,7 +59,7 @@ For example, a ship default of 1 and a position modifier of 2 gives that positio
 
 When an enabled position has no assigned actors, its actions use a temporary, unsaved Traveller representing the ship's crew. The actor has an **Uncrewed Skill** at the effective level above, which is used for skill checks when no matching skill is available. It is not added to the world or saved.
 
-Characteristic modifiers for uncrewed crew are always neutral (**+0**), regardless of the characteristic named in an action formula. Assigning an actor to the position uses that actor's normal skills and characteristic modifiers instead. When uncrewed rolls are disabled, an actor must be assigned to perform position actions.
+Characteristic modifiers for uncrewed crew are always neutral (**+0**), regardless of the characteristic named in an action formula. When one or more actors are assigned, select an actor for the action; the roll uses that actor's own skills and characteristic modifiers. The ship default and position modifier do not affect rolls made by an assigned actor. When uncrewed rolls are disabled, an actor must be assigned to perform position actions.
 
 The ship sheet indicates when a position will use uncrewed rolls. The Battle Sheet also provides an uncrewed option in the actor selector and displays the effective skill level in its tooltip.
 
