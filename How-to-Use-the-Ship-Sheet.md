@@ -1,156 +1,177 @@
-## Creating and using the Ship sheet
-In the ‘Actors directory’ of the FoundryVTT UI click on the Create Actor tab. This will open up a new window with options of Name: Type: and Folder: 
+## Creating a Ship
 
-Name and Folder are user options and can be as you wish. The Type option gives a drop down of either Character or Ship; you need to choose ship. This will create a new actor in your selected folder.
+In Foundry VTT, create an actor and choose **Ship** as its type. Give it a name and, optionally, choose a folder. Open the ship by clicking its name in the Actors directory.
 
-Left clicking on the name of the new ship will open up the ship sheet
+The ship image and name can be changed on the sheet. The sheet's upper area contains ship data such as displacement, tech level, jump rating, thrust, fuel, hull, armor, and power. Some values are calculated from components when ship auto-calculation is enabled; others are manually maintained.
 
-Top left hand corner of the sheet show the ship’s image. This can be changed by clicking on the image or via various modules such as Art Galley, just as you would for an actor’s Character sheet.  The image is not usable with Tokenizer.
+### Ship summary and power/weight display
 
-To the right of the image is the name as selected when the sheet was created. This can be edited from the sheet.
+The ship summary shows:
 
-Also to the right of the image there are a number of data fields 
-* Displacement - The hull size (displacement) defined during the build process.  It represents the maximum mass the ship can carry.
-* TL - the technical level for the ship
-* Jump - the jump drive rating for the ship (in parsecs / hexes)
-* Thrust - the thrust rating for the m-drive in G
-* Fuel - current and maximum fuel available.  Currently, this field is a manually updated.  The bar can be clicked to toggle the label between "Refined" and "Unrefined".
-* Overdrive - a checkbox to indicate ship is in overdrive
-* Ship Hull - current and max hull points designated during the build process, according to which rule set you have opted for
-* Armor - type of armor installed (description) and the current and max armor points
-* Power management or Power and Weight Management section that contains further data on ship components
+- **Displacement:** The ship's maximum mass in dtons. With auto-calculation enabled, this is derived from components marked as the baseline hull; otherwise, it is entered manually.
+- **TL:** The ship's tech level.
+- **Jump and Thrust:** Drive ratings, calculated from components when auto-calculation is enabled, or entered manually otherwise.
+- **Fuel:** Current and maximum fuel are entered manually. Click the fuel label to toggle between refined and unrefined fuel.
+- **Overdrive:** A manually controlled checkbox.
+- **Hull and Armor:** Current and maximum values are manually maintained. The armor name/description is also editable.
+- **Power:** Current power use and maximum generated power.
 
-### Power management
-  * Power Used and Max generated (based on all installed and operating power components)
-  * Systems - all systems power usage other than dives, sensors and weapons components
-  * M-Drive - sum of power draw for all drive components with "m-Drive" or "m drive" in name
-  * J-Drive - sum of power draw for all drive components with "j-Drive" or "j drive" in name
-  * Sensors - all sensor components power usage
-  * Weapons - all weapons components power usage
+Click the **Power Management** heading to switch between the power breakdown and the power/weight breakdown.
 
-_Note that power is only included for those components that have an on or damaged status.  Also, power draw / generated is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * power draw/generated_
+When auto-calculation is enabled, derived component totals are read-only. When it is disabled, corresponding ship totals can be entered manually. The system setting is **Use Ship Auto Calculations**.
 
-### Power and Weight Management
-  * Power Used and Max generated (based on all installed and operating components (consumed show as used and generated show as max)
-  * Systems - total weight for all systems that are not cargo, fuel, or vehicle components
-  * Cargo - the total weight for all cargo components
-  * Fuel - the total weight for all fuel components
-  * Vehicles - the total weight for all vehicle components
-  * Avail. (Available) - weight (mass) available to be carried by the ship.  It is equal to the displacement minus the total mass of components.
+The power breakdown groups power use into systems, M-drive, J-drive, sensors, and weapons. Components with an operational or damaged status are included in power calculations. Components can consume power or generate it; generated power contributes to the ship's maximum available power.
 
+The power/weight breakdown shows system, cargo, fuel, vehicle, and available dtons. Available mass is displacement minus the mass allocated to systems, cargo, fuel, and vehicles. A negative available value indicates that the entered components exceed the ship's displacement.
 
-Below these you will find a tab bar showing:
-* Crew
-* Components
-* Locker
-* Cargo
-* Finances
-* Notes
+## Ship Sheet Tabs
 
-## Tabs
-**Positions:** This allows the creation of ship’s stations predominantly, but not limited to, use during ship to ship combat
-
-**Crew:** Shows the crew roster
-
-**Components:** The different component parts of the ship as described in the build process. Each component displays its name, tech level, weight, power usage, quantity, damage, hardness, and hits. But the values displayed depend on whether using the single-line display option for ships.
-
-Note on Cost Display: When auto-calculation is enabled, an "Installed Cost" column displays the calculated cost for each component. When auto-calculation is disabled (manual mode), this column is hidden to prevent confusion from displaying stale values. In manual mode, ship builders can focus on manually entering the values they need.
-
-**Locker:** The ship locker and allow the cataloging of equipment stored in the Ship’s Locker 
-
-**Cargo** The manifest of cargo components and notes for tracking cargo
-
-**Finance:** Basic fields to allow the tracking of funds. At the top-left is a freeform text entry area to keep notes.  On the top-right are the ship hull's basic costs: whether the ship is mass-produced, the mass production discount, purchase value, 40-year mortgage term, estimated monthly mortgage payment, and monthly maintenance costs. If auto calc is enabled, these values are calculated based on the component data and component costs are displayed in the Components tab. Otherwise the fields are manual entry and the component cost column is hidden in the Components tab.
-
-**Notes:** This is a simple text box to allow the GM or player to add reference notes about the given ship
-
-The ship sheet is under review and development and many of these current sections or for tracking purposes only with manual input. The **Positions** tab does enable some automation as described below
+- **Positions:** Create ship stations, assign actors, and configure station actions.
+- **Crew:** A freeform roster with editable labels and fields for common crew roles.
+- **Components:** Manage ship components and their ratings, status, quantity, damage, weight, power, and (when shown) installed cost. The display can use one or two columns depending on the sheet settings.
+- **Locker:** Store and manage equipment carried in the ship's locker.
+- **Cargo:** Manage cargo components and cargo notes.
+- **Finance:** Track common funds, ownership, ship value, mortgage, maintenance, and finance notes. Calculated values depend on the auto-calculation setting.
+- **Notes:** Store general ship notes.
 
 ## Positions Tab
-Clicking on the Positions tab will show a box allowing the creation of a bespoke position/station for the ship’s crew
 
-Click on the +  sign (Add Ship Position) and a new new position will be created
+Positions represent stations such as pilot, sensor operator, captain, or gunner. They can be used for ship combat or any other ship actions the group wants to automate.
 
-Clicking on the spanner icon will open a new window:
+Click **+** (Add Ship Position) to create a position. Use its wrench icon to edit it and its trash icon to delete it.
 
-**Position Name:** As it says on the tin, type in chosen name for the position eg Sensor Op, Captain, etc Order: A simple numeric value to show the order of the positions shown on the ship sheet, ie. 1 will be top left , 2 will be top center, 3 top right 
+### Position settings
 
-**Travellers:** This section is where crew members can be assigned. Travellers and robots are valid actor types.  If you are the GM or a player with permission to create new tokens, you can drag and drop the Character from the sidebar tab. Players without this permission may attach an actor by selecting the plus button.  A pop-up opens for the play to select _one_ of their owned actors to attach to the position.
+- **Position Name:** Name the station.
+- **Order:** Set its order in the Positions tab. Lower values appear first.
+- **Travellers:** Assign one or more actors to the position. Travellers and robots are supported. Depending on permissions, add an actor by dragging it from the Actors directory or by using the plus button to choose an actor you own. An actor can be assigned to only one position on that ship at a time. Moving it to another position changes the assignment; removing it from the ship positions unassigns it.
+- **Uncrewed Skill Modifier:** When **Uncrewed Position Rolls** is enabled on the ship, this modifier is added to the ship's default uncrewed skill level for this position.
 
-**Actions:** click on the + and it will add a new action. 
-* **Order** is a numeric value again showing position
-* **Name**  (New Action by default) name the action e.g. Electronic Warfare, Command and Control, Fire Beam Laser
-* **Macro/Skill** This is what is given to the action type
-  * For "Chat" it is simply what should be outputted in the chat when executing the action.  You can also specify a roll formula by starting the chat string with '/r' or '/R'. The action will make a chat roll as the normal chat box when the roll formula is valid. Note that two contexts (for roll data) are available. The `@` prefix will generally access any selected actor roll data (e.g. `@skills.Tactics`).  To access the ship roll data, prefix the element using `@ship`, (e.g. `@ship.combatPosition`).
-  * For "Skill Roll" The skill name has to be provided. Optionally one can also override the default characteristic for that skill or override the difficulty. The skill name will need to be as typed on the character sheet with the same capital, space etc  e.g. `Electronics (Sensors)`. If you want to override the characteristic add `/CHR` after the skill name, for example `Electronics (Sensors)/INT`. To override the difficulty you add it by typing a space and a number followed by a plus, e.g. `Electronics (Sensors) 10+`. You can both override the characteristic and difficulty at the same time as well (`Electronics (Sensors)/DEX 6+`).  Multiple skills and multiple characteristics can be configured by separating them with the pipe "|" character.  The most advantageous skill and/or characteristic for the Actor will be used by the action.  A hull repair action might be configured as `Engineering|Mechanic/INT|EDU 6+`.
-  * For "Fire Energy Weapons" you put in a skill (as described above) and select a component to use in the "Component to use" dropdown to the right. Currently, this feature is quite limited and will make a skill roll and output as a chat message that you hit with the component that was given. The format is the same as a skill roll, e.g. `Electronics (Sensors)/DEX 6+` (the characteristic and difficulty is optional). Note that the old style of specifying a component (by appending an "=COMPONENT_ID") still works.
-  * For "Execute Macro", you enter the name of the macro you want to execute.  The following documents are passed as context to the macro to make creating the macro easier.  `actor` is the selected actor document for the position.  `ship` is the ship document. `component` is the selected component.
-* **Component to use** drop down list of the non-cargo components to use for Fire Energy Weapons or Skill Roll.
-* **Action Type** drop down list for the action types described above (Chat, Skill Roll, Fire Energy Weapon, or Execute Macro).
+### Allowing uncrewed position rolls
 
-This process will need to be done for each position. Each position can have single or multiple action and is totally bespoke 
+The ship's **Uncrewed Position Rolls** option is available at the bottom of the Positions tab and on the Battle Sheet. Enable it to allow actions when a position has no actors assigned.
 
-Once positions are created the Character can be dragged to the new position. This will link all actions to the individual character and utilise their skills for the action. 
+Set the ship's **Uncrewed Skill Level** as the default. Each position's **Uncrewed Skill Modifier** is added to that default; it does not override or replace it. The resulting level is:
 
-A position can have more than one Character but a Character can only be at one given position at a time. To remove the Character from the position either drag him/her to another position or to remove totally drag to a neutral area of the ship sheet (do not drag over to the screen/canvas as this will place the token there)
+`ship default skill level + position uncrewed skill modifier`
 
-## Component Data
-The component data is used to auto calculate ship weight, power and cost information (if the option is enabled).  To make such calculations work correctly, one needs to understand some important concepts. Key to all these calculations is the hull displacement value (ship size).  Several calculations need this value to work correctly, so it is important to enter a displacement value in the upper right corner of the main sheet.
+For example, a ship default of 1 and a position modifier of 2 gives that position an uncrewed skill level of 3.
 
-### Component Weight
-Weight is assumed to be per unit.  So the calculation of the total power used by a component is the quantity * unit weight.  For armament and fuel, the calculation uses available quantity and not total quantity. However, unit weight may also be expressed as a percentage of the ship displacement weight (e.g. armor).  To calculate using percentage, enter the percentage form (e.g. 10 for 10%) and check the box "Weight is Percentage?".  For example, this calculation method is the typical method for components such as drives.  For systems such as Cepheus Deluxe, the percentage value to enter can be a bit tricky as there is both a base percentage and a scaling factor due to TL.  For example, a TL 11, m-drive rated at 2G has a base weight of 1.5% of the hull displacement and an associated scaling factor of 1.1.  The % displacement weight value to enter on the component sheet is 1.65 (1.5*1.1).
+When an enabled position has no assigned actors, its actions use a temporary, unsaved Traveller representing the ship's crew. The actor has an **Uncrewed Skill** at the effective level above, which is used for skill checks when no matching skill is available. It is not added to the world or saved.
 
-For hull components, there is a special designation possible: "Is Baseline Hull?" (a checkbox).  If this box checked, the calculations assume that the component designates the displacement of the hull and the weight is not included as part of the carrying capacity (as it defines the maximum carrying capacity).  If autocalc is enabled and there is no valid displacement value entered, the sheet will fill in a displacement value based on a hull component that is the baseline hull.
+Characteristic modifiers for uncrewed crew are always neutral (**+0**), regardless of the characteristic named in an action formula. Assigning an actor to the position uses that actor's normal skills and characteristic modifiers instead. When uncrewed rolls are disabled, an actor must be assigned to perform position actions.
 
-### Component Power
-A component may either consume power or generate it.  The default is that a component consumes power unless it is a power component (then it assumes it generates power).  The "Generates Power?" checkbox may be changed to override these defaults.  For the single-line components listing, power generating components are listed with a "+" before their power values.
+The ship sheet indicates when a position will use uncrewed rolls. The Battle Sheet also provides an uncrewed option in the actor selector and displays the effective skill level in its tooltip.
 
-### Component Price
-There are four different ways to calculate a component price:
-1. "MCr per unit": This method prices a component as the price value entered times the total quantity.
-2. "MCr per component ton": This method prices a component as the price value entered times the component's weight. Note that this weight may be dependent on the hull displacement, so it is important to enter a valid displacement value.
-3. "MCr per hull ton": This method prices a component as the price value entered times the hull's displacement weight.  Again, a valid displacement value is necessary.
-4. "MCr per 100 hull ton": Similar to the above method, for each 100 tons and not each ton (generally good for small values).
-5. "Percent of base hull value":  This method prices a component as percentage of the base hull value (the hull component designated as "Is Baseline Hull"). This is typical for components such as armor. It is independent of quantity.
-6. "Percent of base hull value per unit": This method prices a component similar to the above method, but now quantity plays into the calculation.  For example, with a component quantity of 3 and percentage of 5, the net percentage calculated is 15.
+### Position actions
 
-For the base hull (i.e. Is Baseline Hull), be certain to include any factors that affect the baseline cost as part of the hull.  For example, a streamlined hull cost 10 percent more.  Enter a value of "0.11" MCr/ton if hulls cost 0.1 MCr per ton, generally.
+Each position can have multiple actions. Click **+** in the Actions section to add one. Use the action's order to control its position in the list.
 
-One thing to note is that Vehicle component costs are _not_ included in ship price - per community recommendation.
+- **Name:** The label shown for the action, such as "Electronic Warfare" or "Fire Beam Laser."
+- **Macro/Skill:** The command or roll formula for the selected action type.
+- **Component to use:** Optionally select a non-cargo component for a Skill Roll, Fire Energy Weapons, or a macro that uses a component.
+- **Action Type:** Choose **Chat**, **Skill Roll**, **Fire Energy Weapons**, or **Execute Macro**.
 
-## Optional Battle Sheet
-For Twodsix v5.8+, the system now includes a secondary sheet for ships called the "Battle Sheet".  It is meant to be a non-tabbed display of critical ship information that is relevant to ship combat.  This sheet could also be used as an alternative display for NPC ships.  Note that the data does not change for the ship actor - just the format of display.  One can go back and forth between the sheet display styles without issue.  One important difference is that the Battle Sheet does not display auto calculated values. The values for power, jump, thrust, and displacement can be changed irrespective on the auto calculate setting.  If you return to the normal ship view, these values should auto calculate correctly. Here is an example view:
+#### Chat
 
-<img width="848" alt="Screenshot 2024-09-06 at 10 33 55 AM" src="https://github.com/user-attachments/assets/a3b9685f-5373-461f-8b2d-be3d55f023ae">
+Enter the text to post to chat. To roll a formula, begin the command with `/r` or `/R`. The formula can use the acting actor's roll data with `@` (for example, `@skills.Tactics`) and ship roll data with the `@ship` prefix (for example, `@ship.combatPosition`).
 
+For an uncrewed position, the actor context is the temporary crew actor. It is not a persistent world actor.
 
-### How to Access the Battle Sheet
-To view the battle sheet, click on the gear icon of the sheet header.  
+#### Skill Roll
 
-<img width="72" alt="Screenshot 2024-09-06 at 10 07 34 AM" src="https://github.com/user-attachments/assets/b998b208-6aed-427b-ac39-b14596febc49">
+Enter a skill name, optionally followed by a characteristic and/or target difficulty:
 
-A pop-up menu should open.
+- `Electronics (Sensors)` uses the skill's normal characteristic and default difficulty.
+- `Electronics (Sensors)/INT` specifies the characteristic.
+- `Electronics (Sensors) 8+` specifies a target difficulty.
+- `Electronics (Sensors)/DEX 8+` specifies both.
 
-<img width="401" alt="Screenshot 2024-09-06 at 10 10 13 AM" src="https://github.com/user-attachments/assets/64533b8e-02cf-428f-9aea-c2d8c3c70139">
+Skill names should match the skill's name on the actor. To provide alternatives, separate skill names with `|`. To provide characteristic alternatives, put them after `/` and separate them with `|`. For example:
 
-Select the "Battle Sheet" for the "This Sheet" option.
+`Engineering|Mechanic/INT|EDU 8+`
 
-### Using the Battle Sheet
-The battle sheet should have similar functionality to the main ship sheet for the interactive features it displays.  For example, it is possible to edit and delete components listed using the pencil and trashcan icons.  To use a ship position, first select the actor and action from the pulldown menus; next click the position name.  The position action selected should work as for the default sheet.  To edit the position information (e.g. add an actor or add a new action), click on the wrench (spanner) icon.  The position configuration screen should open.  Also note that the order of the positions is sorted by the "Order" value for the position and is not drag/dropable to a new position (unlike cargo and components lists).
+The action chooses the best available skill and characteristic for the assigned actor. Characteristic abbreviations are matched without regard to case. For uncrewed rolls, every characteristic contributes +0, so specifying a characteristic does not add a characteristic modifier.
 
-### Formatting the Battle Sheet
-The battle sheet has a few display options to customize its display:
-* Color - Under the display settings -> general, there is an option to change the battle sheet's color (only when using Twodsix's default (dark) style).  This setting is independent of the other color settings but the initial value is the same as the default color setting.  Please note that it is not possible to change the scrollbar color at this time.
+Difficulty notation is interpreted according to the active ruleset and difficulty settings. Under target-number rules, the selected difficulty sets the target used to calculate effect. Under modifier-based rules, difficulty contributes its ruleset modifier to the roll.
 
-<img width="670" alt="Screenshot 2024-09-06 at 10 19 17 AM" src="https://github.com/user-attachments/assets/c9122eb4-2ad0-4d65-98c4-0a4597394de8">
+#### Fire Energy Weapons
 
-* Components to Display in Damage Window - The component list for the damage section may be filtered to exclude certain component subtypes. The setting is under Display Settings -> Ship. For example, here is the setting for excluding accommodations and vehicles.  
+Enter a skill formula as described above and select the component to use. The characteristic and difficulty are optional. The older `=COMPONENT_ID` syntax is also supported for existing actions.
 
-<img width="674" alt="Screenshot 2024-09-06 at 10 27 54 AM" src="https://github.com/user-attachments/assets/0ac5a72f-fce1-4fa5-b3a9-8fd6057dc25e">
+This action performs the configured roll using the selected component. Automatic damage behavior depends on the system's **Automate Damage Roll on Hit** setting and whether the selected component is an armament.
 
-The cargo subtype is _always_ excluded.
+#### Execute Macro
 
-* Battle Position - Some systems use battle position in combat as opposed to range and/or initiative.  Optionally, a free-form field can be displayed to track this position in the Operations section.  The setting option can be found under Display Options -> Ship.
+Enter the name of the macro to run. The macro receives `actor`, `ship`, and `component` as its execution context.
 
-<img width="674" alt="Screenshot 2024-09-06 at 10 32 03 AM" src="https://github.com/user-attachments/assets/29556620-c9f3-4ff3-be38-edad8b9a2388">
+For a crewed position, `actor` is the assigned actor. For an uncrewed position, it is the temporary crew actor. The uncrewed actor has no persistent UUID; changes made to it are not saved and macros should not expect it to be a world actor.
 
+### Using and managing assignments
+
+Once positions and actions are configured, assign actors by dragging them onto a position or using the position's actor controls. If multiple actors are assigned to a position, select the actor to use before clicking an action. If no actor is assigned and uncrewed rolls are enabled, the uncrewed crew is used.
+
+To unassign an actor, remove it from the position using the sheet's actor controls. Do not drag an actor onto the canvas unless you intend to create or move a token there.
+
+## Component Data and Auto-Calculations
+
+Component calculations depend on the ship's displacement. Enter a valid displacement or configure a baseline hull component before relying on calculated weight, power, or cost.
+
+The **Use Ship Auto Calculations** setting controls whether ship totals are derived from component data or entered manually. Components can still display their own derived weight, power, and installed cost when calculations are enabled.
+
+### Component weight
+
+Component weight is calculated from its weight entry and quantity. If **Weight is Percentage?** is enabled, the entered weight is treated as a percentage of the ship's displacement; for example, `10` means 10% of displacement. A valid displacement is needed for percentage-based weight.
+
+For example, if a component has a per-unit weight of 2 dtons and a quantity of 3, its total weight is 6 dtons. Armament quantity controls distinguish total and available amounts, but component weight uses the component quantity.
+
+Mark a hull component as **Is Baseline Hull?** to use it as the displacement source for auto-calculation. Baseline hull weight defines the displacement and is not counted again as carried system weight. If no valid baseline hull displacement is available, the manually entered displacement is used as the fallback.
+
+### Component power
+
+Components can consume or generate power. **Generates Power?** determines which; generated power contributes to maximum power, while consuming components are allocated to their power category.
+
+Power draw is calculated according to the component's power basis:
+
+- **Per unit:** Power draw multiplied by quantity. For armaments, available quantity is used when provided.
+- **Per component ton:** Power draw multiplied by component weight.
+- **Per hull ton:** Power draw multiplied by ship displacement.
+
+Only components with an operational or damaged status are included in power calculations.
+
+### Component cost
+
+Components support these pricing bases:
+
+1. **MCr per unit:** Price multiplied by total quantity.
+2. **MCr per component ton:** Price multiplied by component weight.
+3. **MCr per hull ton:** Price multiplied by ship displacement.
+4. **MCr per 100 hull tons:** Price multiplied by displacement divided by 100.
+5. **Percent of base hull value:** Price as a percentage of the baseline hull value; quantity is not applied.
+6. **Percent of base hull value per unit:** Percentage of baseline hull value multiplied by quantity.
+
+Mass-production discounts apply to eligible component costs. Components marked **Exclude from Cost?** are omitted. Vehicle component costs are not included in the ship price.
+
+For a baseline hull, include costs that are part of the hull itself. For example, if the standard hull price is 0.1 MCr per ton and a feature adds 10%, enter 0.11 MCr per ton.
+
+## Battle Sheet
+
+The Battle Sheet is an alternate, compact ship display suited to combat or NPC ships. It shows the same ship actor data in a different layout; switching sheet styles does not create a separate ship or duplicate its data.
+
+The Battle Sheet does not display the normal sheet's auto-calculated summary fields in the same way. Some summary values can be entered directly there; switching back to the standard sheet may cause auto-calculation to display values derived from the components again.
+
+### Open the Battle Sheet
+
+Open the sheet header's configuration menu and choose **Battle Sheet** for **This Sheet**.
+
+### Use the Battle Sheet
+
+Use the actor and action selectors on a position row, then click the position name to perform the selected action. Use the wrench icon to edit the position and its actions. Positions are ordered by their **Order** value rather than by drag and drop.
+
+The Battle Sheet also includes the ship's cargo and component information. Its uncrewed-roll checkbox and default skill level control the same ship settings as the standard Positions tab.
+
+### Battle Sheet display options
+
+- **Color:** The Battle Sheet color can be changed under Display Settings > General when using Twodsix's default style. Scrollbar color is not controlled by this option.
+- **Components in the damage window:** Display Settings > Ship can filter component subtypes from the damage window. Cargo is always excluded.
+- **Battle Position:** Display Settings > Ship can enable a freeform battle-position field in the Operations area.
